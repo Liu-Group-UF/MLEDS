@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Collect every table and sample dataset behind the manuscript's numbers and figures into one flat folder (default results_release/),
-under the names used in the Zenodo deposit (results/ folder) and described in its README.  Nothing is recomputed except the per-structure SCF
+under descriptive file names.  Nothing is recomputed except the per-structure SCF
 iteration table, which is assembled with the same readers as the figures (60_manuscript_figs.load_scf / load_gt_start).
 Usage: python 69_collect_results.py [--out DIR]"""
 import argparse, importlib.util, shutil

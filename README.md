@@ -20,7 +20,7 @@ identically on the ground-truth and the machine-learned side.
 * **712 of the 1,888 slabs were re-centred and re-converged** (all Cu_xO surfaces and the reaction structures that were off-centre: 445 train, 18 validation, 249 test) so that the dipole correction is referenced to the centre of charge of every slab. Their POSCARs and ground-truth densities differ from v1 and use `LMAXMIX = 4`.
 * **The model was retrained** on these labels (`checkpoints/mleds_s43.pt`); v1 checkpoints are not compatible with the revised results.
 * **New analyses:** work functions from the planar Hartree-plus-ionic potential on both slab faces, an oracle test that removes the dipole error with one scalar, SCF starts from the converged DFT density, a comparison with UMA, density-error descriptors, and bulk energies/forces and SCF counts with all PAW on-site occupancies (`LMAXMIX = 4`).
-* **Zenodo v2 contains the ground-truth and ML-predicted densities and the updated structures** (see `zenodo/README.md`; the build script is `workflow/70_build_zenodo.py`). Densities there are float32 NumPy arrays in e/Å³.
+* **Zenodo v2 contains the ground-truth and ML-predicted densities, the updated structures and the result tables behind the manuscript.** Its description lists the differences from v1. Densities there are float32 NumPy arrays in e/Å³.
 
 ## Dataset
 
@@ -115,8 +115,7 @@ Run from `workflow/` with `MLEDS_ROOT` exported. Each stage lists what it needs 
 | 45 | `45_descriptor_robustness.py`, `45_run_descriptor_robustness.sh`, `45_aggregate_robustness.py`, `45_descriptor_bootstrap.py`, `45_fixed_density_baseline.py` | density-floor sensitivity of the exchange term; bootstrap intervals of the Spearman correlations; energy/force of the exact DFT density against the SCF values | `results/descriptors`, `results/descriptor_spearman_bootstrap.csv`, `results/fixed_density_*_baseline_slabs.csv` |
 | 44 | `44_probe_region_fractions.py`, `44_run_probe_region.sh` | share of high-error training probes within 2 Å of a slab face | `results/probe_region_fractions.csv` |
 | 50-52 | `50_uma_benchmark.py`, `51_uma_add_d3.py`, `52_summarize_uma.py` | UMA (`uma-s-1p1`, OMat and OC20 heads) energies and forces, D3 added, per-element offsets fitted | `results/uma` |
-| 69 | `69_collect_results.py` | collect every table behind the manuscript into one flat folder with the names used in the Zenodo `results/` directory (adds the per-structure SCF-iteration table) | `workflow/results_release` |
-| 70 | `70_build_zenodo.py`, `70_run_zenodo_build.sh` | stage the Zenodo v2 deposit (float32 ground-truth and predicted densities, structures, manifests, results tables, checksums; `--small-only` refreshes everything except the density archives) | `../zenodo_v2` |
+| 69 | `69_collect_results.py` | collect every table behind the manuscript into one flat folder (adds the per-structure SCF-iteration table) | `workflow/results_release` |
 | 60-68 | `60_manuscript_figs.py`, `61_si_figs.py`, `63_dipole_profile.py`, `64_s4_density_error.py`, `64_s4_uniform.py`, `64_run_s4_uniform.sh` (uniform-sample S4 data), `64_replot_s4.py` (S4 figure at print size), `65-67_*`, `68_schematic_aeccar.py` | figures of the main text and SI (PNG + PDF + SVG) | `workflow/figures` |
 
 Run-directory tags used by the later stages: non-SCF runs `MODE=nscf TAG=s43` (`runs/ml_nscf_s43`), ML-start SCF `MODE=scf AUGSCF=1 TAG=s43_aug` (`runs/ml_scf_s43_aug`).
@@ -156,7 +155,7 @@ The atomic-structure renderings placed inside Figs. 3b and 4d are exported by ha
 
 ## Data availability
 
-The checkpoint and all manifests are in this repository. The densities of the 1,888 structures, the ML-predicted densities of the 511 test structures, and the updated POSCAR/INCAR/KPOINTS files are archived on Zenodo, <https://doi.org/10.5281/zenodo.22793769> (concept DOI; **version 2** is the one that matches this repository, and it supersedes version 1, which held only the checkpoint and manifests of an earlier model and dataset). The description of that record lists the differences from version 1; `zenodo/README.md` is the same text. Without the archive, the densities can be regenerated with stages 00-02 from `data/dft_inputs` (requires a VASP licence).
+The checkpoint and all manifests are in this repository. The densities of the 1,888 structures, the ML-predicted densities of the 511 test structures, and the updated POSCAR/INCAR/KPOINTS files are archived on Zenodo, <https://doi.org/10.5281/zenodo.22793769> (concept DOI; **version 2** is the one that matches this repository, and it supersedes version 1, which held only the checkpoint and manifests of an earlier model and dataset). The description of that record lists the differences from version 1. Without the archive, the densities can be regenerated with stages 00-02 from `data/dft_inputs` (requires a VASP licence).
 
 ## License
 
