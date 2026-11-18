@@ -41,6 +41,10 @@ COPY = {  # destination name <- source (relative to revision directory)
 }
 for dst, src in COPY.items():
     shutil.copy2(REV / src, out / dst)
+# density_errors_per_structure.csv: drop the columns of the earlier model (old_*) and the "new_" prefix of the current ones
+de = pd.read_csv(out / "density_errors_per_structure.csv")
+de = de[[c for c in de.columns if not c.startswith("old_")]].rename(columns=lambda c: c[4:] if c.startswith("new_") else c)
+de.to_csv(out / "density_errors_per_structure.csv", index=False)
 ec = pd.read_csv(R / "electron_count_s43.csv").rename(columns={"Unnamed: 0": "name"}); ec.to_csv(out / "electron_count_per_structure.csv", index=False)
 
 spec = importlib.util.spec_from_file_location("m", REV / "60_manuscript_figs.py"); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
