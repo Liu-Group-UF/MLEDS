@@ -1,0 +1,16 @@
+# Ground-truth SCF of the strained / perturbed bulk Cu, Cu2O and CuO cells (no vacuum: no dipole correction). PBE + DFT-D3.
+SYSTEM  = SP
+ISTART  = 0
+ICHARG  = 2
+ENCUT   = 450
+PREC    = Normal
+NELM    = 100
+EDIFF   = 1E-6
+ISMEAR  = 1            # first-order Methfessel-Paxton
+SIGMA   = 0.1
+GGA     = PE           # PBE
+IBRION  = -1
+NSW     = 0
+IVDW    = 11           # DFT-D3 (zero damping)
+LWAVE   = .FALSE.
+LCHARG  = .TRUE.

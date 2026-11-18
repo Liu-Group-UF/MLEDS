@@ -1,0 +1,22 @@
+# Ground-truth SCF of the Cu_xO(Cu100/110/111/211) slabs. PBE + DFT-D3, dipole correction along z centred at the cell centre.
+SYSTEM  = SP
+ENCUT   = 450          # plane-wave cutoff (eV)
+PREC    = Normal
+EDIFF   = 1E-6
+ISMEAR  = 0            # Gaussian smearing
+SIGMA   = 0.05
+GGA     = PE           # PBE
+IBRION  = -1
+NSW     = 0
+IVDW    = 11           # DFT-D3 (zero damping)
+LDIPOL  = .TRUE.       # dipole correction ...
+IDIPOL  = 3            # ... along the surface normal (z)
+DIPOL   = 0.5 0.5 0.5  # centre of charge; slabs are centred in the cell beforehand (workflow/01_prepare_slab.py)
+ISTART  = 0
+ICHARG  = 2            # start from atomic charges
+LCHARG  = .TRUE.
+LWAVE   = .FALSE.
+LMAXMIX = 4            # PAW on-site occupancies mixed up to l = 4
+NCORE   = 4
+KPAR    = 2
+NELM    = 200

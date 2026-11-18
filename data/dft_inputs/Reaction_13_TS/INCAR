@@ -1,0 +1,37 @@
+# -------- Electron density calculation settings --------
+ENCUT   = 450          # Higher cutoff for better accuracy with C,H,O
+GGA     = PE           # PBE functional
+ALGO    = Normal       # Standard algorithm
+LREAL   = Auto         # Automatic real space projection
+
+# -------- Charge density output --------
+
+# -------- Precision settings --------
+PREC    = Accurate     # High precision
+EDIFF   = 1E-6         # Tighter electronic convergence
+
+# -------- Smearing for metal surfaces with adsorbates --------
+ISMEAR  = 0            # Methfessel-Paxton for metals
+SIGMA   = 0.05          # Smaller smearing for better accuracy
+
+# -------- Single-point calculation --------
+IBRION  = -1           # No ionic relaxation
+NSW     = 0            # No ionic steps
+ISIF    = 2            # No cell relaxation
+
+# -------- van der Waals corrections for adsorbates --------
+IVDW    = 11           # DFT-D3 method for van der Waals
+
+# -------- Dipole corrections for slab calculations --------
+LDIPOL  = .TRUE.       # Include dipole corrections
+IDIPOL  = 3            # Dipole correction in z-direction
+DIPOL   = 0.5 0.5 0.5  # Center of cell for dipole reference
+
+ISTART = 0
+ICHARG = 2
+LCHARG = .TRUE.
+LWAVE = .FALSE.
+LMAXMIX = 4
+NCORE = 4
+KPAR = 2
+NELM = 200

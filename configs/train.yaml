@@ -1,0 +1,54 @@
+# Copyright (c) 2023, MASSACHUSETTS INSTITUTE OF TECHNOLOGY
+# Subject to FAR 52.227-11 - Patent Rights - Ownership by the Contractor (May 2014).
+#
+# Training of ChargE3Net (E3DensityModel, lmax = 4, 3 interaction layers, 500 channels per irrep, 4 A cutoff) on the MLEDS
+# training split. Reported run: seed 43. 1e6 steps, batch 32, L1 loss, 100 training / 400 validation probes per structure.
+defaults:
+  - model: e3_density
+  - data: mp_data
+  - _self_
+
+nnodes: 1
+nprocs: 1
+steps: 1e6
+cube_dir:
+checkpoint_path:          # resumes training if the path exists
+log_dir: ${hydra:run.dir}
+
+seed: 43
+cutoff: 4.0
+batch_size: 32
+lr: 0.005
+
+hydra:
+  job:
+    name: mleds_train
+  run:
+    dir: ./results/charge3net/${hydra.job.name}/${now:%Y-%m-%d}
+  callbacks:
+    log_job_return:
+      _target_: hydra.experimental.callbacks.LogJobReturnCallback
+
+data:
+  batch_size: ${batch_size}
+  train_workers: 8
+  val_workers: 8
+  pin_memory: False
+  train_probes: 100
+  val_probes: 400
+  test_probes: 1000
+  data_root: ./data/mleds/filelist.txt
+  split_file: ./data/mleds/split_v2.json
+  grid_size_file: ./data/mleds/probe_counts.csv
+  use_selective_sampling: False
+  graph_constructor:
+    cutoff: ${cutoff}
+    disable_pbc: False
+
+model:
+  optimizer:
+    lr: ${lr}
+  lr_scheduler:
+    beta: 3e3
+  model:
+    cutoff: ${cutoff}

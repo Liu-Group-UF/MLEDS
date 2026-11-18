@@ -1,0 +1,53 @@
+# NMAE of a trained checkpoint on 1000 randomly sampled grid points of every TEST structure (quick check; the numbers
+# in the paper are full-grid, see test_fullgrid.yaml).
+defaults:
+  - model: e3_density
+  - data: mp_data
+  - _self_
+
+lmax: 4
+checkpoint_path: ???
+cube_dir:                 # no cubes: probes are sampled
+log_dir: ???
+nnodes: 1
+nprocs: 1
+seed: 42
+cutoff: 4.0
+batch_size: 1
+lr: 0.005
+
+hydra:
+  job:
+    name: test_probes
+  run:
+    dir: ${log_dir}
+  sweep:
+    dir: ${hydra.run.dir}
+  callbacks:
+    log_job_return:
+      _target_: hydra.experimental.callbacks.LogJobReturnCallback
+
+data:
+  batch_size: ${batch_size}
+  train_workers: 1
+  val_workers: 1
+  pin_memory: False
+  train_probes: 100
+  val_probes: 400
+  test_probes: 1000
+  data_root: ./data/mleds/filelist.txt
+  split_file: ./data/mleds/split_v2.json
+  grid_size_file: ./data/mleds/probe_counts.csv
+  use_selective_sampling: False
+  graph_constructor:
+    cutoff: ${cutoff}
+    disable_pbc: False
+
+model:
+  optimizer:
+    lr: ${lr}
+  lr_scheduler:
+    beta: 3e3
+  model:
+    lmax: ${lmax}
+    cutoff: ${cutoff}

@@ -1,0 +1,24 @@
+# Ground-truth SCF of Cu slabs with adsorbates / co-adsorbed water and of the reaction-path structures. PBE + DFT-D3.
+ENCUT   = 450
+GGA     = PE           # PBE
+ALGO    = Normal
+LREAL   = Auto
+PREC    = Accurate
+EDIFF   = 1E-6
+ISMEAR  = 0            # Gaussian smearing
+SIGMA   = 0.05
+IBRION  = -1
+NSW     = 0
+ISIF    = 2
+IVDW    = 11           # DFT-D3 (zero damping)
+LDIPOL  = .TRUE.
+IDIPOL  = 3
+DIPOL   = 0.5 0.5 0.5
+ISTART  = 0
+ICHARG  = 2
+LCHARG  = .TRUE.
+LWAVE   = .FALSE.
+LMAXMIX = 4            # set for the reaction-path structures; the other adsorbate slabs use the VASP default
+NCORE   = 4
+KPAR    = 2
+NELM    = 200

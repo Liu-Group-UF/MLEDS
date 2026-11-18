@@ -1,0 +1,11 @@
+# Environment of the universal-potential baseline (workflow/50-52): UMA via fairchem, D3 via torch-dftd. Needs a GPU for speed.
+name: fairchem
+channels: [conda-forge]
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - fairchem-core==2.12.0
+      - torch-dftd==0.5.3
+      - ase==3.25.0
+      - pandas

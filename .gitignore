@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+
+# Large data and run outputs (the manifests in data/mleds and data/dft_inputs and checkpoints/*.pt ARE tracked)
+data/mleds/*.npy
+data/mleds/*_atoms.pkl
+dft_gt/
+evaluation_results/
+results/
+workflow/runs/
+workflow/results/
+workflow/figures/
+workflow/slurm/*
+!workflow/slurm/.gitkeep
+slurmoutputs/*
+!slurmoutputs/.gitkeep
+
+# SLURM / cluster
+slurm-*.out
+*.out
+*.err
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

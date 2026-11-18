@@ -1,0 +1,60 @@
+# Full-grid prediction of the TEST split (511 structures) of data/mleds: every grid point of every structure.
+# Usage: python src/test_from_config.py -cd configs -cn test_fullgrid.yaml checkpoint_path=... log_dir=...
+defaults:
+  - model: e3_density
+  - data: mp_data
+  - _self_
+
+input_dir: ./data/mleds
+lmax: 4
+checkpoint_path: ???
+cube_dir: ${log_dir}   # trainer appends /cubes
+defer_cube_materialization: false
+
+# tensorboard, logs, and tmp files
+log_dir: ???
+
+# number of nodes (set to 1 for local execution)
+nnodes: 1
+# number of processes/devices per node
+nprocs: 1  # adjust this based on your local hardware capabilities
+
+seed: 42
+cutoff: 4.0
+batch_size: 1
+lr: 0.005
+
+hydra:
+  job:
+    name: prediction_lmax_${lmax}
+  run:
+    dir: ${log_dir}
+  sweep:
+    dir: ${hydra.run.dir}
+
+  callbacks:
+    log_job_return:
+      _target_: hydra.experimental.callbacks.LogJobReturnCallback
+
+data:
+  batch_size: ${batch_size}
+  train_workers: 1
+  val_workers: 1
+  pin_memory: False
+  train_probes: 200
+  val_probes: 400
+  test_probes:
+  data_root: ${input_dir}/filelist.txt
+  split_file: ${input_dir}/split_v2.json
+  grid_size_file: ${input_dir}/probe_counts.csv
+  graph_constructor:
+    cutoff: ${cutoff}
+    disable_pbc: False
+
+model:
+  optimizer:
+    lr: ${lr}
+  lr_scheduler:
+    beta: 3e3
+  model:
+    lmax: ${lmax}

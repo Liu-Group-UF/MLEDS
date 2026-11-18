@@ -1,0 +1,33 @@
+# -------- Electron density calculation settings --------
+ENCUT   = 450          # Higher cutoff for better accuracy with C,H,O
+GGA     = PE           # RPBE functional (uses standard PBE POTCAR files)
+ALGO    = Normal       # Standard algorithm
+LREAL   = Auto         # Automatic real space projection
+NCORE   = 4            # Parallelization over cores
+
+# -------- Charge density output --------
+LCHARG  = .TRUE.       # Write CHGCAR file for electron density
+LWAVE   = .FALSE.      # Don't write WAVECAR (save space)
+NELM    = 100         # More electronic steps for convergence
+
+# -------- Precision settings --------
+PREC    = Accurate     # High precision
+EDIFF   = 1E-6         # Tighter electronic convergence
+
+# -------- Smearing for metal surfaces with adsorbates --------
+ISMEAR  = 0            # Methfessel-Paxton for metals
+SIGMA   = 0.05          # Smaller smearing for better accuracy
+
+# -------- Single-point calculation --------
+IBRION  = -1           # No ionic relaxation
+NSW     = 0            # No ionic steps
+ISIF    = 2            # No cell relaxation
+
+# -------- van der Waals corrections for adsorbates --------
+IVDW    = 11           # DFT-D3 method for van der Waals
+LVDW    = .TRUE.       # Enable vdW corrections
+
+# -------- Dipole corrections for slab calculations --------
+LDIPOL  = .TRUE.       # Include dipole corrections
+IDIPOL  = 3            # Dipole correction in z-direction
+DIPOL   = 0.5 0.5 0.5  # Center of cell for dipole reference

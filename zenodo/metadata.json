@@ -1,0 +1,15 @@
+{
+  "title": "MLEDS: Assessing the Physical Fidelity of Machine-Learned Electron Densities for Surface and Interfacial Systems (version 2: ML-predicted and ground-truth densities, updated structures)",
+  "upload_type": "dataset",
+  "version": "2.0",
+  "license": "mit-license",
+  "creators": [
+    {"name": "Zeng, Cheng", "affiliation": "University of Florida"},
+    {"name": "Liu, Mingjie", "affiliation": "University of Florida"}
+  ],
+  "description": "<p><b>Version 2 supersedes version 1 (10.5281/zenodo.22793770); models, structures, and densities of the two versions are not interchangeable. Differences from version 1:</b></p><ol><li><b>Re-centred and re-converged slabs:</b> 712 of the 1,888 structures (445 training, 18 validation, 249 test; all Cu<sub>x</sub>O surfaces and the reaction structures that were off-centre) were translated to the cell centre along the surface normal and their densities re-converged with the dipole correction referenced to the cell centre; their POSCAR files and ground-truth densities differ from version 1 and use LMAXMIX = 4.</li><li><b>Retrained model:</b> the checkpoint (seed 43) was trained on the version-2 labels; the version-1 checkpoint is not the model of the revised manuscript.</li><li><b>Data included:</b> version 1 held only the checkpoint and manifests. Version 2 adds the ground-truth DFT valence densities of all 1,888 structures, the ML-predicted densities of the 511 held-out test structures, and the updated POSCAR/INCAR/KPOINTS of all ground-truth calculations.</li><li><b>Format:</b> densities are float32 NumPy arrays (Nx, Ny, Nz) in e/&Aring;<sup>3</sup> instead of CHGCAR text.</li><li><b>Unchanged:</b> train/validation/test split (1,327/50/511).</li></ol><p>The deposit supports the MLEDS study of machine-learned electron densities for Cu/Cu<sub>x</sub>O surfaces and interfaces relevant to CO<sub>2</sub> reduction (dipoles, Bader charges, work functions, non-SCF energies and forces, SCF acceleration). See README.md for the file layout and conventions.</p>",
+  "keywords": ["electron density", "machine learning", "DFT", "copper", "CO2 reduction", "work function", "ChargE3Net"],
+  "related_identifiers": [
+    {"identifier": "10.5281/zenodo.22793770", "relation": "isNewVersionOf", "scheme": "doi"}
+  ]
+}

@@ -1,0 +1,1889 @@
+index,name,category,split,n_atoms,formula,slab
+0,1377_Cu64C2H4O2,Cu+Adsorbate,train,72,Cu64C2H4O2,1
+1,2066_Cu72C2H5O,Cu+Adsorbate,test,80,Cu72C2H5O1,1
+2,2193_Cu48C2HO2,Cu+Adsorbate,train,53,Cu48C2H1O2,1
+3,2387_Cu64C2H4O2,Cu+Adsorbate,train,72,Cu64C2H4O2,1
+4,2462_Cu72C2H4O,Cu+Adsorbate,train,79,Cu72C2H4O1,1
+5,2962_Cu64C2H4O,Cu+Adsorbate,test,71,Cu64C2H4O1,1
+6,3716_Cu72C2H2O2,Cu+Adsorbate,train,78,Cu72C2H2O2,1
+7,3720_Cu72C2H3O,Cu+Adsorbate,train,78,Cu72C2H3O1,1
+8,4337_Cu108C2H3,Cu+Adsorbate,train,113,Cu108C2H3,1
+9,4441_Cu72O,Cu+Adsorbate,train,73,Cu72O1,1
+10,4502_Cu64C2HO,Cu+Adsorbate,test,68,Cu64C2H1O1,1
+11,4648_Cu96C2H5O,Cu+Adsorbate,train,104,Cu96C2H5O1,1
+12,4680_Cu64C2H4O2,Cu+Adsorbate,train,72,Cu64C2H4O2,1
+13,5159_Cu64CH2O,Cu+Adsorbate,train,68,Cu64C1H2O1,1
+14,5237_Cu80C2H4O2,Cu+Adsorbate,train,88,Cu80C2H4O2,1
+15,5680_Cu64C2H3O,Cu+Adsorbate,test,70,Cu64C2H3O1,1
+16,6118_Cu64CH4,Cu+Adsorbate,train,69,Cu64C1H4,1
+17,6141_Cu72C2H4O2,Cu+Adsorbate,train,80,Cu72C2H4O2,1
+18,6347_Cu72C2H3,Cu+Adsorbate,train,77,Cu72C2H3,1
+19,6468_Cu48C2,Cu+Adsorbate,train,50,Cu48C2,1
+20,6514_Cu72C2H5O,Cu+Adsorbate,train,80,Cu72C2H5O1,1
+21,Cu_+0pct_perturb_01,CuO/Cu Bulk,train,32,Cu32,0
+22,Cu_+0pct_perturb_02,CuO/Cu Bulk,train,32,Cu32,0
+23,Cu_+0pct_perturb_03,CuO/Cu Bulk,train,32,Cu32,0
+24,Cu_+0pct_perturb_04,CuO/Cu Bulk,test,32,Cu32,0
+25,Cu_+0pct_perturb_05,CuO/Cu Bulk,test,32,Cu32,0
+26,Cu_+0pct_perturb_06,CuO/Cu Bulk,validation,32,Cu32,0
+27,Cu_+0pct_perturb_07,CuO/Cu Bulk,validation,32,Cu32,0
+28,Cu_+0pct_perturb_08,CuO/Cu Bulk,train,32,Cu32,0
+29,Cu_+0pct_perturb_09,CuO/Cu Bulk,train,32,Cu32,0
+30,Cu_+0pct_perturb_10,CuO/Cu Bulk,train,32,Cu32,0
+31,Cu100_1x1x3,Cu Metal Surface,train,3,Cu3,1
+32,Cu100_1x1x4,Cu Metal Surface,train,4,Cu4,1
+33,Cu100_1x1x5,Cu Metal Surface,train,5,Cu5,1
+34,Cu100_3x3x3_1,Cu Metal Surface,validation,27,Cu27,1
+35,Cu100_3x3x3_10,Cu Metal Surface,train,24,Cu24,1
+36,Cu100_3x3x3_11,Cu Metal Surface,train,24,Cu24,1
+37,Cu100_3x3x3_12,Cu Metal Surface,train,24,Cu24,1
+38,Cu100_3x3x3_13,Cu Metal Surface,train,24,Cu24,1
+39,Cu100_3x3x3_14,Cu Metal Surface,train,24,Cu24,1
+40,Cu100_3x3x3_15,Cu Metal Surface,train,24,Cu24,1
+41,Cu100_3x3x3_16,Cu Metal Surface,train,24,Cu24,1
+42,Cu100_3x3x3_17,Cu Metal Surface,train,25,Cu25,1
+43,Cu100_3x3x3_18,Cu Metal Surface,train,24,Cu24,1
+44,Cu100_3x3x3_19,Cu Metal Surface,train,24,Cu24,1
+45,Cu100_3x3x3_2,Cu Metal Surface,train,26,Cu26,1
+46,Cu100_3x3x3_20,Cu Metal Surface,train,24,Cu24,1
+47,Cu100_3x3x3_21,Cu Metal Surface,train,24,Cu24,1
+48,Cu100_3x3x3_22,Cu Metal Surface,train,23,Cu23,1
+49,Cu100_3x3x3_23,Cu Metal Surface,train,23,Cu23,1
+50,Cu100_3x3x3_24,Cu Metal Surface,train,23,Cu23,1
+51,Cu100_3x3x3_25,Cu Metal Surface,train,23,Cu23,1
+52,Cu100_3x3x3_26,Cu Metal Surface,train,23,Cu23,1
+53,Cu100_3x3x3_27,Cu Metal Surface,train,23,Cu23,1
+54,Cu100_3x3x3_28,Cu Metal Surface,train,23,Cu23,1
+55,Cu100_3x3x3_29,Cu Metal Surface,train,23,Cu23,1
+56,Cu100_3x3x3_3,Cu Metal Surface,train,25,Cu25,1
+57,Cu100_3x3x3_30,Cu Metal Surface,train,23,Cu23,1
+58,Cu100_3x3x3_31,Cu Metal Surface,train,23,Cu23,1
+59,Cu100_3x3x3_32,Cu Metal Surface,train,23,Cu23,1
+60,Cu100_3x3x3_33,Cu Metal Surface,train,25,Cu25,1
+61,Cu100_3x3x3_34,Cu Metal Surface,train,24,Cu24,1
+62,Cu100_3x3x3_35,Cu Metal Surface,train,24,Cu24,1
+63,Cu100_3x3x3_36,Cu Metal Surface,train,24,Cu24,1
+64,Cu100_3x3x3_37,Cu Metal Surface,train,24,Cu24,1
+65,Cu100_3x3x3_38,Cu Metal Surface,train,23,Cu23,1
+66,Cu100_3x3x3_39,Cu Metal Surface,train,23,Cu23,1
+67,Cu100_3x3x3_4,Cu Metal Surface,train,25,Cu25,1
+68,Cu100_3x3x3_40,Cu Metal Surface,train,23,Cu23,1
+69,Cu100_3x3x3_41,Cu Metal Surface,train,23,Cu23,1
+70,Cu100_3x3x3_42,Cu Metal Surface,train,23,Cu23,1
+71,Cu100_3x3x3_43,Cu Metal Surface,train,23,Cu23,1
+72,Cu100_3x3x3_5,Cu Metal Surface,train,26,Cu26,1
+73,Cu100_3x3x3_6,Cu Metal Surface,train,25,Cu25,1
+74,Cu100_3x3x3_7,Cu Metal Surface,train,25,Cu25,1
+75,Cu100_3x3x3_8,Cu Metal Surface,train,25,Cu25,1
+76,Cu100_3x3x3_9,Cu Metal Surface,train,24,Cu24,1
+77,Cu100_3x3x4_1,Cu Metal Surface,train,36,Cu36,1
+78,Cu100_3x3x4_10,Cu Metal Surface,validation,33,Cu33,1
+79,Cu100_3x3x4_11,Cu Metal Surface,train,33,Cu33,1
+80,Cu100_3x3x4_12,Cu Metal Surface,train,35,Cu35,1
+81,Cu100_3x3x4_13,Cu Metal Surface,train,33,Cu33,1
+82,Cu100_3x3x4_14,Cu Metal Surface,train,33,Cu33,1
+83,Cu100_3x3x4_15,Cu Metal Surface,validation,32,Cu32,1
+84,Cu100_3x3x4_16,Cu Metal Surface,train,32,Cu32,1
+85,Cu100_3x3x4_17,Cu Metal Surface,train,32,Cu32,1
+86,Cu100_3x3x4_18,Cu Metal Surface,train,32,Cu32,1
+87,Cu100_3x3x4_19,Cu Metal Surface,train,32,Cu32,1
+88,Cu100_3x3x4_2,Cu Metal Surface,train,33,Cu33,1
+89,Cu100_3x3x4_20,Cu Metal Surface,train,32,Cu32,1
+90,Cu100_3x3x4_21,Cu Metal Surface,train,32,Cu32,1
+91,Cu100_3x3x4_22,Cu Metal Surface,train,32,Cu32,1
+92,Cu100_3x3x4_23,Cu Metal Surface,train,34,Cu34,1
+93,Cu100_3x3x4_24,Cu Metal Surface,train,32,Cu32,1
+94,Cu100_3x3x4_25,Cu Metal Surface,train,32,Cu32,1
+95,Cu100_3x3x4_26,Cu Metal Surface,train,32,Cu32,1
+96,Cu100_3x3x4_27,Cu Metal Surface,train,34,Cu34,1
+97,Cu100_3x3x4_28,Cu Metal Surface,train,33,Cu33,1
+98,Cu100_3x3x4_29,Cu Metal Surface,train,33,Cu33,1
+99,Cu100_3x3x4_3,Cu Metal Surface,train,33,Cu33,1
+100,Cu100_3x3x4_30,Cu Metal Surface,train,33,Cu33,1
+101,Cu100_3x3x4_31,Cu Metal Surface,train,33,Cu33,1
+102,Cu100_3x3x4_32,Cu Metal Surface,train,32,Cu32,1
+103,Cu100_3x3x4_33,Cu Metal Surface,train,32,Cu32,1
+104,Cu100_3x3x4_34,Cu Metal Surface,train,34,Cu34,1
+105,Cu100_3x3x4_35,Cu Metal Surface,train,32,Cu32,1
+106,Cu100_3x3x4_36,Cu Metal Surface,train,32,Cu32,1
+107,Cu100_3x3x4_37,Cu Metal Surface,train,32,Cu32,1
+108,Cu100_3x3x4_38,Cu Metal Surface,train,32,Cu32,1
+109,Cu100_3x3x4_39,Cu Metal Surface,train,35,Cu35,1
+110,Cu100_3x3x4_4,Cu Metal Surface,validation,33,Cu33,1
+111,Cu100_3x3x4_40,Cu Metal Surface,train,34,Cu34,1
+112,Cu100_3x3x4_41,Cu Metal Surface,validation,34,Cu34,1
+113,Cu100_3x3x4_42,Cu Metal Surface,train,34,Cu34,1
+114,Cu100_3x3x4_43,Cu Metal Surface,train,33,Cu33,1
+115,Cu100_3x3x4_5,Cu Metal Surface,train,33,Cu33,1
+116,Cu100_3x3x4_6,Cu Metal Surface,train,33,Cu33,1
+117,Cu100_3x3x4_7,Cu Metal Surface,train,33,Cu33,1
+118,Cu100_3x3x4_8,Cu Metal Surface,train,33,Cu33,1
+119,Cu100_3x3x4_9,Cu Metal Surface,train,34,Cu34,1
+120,Cu100_3x3x5_1,Cu Metal Surface,train,45,Cu45,1
+121,Cu100_3x3x5_10,Cu Metal Surface,train,42,Cu42,1
+122,Cu100_3x3x5_11,Cu Metal Surface,train,42,Cu42,1
+123,Cu100_3x3x5_12,Cu Metal Surface,train,42,Cu42,1
+124,Cu100_3x3x5_13,Cu Metal Surface,train,42,Cu42,1
+125,Cu100_3x3x5_14,Cu Metal Surface,train,42,Cu42,1
+126,Cu100_3x3x5_15,Cu Metal Surface,train,42,Cu42,1
+127,Cu100_3x3x5_16,Cu Metal Surface,train,42,Cu42,1
+128,Cu100_3x3x5_17,Cu Metal Surface,train,43,Cu43,1
+129,Cu100_3x3x5_18,Cu Metal Surface,train,42,Cu42,1
+130,Cu100_3x3x5_19,Cu Metal Surface,train,42,Cu42,1
+131,Cu100_3x3x5_2,Cu Metal Surface,train,44,Cu44,1
+132,Cu100_3x3x5_20,Cu Metal Surface,train,42,Cu42,1
+133,Cu100_3x3x5_21,Cu Metal Surface,train,42,Cu42,1
+134,Cu100_3x3x5_22,Cu Metal Surface,train,41,Cu41,1
+135,Cu100_3x3x5_23,Cu Metal Surface,train,41,Cu41,1
+136,Cu100_3x3x5_24,Cu Metal Surface,train,41,Cu41,1
+137,Cu100_3x3x5_25,Cu Metal Surface,train,41,Cu41,1
+138,Cu100_3x3x5_26,Cu Metal Surface,train,41,Cu41,1
+139,Cu100_3x3x5_27,Cu Metal Surface,train,41,Cu41,1
+140,Cu100_3x3x5_28,Cu Metal Surface,train,41,Cu41,1
+141,Cu100_3x3x5_29,Cu Metal Surface,validation,41,Cu41,1
+142,Cu100_3x3x5_3,Cu Metal Surface,train,43,Cu43,1
+143,Cu100_3x3x5_30,Cu Metal Surface,train,41,Cu41,1
+144,Cu100_3x3x5_31,Cu Metal Surface,train,41,Cu41,1
+145,Cu100_3x3x5_32,Cu Metal Surface,train,41,Cu41,1
+146,Cu100_3x3x5_33,Cu Metal Surface,train,43,Cu43,1
+147,Cu100_3x3x5_34,Cu Metal Surface,train,42,Cu42,1
+148,Cu100_3x3x5_35,Cu Metal Surface,train,42,Cu42,1
+149,Cu100_3x3x5_36,Cu Metal Surface,train,42,Cu42,1
+150,Cu100_3x3x5_37,Cu Metal Surface,train,42,Cu42,1
+151,Cu100_3x3x5_38,Cu Metal Surface,train,41,Cu41,1
+152,Cu100_3x3x5_39,Cu Metal Surface,train,41,Cu41,1
+153,Cu100_3x3x5_4,Cu Metal Surface,train,43,Cu43,1
+154,Cu100_3x3x5_40,Cu Metal Surface,train,41,Cu41,1
+155,Cu100_3x3x5_41,Cu Metal Surface,train,41,Cu41,1
+156,Cu100_3x3x5_42,Cu Metal Surface,train,41,Cu41,1
+157,Cu100_3x3x5_43,Cu Metal Surface,train,41,Cu41,1
+158,Cu100_3x3x5_5,Cu Metal Surface,train,44,Cu44,1
+159,Cu100_3x3x5_6,Cu Metal Surface,train,43,Cu43,1
+160,Cu100_3x3x5_7,Cu Metal Surface,train,43,Cu43,1
+161,Cu100_3x3x5_8,Cu Metal Surface,train,43,Cu43,1
+162,Cu100_3x3x5_9,Cu Metal Surface,train,42,Cu42,1
+163,Cu100_MCMC_frame_02_00,Cu Coverage,train,84,Cu80C2O2,1
+164,Cu100_MCMC_frame_02_01,Cu Coverage,train,84,Cu80C2O2,1
+165,Cu100_MCMC_frame_02_03,Cu Coverage,train,84,Cu80C2O2,1
+166,Cu100_MCMC_frame_02_04,Cu Coverage,train,84,Cu80C2O2,1
+167,Cu100_MCMC_frame_03_05,Cu Coverage,train,86,Cu80C3O3,1
+168,Cu100_MCMC_frame_03_06,Cu Coverage,train,86,Cu80C3O3,1
+169,Cu100_MCMC_frame_03_07,Cu Coverage,validation,86,Cu80C3O3,1
+170,Cu100_MCMC_frame_03_08,Cu Coverage,train,86,Cu80C3O3,1
+171,Cu100_MCMC_frame_03_09,Cu Coverage,train,86,Cu80C3O3,1
+172,Cu100_MCMC_frame_04_00,Cu Coverage,train,88,Cu80C4O4,1
+173,Cu100_MCMC_frame_04_01,Cu Coverage,train,88,Cu80C4O4,1
+174,Cu100_MCMC_frame_04_02,Cu Coverage,train,88,Cu80C4O4,1
+175,Cu100_MCMC_frame_04_03,Cu Coverage,train,88,Cu80C4O4,1
+176,Cu100_MCMC_frame_04_04,Cu Coverage,train,88,Cu80C4O4,1
+177,Cu100_MCMC_frame_04_05,Cu Coverage,train,88,Cu80C4O4,1
+178,Cu100_MCMC_frame_04_06,Cu Coverage,train,88,Cu80C4O4,1
+179,Cu100_MCMC_frame_04_07,Cu Coverage,train,88,Cu80C4O4,1
+180,Cu100_MCMC_frame_04_08,Cu Coverage,train,88,Cu80C4O4,1
+181,Cu100_MCMC_frame_04_09,Cu Coverage,train,88,Cu80C4O4,1
+182,Cu100_MCMC_frame_06_00,Cu Coverage,train,92,Cu80C6O6,1
+183,Cu100_MCMC_frame_06_02,Cu Coverage,train,92,Cu80C6O6,1
+184,Cu100_MCMC_frame_06_03,Cu Coverage,train,92,Cu80C6O6,1
+185,Cu100_MCMC_frame_06_04,Cu Coverage,train,92,Cu80C6O6,1
+186,Cu100_MCMC_frame_06_05,Cu Coverage,train,92,Cu80C6O6,1
+187,Cu100_MCMC_frame_06_06,Cu Coverage,train,92,Cu80C6O6,1
+188,Cu100_MCMC_frame_06_07,Cu Coverage,train,92,Cu80C6O6,1
+189,Cu100_MCMC_frame_06_08,Cu Coverage,train,92,Cu80C6O6,1
+190,Cu100_MCMC_frame_06_09,Cu Coverage,train,92,Cu80C6O6,1
+191,Cu100_MCMC_frame_07_00,Cu Coverage,train,94,Cu80C7O7,1
+192,Cu100_MCMC_frame_07_01,Cu Coverage,train,94,Cu80C7O7,1
+193,Cu100_MCMC_frame_07_02,Cu Coverage,train,94,Cu80C7O7,1
+194,Cu100_MCMC_frame_07_03,Cu Coverage,train,94,Cu80C7O7,1
+195,Cu100_MCMC_frame_07_04,Cu Coverage,train,94,Cu80C7O7,1
+196,Cu100_MCMC_frame_07_05,Cu Coverage,train,94,Cu80C7O7,1
+197,Cu100_MCMC_frame_07_06,Cu Coverage,train,94,Cu80C7O7,1
+198,Cu100_MCMC_frame_07_07,Cu Coverage,train,94,Cu80C7O7,1
+199,Cu100_MCMC_frame_07_08,Cu Coverage,train,94,Cu80C7O7,1
+200,Cu100_MCMC_frame_07_09,Cu Coverage,train,94,Cu80C7O7,1
+201,Cu100_MCMC_frame_08_00,Cu Coverage,train,96,Cu80C8O8,1
+202,Cu100_MCMC_frame_08_01,Cu Coverage,train,96,Cu80C8O8,1
+203,Cu100_MCMC_frame_08_02,Cu Coverage,train,96,Cu80C8O8,1
+204,Cu100_MCMC_frame_08_03,Cu Coverage,train,96,Cu80C8O8,1
+205,Cu100_MCMC_frame_08_04,Cu Coverage,train,96,Cu80C8O8,1
+206,Cu100_MCMC_frame_08_05,Cu Coverage,train,96,Cu80C8O8,1
+207,Cu100_MCMC_frame_08_06,Cu Coverage,train,96,Cu80C8O8,1
+208,Cu100_MCMC_frame_08_07,Cu Coverage,train,96,Cu80C8O8,1
+209,Cu100_MCMC_frame_08_08,Cu Coverage,train,96,Cu80C8O8,1
+210,Cu100_MCMC_frame_08_09,Cu Coverage,train,96,Cu80C8O8,1
+211,Cu100_MCMC_frame_09_00,Cu Coverage,train,98,Cu80C9O9,1
+212,Cu100_MCMC_frame_09_01,Cu Coverage,train,98,Cu80C9O9,1
+213,Cu100_MCMC_frame_09_02,Cu Coverage,validation,98,Cu80C9O9,1
+214,Cu100_MCMC_frame_09_03,Cu Coverage,train,98,Cu80C9O9,1
+215,Cu110_3x3x3_1,Cu Metal Surface,train,27,Cu27,1
+216,Cu110_3x3x3_10,Cu Metal Surface,train,24,Cu24,1
+217,Cu110_3x3x3_11,Cu Metal Surface,train,24,Cu24,1
+218,Cu110_3x3x3_12,Cu Metal Surface,train,26,Cu26,1
+219,Cu110_3x3x3_13,Cu Metal Surface,train,24,Cu24,1
+220,Cu110_3x3x3_14,Cu Metal Surface,train,24,Cu24,1
+221,Cu110_3x3x3_15,Cu Metal Surface,train,24,Cu24,1
+222,Cu110_3x3x3_16,Cu Metal Surface,train,25,Cu25,1
+223,Cu110_3x3x3_17,Cu Metal Surface,train,24,Cu24,1
+224,Cu110_3x3x3_18,Cu Metal Surface,train,24,Cu24,1
+225,Cu110_3x3x3_19,Cu Metal Surface,validation,24,Cu24,1
+226,Cu110_3x3x3_2,Cu Metal Surface,train,25,Cu25,1
+227,Cu110_3x3x3_20,Cu Metal Surface,train,24,Cu24,1
+228,Cu110_3x3x3_21,Cu Metal Surface,train,23,Cu23,1
+229,Cu110_3x3x3_22,Cu Metal Surface,train,23,Cu23,1
+230,Cu110_3x3x3_23,Cu Metal Surface,train,25,Cu25,1
+231,Cu110_3x3x3_24,Cu Metal Surface,train,23,Cu23,1
+232,Cu110_3x3x3_25,Cu Metal Surface,train,23,Cu23,1
+233,Cu110_3x3x3_26,Cu Metal Surface,train,23,Cu23,1
+234,Cu110_3x3x3_27,Cu Metal Surface,train,23,Cu23,1
+235,Cu110_3x3x3_28,Cu Metal Surface,train,23,Cu23,1
+236,Cu110_3x3x3_29,Cu Metal Surface,train,23,Cu23,1
+237,Cu110_3x3x3_3,Cu Metal Surface,train,24,Cu24,1
+238,Cu110_3x3x3_30,Cu Metal Surface,train,23,Cu23,1
+239,Cu110_3x3x3_31,Cu Metal Surface,train,23,Cu23,1
+240,Cu110_3x3x3_32,Cu Metal Surface,train,23,Cu23,1
+241,Cu110_3x3x3_33,Cu Metal Surface,train,23,Cu23,1
+242,Cu110_3x3x3_34,Cu Metal Surface,train,25,Cu25,1
+243,Cu110_3x3x3_35,Cu Metal Surface,train,23,Cu23,1
+244,Cu110_3x3x3_36,Cu Metal Surface,train,25,Cu25,1
+245,Cu110_3x3x3_37,Cu Metal Surface,train,24,Cu24,1
+246,Cu110_3x3x3_38,Cu Metal Surface,train,24,Cu24,1
+247,Cu110_3x3x3_39,Cu Metal Surface,train,24,Cu24,1
+248,Cu110_3x3x3_4,Cu Metal Surface,train,24,Cu24,1
+249,Cu110_3x3x3_40,Cu Metal Surface,train,24,Cu24,1
+250,Cu110_3x3x3_41,Cu Metal Surface,train,23,Cu23,1
+251,Cu110_3x3x3_42,Cu Metal Surface,train,23,Cu23,1
+252,Cu110_3x3x3_43,Cu Metal Surface,train,23,Cu23,1
+253,Cu110_3x3x3_44,Cu Metal Surface,train,23,Cu23,1
+254,Cu110_3x3x3_45,Cu Metal Surface,train,25,Cu25,1
+255,Cu110_3x3x3_46,Cu Metal Surface,validation,23,Cu23,1
+256,Cu110_3x3x3_47,Cu Metal Surface,train,23,Cu23,1
+257,Cu110_3x3x3_48,Cu Metal Surface,validation,23,Cu23,1
+258,Cu110_3x3x3_49,Cu Metal Surface,train,23,Cu23,1
+259,Cu110_3x3x3_5,Cu Metal Surface,train,24,Cu24,1
+260,Cu110_3x3x3_50,Cu Metal Surface,train,25,Cu25,1
+261,Cu110_3x3x3_51,Cu Metal Surface,train,24,Cu24,1
+262,Cu110_3x3x3_52,Cu Metal Surface,train,24,Cu24,1
+263,Cu110_3x3x3_53,Cu Metal Surface,train,24,Cu24,1
+264,Cu110_3x3x3_54,Cu Metal Surface,train,24,Cu24,1
+265,Cu110_3x3x3_55,Cu Metal Surface,train,23,Cu23,1
+266,Cu110_3x3x3_56,Cu Metal Surface,train,26,Cu26,1
+267,Cu110_3x3x3_57,Cu Metal Surface,train,23,Cu23,1
+268,Cu110_3x3x3_58,Cu Metal Surface,train,23,Cu23,1
+269,Cu110_3x3x3_59,Cu Metal Surface,train,23,Cu23,1
+270,Cu110_3x3x3_6,Cu Metal Surface,train,24,Cu24,1
+271,Cu110_3x3x3_60,Cu Metal Surface,train,23,Cu23,1
+272,Cu110_3x3x3_61,Cu Metal Surface,train,23,Cu23,1
+273,Cu110_3x3x3_62,Cu Metal Surface,train,23,Cu23,1
+274,Cu110_3x3x3_63,Cu Metal Surface,train,25,Cu25,1
+275,Cu110_3x3x3_64,Cu Metal Surface,train,25,Cu25,1
+276,Cu110_3x3x3_65,Cu Metal Surface,train,25,Cu25,1
+277,Cu110_3x3x3_7,Cu Metal Surface,validation,24,Cu24,1
+278,Cu110_3x3x3_8,Cu Metal Surface,train,24,Cu24,1
+279,Cu110_3x3x3_9,Cu Metal Surface,train,24,Cu24,1
+280,Cu110_3x3x4_1,Cu Metal Surface,train,36,Cu36,1
+281,Cu110_3x3x4_10,Cu Metal Surface,train,33,Cu33,1
+282,Cu110_3x3x4_11,Cu Metal Surface,train,33,Cu33,1
+283,Cu110_3x3x4_12,Cu Metal Surface,train,35,Cu35,1
+284,Cu110_3x3x4_13,Cu Metal Surface,train,33,Cu33,1
+285,Cu110_3x3x4_14,Cu Metal Surface,train,33,Cu33,1
+286,Cu110_3x3x4_15,Cu Metal Surface,train,33,Cu33,1
+287,Cu110_3x3x4_16,Cu Metal Surface,train,34,Cu34,1
+288,Cu110_3x3x4_17,Cu Metal Surface,train,33,Cu33,1
+289,Cu110_3x3x4_18,Cu Metal Surface,train,33,Cu33,1
+290,Cu110_3x3x4_19,Cu Metal Surface,train,33,Cu33,1
+291,Cu110_3x3x4_2,Cu Metal Surface,train,34,Cu34,1
+292,Cu110_3x3x4_20,Cu Metal Surface,train,33,Cu33,1
+293,Cu110_3x3x4_21,Cu Metal Surface,train,32,Cu32,1
+294,Cu110_3x3x4_22,Cu Metal Surface,train,32,Cu32,1
+295,Cu110_3x3x4_23,Cu Metal Surface,train,34,Cu34,1
+296,Cu110_3x3x4_24,Cu Metal Surface,train,32,Cu32,1
+297,Cu110_3x3x4_25,Cu Metal Surface,train,32,Cu32,1
+298,Cu110_3x3x4_26,Cu Metal Surface,train,32,Cu32,1
+299,Cu110_3x3x4_27,Cu Metal Surface,validation,32,Cu32,1
+300,Cu110_3x3x4_28,Cu Metal Surface,train,32,Cu32,1
+301,Cu110_3x3x4_29,Cu Metal Surface,train,32,Cu32,1
+302,Cu110_3x3x4_3,Cu Metal Surface,train,33,Cu33,1
+303,Cu110_3x3x4_30,Cu Metal Surface,train,32,Cu32,1
+304,Cu110_3x3x4_31,Cu Metal Surface,train,32,Cu32,1
+305,Cu110_3x3x4_32,Cu Metal Surface,train,32,Cu32,1
+306,Cu110_3x3x4_33,Cu Metal Surface,train,32,Cu32,1
+307,Cu110_3x3x4_34,Cu Metal Surface,train,34,Cu34,1
+308,Cu110_3x3x4_35,Cu Metal Surface,train,32,Cu32,1
+309,Cu110_3x3x4_36,Cu Metal Surface,train,34,Cu34,1
+310,Cu110_3x3x4_37,Cu Metal Surface,train,33,Cu33,1
+311,Cu110_3x3x4_38,Cu Metal Surface,train,33,Cu33,1
+312,Cu110_3x3x4_39,Cu Metal Surface,train,33,Cu33,1
+313,Cu110_3x3x4_4,Cu Metal Surface,train,33,Cu33,1
+314,Cu110_3x3x4_40,Cu Metal Surface,train,33,Cu33,1
+315,Cu110_3x3x4_41,Cu Metal Surface,train,32,Cu32,1
+316,Cu110_3x3x4_42,Cu Metal Surface,train,32,Cu32,1
+317,Cu110_3x3x4_43,Cu Metal Surface,train,32,Cu32,1
+318,Cu110_3x3x4_44,Cu Metal Surface,train,32,Cu32,1
+319,Cu110_3x3x4_45,Cu Metal Surface,train,34,Cu34,1
+320,Cu110_3x3x4_46,Cu Metal Surface,train,32,Cu32,1
+321,Cu110_3x3x4_47,Cu Metal Surface,train,32,Cu32,1
+322,Cu110_3x3x4_48,Cu Metal Surface,train,32,Cu32,1
+323,Cu110_3x3x4_49,Cu Metal Surface,train,32,Cu32,1
+324,Cu110_3x3x4_5,Cu Metal Surface,train,33,Cu33,1
+325,Cu110_3x3x4_50,Cu Metal Surface,train,34,Cu34,1
+326,Cu110_3x3x4_51,Cu Metal Surface,train,33,Cu33,1
+327,Cu110_3x3x4_52,Cu Metal Surface,train,33,Cu33,1
+328,Cu110_3x3x4_53,Cu Metal Surface,train,33,Cu33,1
+329,Cu110_3x3x4_54,Cu Metal Surface,train,33,Cu33,1
+330,Cu110_3x3x4_55,Cu Metal Surface,train,32,Cu32,1
+331,Cu110_3x3x4_56,Cu Metal Surface,train,35,Cu35,1
+332,Cu110_3x3x4_57,Cu Metal Surface,train,32,Cu32,1
+333,Cu110_3x3x4_58,Cu Metal Surface,train,32,Cu32,1
+334,Cu110_3x3x4_59,Cu Metal Surface,train,32,Cu32,1
+335,Cu110_3x3x4_6,Cu Metal Surface,train,33,Cu33,1
+336,Cu110_3x3x4_60,Cu Metal Surface,train,32,Cu32,1
+337,Cu110_3x3x4_61,Cu Metal Surface,train,32,Cu32,1
+338,Cu110_3x3x4_62,Cu Metal Surface,train,32,Cu32,1
+339,Cu110_3x3x4_63,Cu Metal Surface,train,34,Cu34,1
+340,Cu110_3x3x4_64,Cu Metal Surface,train,34,Cu34,1
+341,Cu110_3x3x4_65,Cu Metal Surface,train,34,Cu34,1
+342,Cu110_3x3x4_7,Cu Metal Surface,train,33,Cu33,1
+343,Cu110_3x3x4_8,Cu Metal Surface,train,33,Cu33,1
+344,Cu110_3x3x4_9,Cu Metal Surface,train,33,Cu33,1
+345,Cu110_3x3x5_1,Cu Metal Surface,train,45,Cu45,1
+346,Cu110_3x3x5_10,Cu Metal Surface,train,43,Cu43,1
+347,Cu110_3x3x5_11,Cu Metal Surface,train,42,Cu42,1
+348,Cu110_3x3x5_12,Cu Metal Surface,train,42,Cu42,1
+349,Cu110_3x3x5_13,Cu Metal Surface,train,42,Cu42,1
+350,Cu110_3x3x5_14,Cu Metal Surface,train,42,Cu42,1
+351,Cu110_3x3x5_15,Cu Metal Surface,train,42,Cu42,1
+352,Cu110_3x3x5_16,Cu Metal Surface,train,42,Cu42,1
+353,Cu110_3x3x5_17,Cu Metal Surface,train,42,Cu42,1
+354,Cu110_3x3x5_18,Cu Metal Surface,train,42,Cu42,1
+355,Cu110_3x3x5_19,Cu Metal Surface,train,42,Cu42,1
+356,Cu110_3x3x5_2,Cu Metal Surface,train,44,Cu44,1
+357,Cu110_3x3x5_20,Cu Metal Surface,train,42,Cu42,1
+358,Cu110_3x3x5_21,Cu Metal Surface,train,42,Cu42,1
+359,Cu110_3x3x5_22,Cu Metal Surface,train,42,Cu42,1
+360,Cu110_3x3x5_23,Cu Metal Surface,train,43,Cu43,1
+361,Cu110_3x3x5_24,Cu Metal Surface,train,42,Cu42,1
+362,Cu110_3x3x5_25,Cu Metal Surface,train,42,Cu42,1
+363,Cu110_3x3x5_26,Cu Metal Surface,train,42,Cu42,1
+364,Cu110_3x3x5_27,Cu Metal Surface,train,42,Cu42,1
+365,Cu110_3x3x5_28,Cu Metal Surface,train,41,Cu41,1
+366,Cu110_3x3x5_29,Cu Metal Surface,train,41,Cu41,1
+367,Cu110_3x3x5_3,Cu Metal Surface,train,43,Cu43,1
+368,Cu110_3x3x5_30,Cu Metal Surface,train,41,Cu41,1
+369,Cu110_3x3x5_31,Cu Metal Surface,train,41,Cu41,1
+370,Cu110_3x3x5_32,Cu Metal Surface,train,41,Cu41,1
+371,Cu110_3x3x5_33,Cu Metal Surface,train,41,Cu41,1
+372,Cu110_3x3x5_34,Cu Metal Surface,train,41,Cu41,1
+373,Cu110_3x3x5_35,Cu Metal Surface,train,41,Cu41,1
+374,Cu110_3x3x5_36,Cu Metal Surface,train,41,Cu41,1
+375,Cu110_3x3x5_37,Cu Metal Surface,train,41,Cu41,1
+376,Cu110_3x3x5_38,Cu Metal Surface,train,41,Cu41,1
+377,Cu110_3x3x5_39,Cu Metal Surface,train,41,Cu41,1
+378,Cu110_3x3x5_4,Cu Metal Surface,train,43,Cu43,1
+379,Cu110_3x3x5_40,Cu Metal Surface,train,41,Cu41,1
+380,Cu110_3x3x5_41,Cu Metal Surface,train,43,Cu43,1
+381,Cu110_3x3x5_42,Cu Metal Surface,train,42,Cu42,1
+382,Cu110_3x3x5_43,Cu Metal Surface,train,42,Cu42,1
+383,Cu110_3x3x5_44,Cu Metal Surface,train,42,Cu42,1
+384,Cu110_3x3x5_45,Cu Metal Surface,train,42,Cu42,1
+385,Cu110_3x3x5_46,Cu Metal Surface,train,41,Cu41,1
+386,Cu110_3x3x5_47,Cu Metal Surface,train,41,Cu41,1
+387,Cu110_3x3x5_48,Cu Metal Surface,train,41,Cu41,1
+388,Cu110_3x3x5_49,Cu Metal Surface,train,41,Cu41,1
+389,Cu110_3x3x5_5,Cu Metal Surface,train,43,Cu43,1
+390,Cu110_3x3x5_50,Cu Metal Surface,train,41,Cu41,1
+391,Cu110_3x3x5_51,Cu Metal Surface,train,41,Cu41,1
+392,Cu110_3x3x5_52,Cu Metal Surface,train,41,Cu41,1
+393,Cu110_3x3x5_53,Cu Metal Surface,train,41,Cu41,1
+394,Cu110_3x3x5_54,Cu Metal Surface,train,43,Cu43,1
+395,Cu110_3x3x5_55,Cu Metal Surface,train,42,Cu42,1
+396,Cu110_3x3x5_56,Cu Metal Surface,train,42,Cu42,1
+397,Cu110_3x3x5_57,Cu Metal Surface,train,42,Cu42,1
+398,Cu110_3x3x5_58,Cu Metal Surface,train,42,Cu42,1
+399,Cu110_3x3x5_59,Cu Metal Surface,train,41,Cu41,1
+400,Cu110_3x3x5_6,Cu Metal Surface,train,44,Cu44,1
+401,Cu110_3x3x5_60,Cu Metal Surface,train,41,Cu41,1
+402,Cu110_3x3x5_61,Cu Metal Surface,train,41,Cu41,1
+403,Cu110_3x3x5_62,Cu Metal Surface,train,41,Cu41,1
+404,Cu110_3x3x5_63,Cu Metal Surface,train,41,Cu41,1
+405,Cu110_3x3x5_64,Cu Metal Surface,train,41,Cu41,1
+406,Cu110_3x3x5_65,Cu Metal Surface,train,41,Cu41,1
+407,Cu110_3x3x5_7,Cu Metal Surface,train,43,Cu43,1
+408,Cu110_3x3x5_8,Cu Metal Surface,train,43,Cu43,1
+409,Cu110_3x3x5_9,Cu Metal Surface,train,43,Cu43,1
+410,Cu111_1x1x3,Cu Metal Surface,train,3,Cu3,1
+411,Cu111_1x1x4,Cu Metal Surface,train,4,Cu4,1
+412,Cu111_1x1x5,Cu Metal Surface,train,5,Cu5,1
+413,Cu111_3x3x3_1,Cu Metal Surface,train,27,Cu27,1
+414,Cu111_3x3x3_10,Cu Metal Surface,train,24,Cu24,1
+415,Cu111_3x3x3_11,Cu Metal Surface,train,24,Cu24,1
+416,Cu111_3x3x3_12,Cu Metal Surface,train,24,Cu24,1
+417,Cu111_3x3x3_13,Cu Metal Surface,train,24,Cu24,1
+418,Cu111_3x3x3_14,Cu Metal Surface,train,24,Cu24,1
+419,Cu111_3x3x3_15,Cu Metal Surface,train,24,Cu24,1
+420,Cu111_3x3x3_16,Cu Metal Surface,train,25,Cu25,1
+421,Cu111_3x3x3_17,Cu Metal Surface,train,24,Cu24,1
+422,Cu111_3x3x3_18,Cu Metal Surface,train,24,Cu24,1
+423,Cu111_3x3x3_19,Cu Metal Surface,train,24,Cu24,1
+424,Cu111_3x3x3_2,Cu Metal Surface,train,26,Cu26,1
+425,Cu111_3x3x3_20,Cu Metal Surface,train,24,Cu24,1
+426,Cu111_3x3x3_21,Cu Metal Surface,train,24,Cu24,1
+427,Cu111_3x3x3_22,Cu Metal Surface,train,24,Cu24,1
+428,Cu111_3x3x3_23,Cu Metal Surface,train,23,Cu23,1
+429,Cu111_3x3x3_24,Cu Metal Surface,train,23,Cu23,1
+430,Cu111_3x3x3_25,Cu Metal Surface,train,23,Cu23,1
+431,Cu111_3x3x3_26,Cu Metal Surface,train,23,Cu23,1
+432,Cu111_3x3x3_27,Cu Metal Surface,train,23,Cu23,1
+433,Cu111_3x3x3_28,Cu Metal Surface,train,23,Cu23,1
+434,Cu111_3x3x3_29,Cu Metal Surface,train,23,Cu23,1
+435,Cu111_3x3x3_3,Cu Metal Surface,train,25,Cu25,1
+436,Cu111_3x3x3_30,Cu Metal Surface,train,23,Cu23,1
+437,Cu111_3x3x3_31,Cu Metal Surface,train,23,Cu23,1
+438,Cu111_3x3x3_32,Cu Metal Surface,train,23,Cu23,1
+439,Cu111_3x3x3_33,Cu Metal Surface,train,23,Cu23,1
+440,Cu111_3x3x3_34,Cu Metal Surface,validation,23,Cu23,1
+441,Cu111_3x3x3_35,Cu Metal Surface,train,23,Cu23,1
+442,Cu111_3x3x3_36,Cu Metal Surface,train,25,Cu25,1
+443,Cu111_3x3x3_37,Cu Metal Surface,train,24,Cu24,1
+444,Cu111_3x3x3_38,Cu Metal Surface,train,23,Cu23,1
+445,Cu111_3x3x3_4,Cu Metal Surface,train,25,Cu25,1
+446,Cu111_3x3x3_5,Cu Metal Surface,train,26,Cu26,1
+447,Cu111_3x3x3_6,Cu Metal Surface,train,25,Cu25,1
+448,Cu111_3x3x3_7,Cu Metal Surface,train,25,Cu25,1
+449,Cu111_3x3x3_8,Cu Metal Surface,train,25,Cu25,1
+450,Cu111_3x3x3_9,Cu Metal Surface,train,24,Cu24,1
+451,Cu111_3x3x4_1,Cu Metal Surface,train,36,Cu36,1
+452,Cu111_3x3x4_10,Cu Metal Surface,train,33,Cu33,1
+453,Cu111_3x3x4_11,Cu Metal Surface,train,33,Cu33,1
+454,Cu111_3x3x4_12,Cu Metal Surface,train,35,Cu35,1
+455,Cu111_3x3x4_13,Cu Metal Surface,train,33,Cu33,1
+456,Cu111_3x3x4_14,Cu Metal Surface,train,33,Cu33,1
+457,Cu111_3x3x4_15,Cu Metal Surface,train,33,Cu33,1
+458,Cu111_3x3x4_16,Cu Metal Surface,train,32,Cu32,1
+459,Cu111_3x3x4_17,Cu Metal Surface,train,32,Cu32,1
+460,Cu111_3x3x4_18,Cu Metal Surface,train,32,Cu32,1
+461,Cu111_3x3x4_19,Cu Metal Surface,train,32,Cu32,1
+462,Cu111_3x3x4_2,Cu Metal Surface,train,33,Cu33,1
+463,Cu111_3x3x4_20,Cu Metal Surface,train,32,Cu32,1
+464,Cu111_3x3x4_21,Cu Metal Surface,train,32,Cu32,1
+465,Cu111_3x3x4_22,Cu Metal Surface,train,32,Cu32,1
+466,Cu111_3x3x4_23,Cu Metal Surface,train,34,Cu34,1
+467,Cu111_3x3x4_24,Cu Metal Surface,train,32,Cu32,1
+468,Cu111_3x3x4_25,Cu Metal Surface,train,32,Cu32,1
+469,Cu111_3x3x4_26,Cu Metal Surface,train,32,Cu32,1
+470,Cu111_3x3x4_27,Cu Metal Surface,train,32,Cu32,1
+471,Cu111_3x3x4_28,Cu Metal Surface,validation,32,Cu32,1
+472,Cu111_3x3x4_29,Cu Metal Surface,train,32,Cu32,1
+473,Cu111_3x3x4_3,Cu Metal Surface,validation,33,Cu33,1
+474,Cu111_3x3x4_30,Cu Metal Surface,train,34,Cu34,1
+475,Cu111_3x3x4_31,Cu Metal Surface,train,33,Cu33,1
+476,Cu111_3x3x4_32,Cu Metal Surface,train,32,Cu32,1
+477,Cu111_3x3x4_33,Cu Metal Surface,train,34,Cu34,1
+478,Cu111_3x3x4_34,Cu Metal Surface,train,35,Cu35,1
+479,Cu111_3x3x4_35,Cu Metal Surface,train,34,Cu34,1
+480,Cu111_3x3x4_36,Cu Metal Surface,train,34,Cu34,1
+481,Cu111_3x3x4_37,Cu Metal Surface,train,34,Cu34,1
+482,Cu111_3x3x4_38,Cu Metal Surface,train,33,Cu33,1
+483,Cu111_3x3x4_4,Cu Metal Surface,train,33,Cu33,1
+484,Cu111_3x3x4_5,Cu Metal Surface,train,33,Cu33,1
+485,Cu111_3x3x4_6,Cu Metal Surface,train,33,Cu33,1
+486,Cu111_3x3x4_7,Cu Metal Surface,train,33,Cu33,1
+487,Cu111_3x3x4_8,Cu Metal Surface,train,34,Cu34,1
+488,Cu111_3x3x4_9,Cu Metal Surface,train,33,Cu33,1
+489,Cu111_3x3x5_1,Cu Metal Surface,train,45,Cu45,1
+490,Cu111_3x3x5_10,Cu Metal Surface,train,42,Cu42,1
+491,Cu111_3x3x5_11,Cu Metal Surface,train,42,Cu42,1
+492,Cu111_3x3x5_12,Cu Metal Surface,train,42,Cu42,1
+493,Cu111_3x3x5_13,Cu Metal Surface,train,42,Cu42,1
+494,Cu111_3x3x5_14,Cu Metal Surface,train,42,Cu42,1
+495,Cu111_3x3x5_15,Cu Metal Surface,validation,42,Cu42,1
+496,Cu111_3x3x5_16,Cu Metal Surface,train,43,Cu43,1
+497,Cu111_3x3x5_17,Cu Metal Surface,validation,42,Cu42,1
+498,Cu111_3x3x5_18,Cu Metal Surface,train,42,Cu42,1
+499,Cu111_3x3x5_19,Cu Metal Surface,train,42,Cu42,1
+500,Cu111_3x3x5_2,Cu Metal Surface,train,44,Cu44,1
+501,Cu111_3x3x5_20,Cu Metal Surface,train,42,Cu42,1
+502,Cu111_3x3x5_21,Cu Metal Surface,train,42,Cu42,1
+503,Cu111_3x3x5_22,Cu Metal Surface,train,42,Cu42,1
+504,Cu111_3x3x5_23,Cu Metal Surface,train,41,Cu41,1
+505,Cu111_3x3x5_24,Cu Metal Surface,train,41,Cu41,1
+506,Cu111_3x3x5_25,Cu Metal Surface,train,41,Cu41,1
+507,Cu111_3x3x5_26,Cu Metal Surface,train,41,Cu41,1
+508,Cu111_3x3x5_27,Cu Metal Surface,train,41,Cu41,1
+509,Cu111_3x3x5_28,Cu Metal Surface,train,41,Cu41,1
+510,Cu111_3x3x5_29,Cu Metal Surface,train,41,Cu41,1
+511,Cu111_3x3x5_3,Cu Metal Surface,train,43,Cu43,1
+512,Cu111_3x3x5_30,Cu Metal Surface,train,41,Cu41,1
+513,Cu111_3x3x5_31,Cu Metal Surface,train,41,Cu41,1
+514,Cu111_3x3x5_32,Cu Metal Surface,train,41,Cu41,1
+515,Cu111_3x3x5_33,Cu Metal Surface,train,41,Cu41,1
+516,Cu111_3x3x5_34,Cu Metal Surface,train,41,Cu41,1
+517,Cu111_3x3x5_35,Cu Metal Surface,train,41,Cu41,1
+518,Cu111_3x3x5_36,Cu Metal Surface,train,43,Cu43,1
+519,Cu111_3x3x5_37,Cu Metal Surface,train,42,Cu42,1
+520,Cu111_3x3x5_38,Cu Metal Surface,train,41,Cu41,1
+521,Cu111_3x3x5_4,Cu Metal Surface,train,43,Cu43,1
+522,Cu111_3x3x5_5,Cu Metal Surface,train,44,Cu44,1
+523,Cu111_3x3x5_6,Cu Metal Surface,train,43,Cu43,1
+524,Cu111_3x3x5_7,Cu Metal Surface,train,43,Cu43,1
+525,Cu111_3x3x5_8,Cu Metal Surface,train,43,Cu43,1
+526,Cu111_3x3x5_9,Cu Metal Surface,train,42,Cu42,1
+527,Cu111_MCMC_frame_03_00,Cu Coverage,train,86,Cu80C3O3,1
+528,Cu111_MCMC_frame_03_01,Cu Coverage,train,86,Cu80C3O3,1
+529,Cu111_MCMC_frame_03_02,Cu Coverage,train,86,Cu80C3O3,1
+530,Cu111_MCMC_frame_03_03,Cu Coverage,validation,86,Cu80C3O3,1
+531,Cu111_MCMC_frame_03_04,Cu Coverage,train,86,Cu80C3O3,1
+532,Cu111_MCMC_frame_03_05,Cu Coverage,train,86,Cu80C3O3,1
+533,Cu111_MCMC_frame_03_06,Cu Coverage,train,86,Cu80C3O3,1
+534,Cu111_MCMC_frame_03_07,Cu Coverage,validation,86,Cu80C3O3,1
+535,Cu111_MCMC_frame_03_08,Cu Coverage,train,86,Cu80C3O3,1
+536,Cu111_MCMC_frame_03_09,Cu Coverage,train,86,Cu80C3O3,1
+537,Cu111_MCMC_frame_04_00,Cu Coverage,train,88,Cu80C4O4,1
+538,Cu111_MCMC_frame_04_01,Cu Coverage,train,88,Cu80C4O4,1
+539,Cu111_MCMC_frame_04_02,Cu Coverage,train,88,Cu80C4O4,1
+540,Cu111_MCMC_frame_04_03,Cu Coverage,train,88,Cu80C4O4,1
+541,Cu111_MCMC_frame_04_04,Cu Coverage,train,88,Cu80C4O4,1
+542,Cu111_MCMC_frame_04_05,Cu Coverage,train,88,Cu80C4O4,1
+543,Cu111_MCMC_frame_04_06,Cu Coverage,train,88,Cu80C4O4,1
+544,Cu111_MCMC_frame_04_07,Cu Coverage,train,88,Cu80C4O4,1
+545,Cu111_MCMC_frame_04_08,Cu Coverage,train,88,Cu80C4O4,1
+546,Cu111_MCMC_frame_04_09,Cu Coverage,train,88,Cu80C4O4,1
+547,Cu111_MCMC_frame_05_00,Cu Coverage,train,90,Cu80C5O5,1
+548,Cu111_MCMC_frame_05_01,Cu Coverage,train,90,Cu80C5O5,1
+549,Cu111_MCMC_frame_05_02,Cu Coverage,train,90,Cu80C5O5,1
+550,Cu111_MCMC_frame_05_03,Cu Coverage,train,90,Cu80C5O5,1
+551,Cu111_MCMC_frame_05_04,Cu Coverage,train,90,Cu80C5O5,1
+552,Cu111_MCMC_frame_05_05,Cu Coverage,train,90,Cu80C5O5,1
+553,Cu111_MCMC_frame_05_06,Cu Coverage,train,90,Cu80C5O5,1
+554,Cu111_MCMC_frame_05_07,Cu Coverage,train,90,Cu80C5O5,1
+555,Cu111_MCMC_frame_05_08,Cu Coverage,train,90,Cu80C5O5,1
+556,Cu111_MCMC_frame_05_09,Cu Coverage,train,90,Cu80C5O5,1
+557,Cu111_MCMC_frame_06_00,Cu Coverage,train,92,Cu80C6O6,1
+558,Cu_+1pct_perturb_01,CuO/Cu Bulk,train,32,Cu32,0
+559,Cu_-1pct_perturb_01,CuO/Cu Bulk,test,32,Cu32,0
+560,Cu_+1pct_perturb_02,CuO/Cu Bulk,train,32,Cu32,0
+561,Cu_-1pct_perturb_02,CuO/Cu Bulk,test,32,Cu32,0
+562,Cu_+1pct_perturb_03,CuO/Cu Bulk,test,32,Cu32,0
+563,Cu_-1pct_perturb_03,CuO/Cu Bulk,train,32,Cu32,0
+564,Cu_+1pct_perturb_04,CuO/Cu Bulk,validation,32,Cu32,0
+565,Cu_-1pct_perturb_04,CuO/Cu Bulk,test,32,Cu32,0
+566,Cu_+1pct_perturb_05,CuO/Cu Bulk,train,32,Cu32,0
+567,Cu_-1pct_perturb_05,CuO/Cu Bulk,train,32,Cu32,0
+568,Cu_+1pct_perturb_06,CuO/Cu Bulk,train,32,Cu32,0
+569,Cu_-1pct_perturb_06,CuO/Cu Bulk,train,32,Cu32,0
+570,Cu_+1pct_perturb_07,CuO/Cu Bulk,train,32,Cu32,0
+571,Cu_-1pct_perturb_07,CuO/Cu Bulk,train,32,Cu32,0
+572,Cu_+1pct_perturb_08,CuO/Cu Bulk,train,32,Cu32,0
+573,Cu_-1pct_perturb_08,CuO/Cu Bulk,train,32,Cu32,0
+574,Cu_+1pct_perturb_09,CuO/Cu Bulk,train,32,Cu32,0
+575,Cu_-1pct_perturb_09,CuO/Cu Bulk,test,32,Cu32,0
+576,Cu_+1pct_perturb_10,CuO/Cu Bulk,test,32,Cu32,0
+577,Cu_-1pct_perturb_10,CuO/Cu Bulk,test,32,Cu32,0
+578,Cu211_3x3x3_1,Cu Metal Surface,test,27,Cu27,1
+579,Cu211_3x3x3_10,Cu Metal Surface,test,25,Cu25,1
+580,Cu211_3x3x3_11,Cu Metal Surface,test,24,Cu24,1
+581,Cu211_3x3x3_12,Cu Metal Surface,test,24,Cu24,1
+582,Cu211_3x3x3_13,Cu Metal Surface,test,25,Cu25,1
+583,Cu211_3x3x3_2,Cu Metal Surface,test,24,Cu24,1
+584,Cu211_3x3x3_3,Cu Metal Surface,test,24,Cu24,1
+585,Cu211_3x3x3_4,Cu Metal Surface,test,23,Cu23,1
+586,Cu211_3x3x3_5,Cu Metal Surface,test,23,Cu23,1
+587,Cu211_3x3x3_6,Cu Metal Surface,test,26,Cu26,1
+588,Cu211_3x3x3_7,Cu Metal Surface,test,25,Cu25,1
+589,Cu211_3x3x3_8,Cu Metal Surface,test,26,Cu26,1
+590,Cu211_3x3x3_9,Cu Metal Surface,test,25,Cu25,1
+591,Cu211_3x3x4_1,Cu Metal Surface,test,36,Cu36,1
+592,Cu211_3x3x4_10,Cu Metal Surface,test,34,Cu34,1
+593,Cu211_3x3x4_11,Cu Metal Surface,test,33,Cu33,1
+594,Cu211_3x3x4_12,Cu Metal Surface,test,33,Cu33,1
+595,Cu211_3x3x4_13,Cu Metal Surface,test,34,Cu34,1
+596,Cu211_3x3x4_2,Cu Metal Surface,test,33,Cu33,1
+597,Cu211_3x3x4_3,Cu Metal Surface,test,33,Cu33,1
+598,Cu211_3x3x4_4,Cu Metal Surface,test,32,Cu32,1
+599,Cu211_3x3x4_5,Cu Metal Surface,test,32,Cu32,1
+600,Cu211_3x3x4_6,Cu Metal Surface,test,35,Cu35,1
+601,Cu211_3x3x4_7,Cu Metal Surface,test,34,Cu34,1
+602,Cu211_3x3x4_8,Cu Metal Surface,test,35,Cu35,1
+603,Cu211_3x3x4_9,Cu Metal Surface,test,34,Cu34,1
+604,Cu211_3x3x5_1,Cu Metal Surface,test,45,Cu45,1
+605,Cu211_3x3x5_10,Cu Metal Surface,test,42,Cu42,1
+606,Cu211_3x3x5_11,Cu Metal Surface,test,42,Cu42,1
+607,Cu211_3x3x5_12,Cu Metal Surface,test,41,Cu41,1
+608,Cu211_3x3x5_13,Cu Metal Surface,test,41,Cu41,1
+609,Cu211_3x3x5_2,Cu Metal Surface,test,44,Cu44,1
+610,Cu211_3x3x5_3,Cu Metal Surface,test,43,Cu43,1
+611,Cu211_3x3x5_4,Cu Metal Surface,test,44,Cu44,1
+612,Cu211_3x3x5_5,Cu Metal Surface,test,43,Cu43,1
+613,Cu211_3x3x5_6,Cu Metal Surface,test,43,Cu43,1
+614,Cu211_3x3x5_7,Cu Metal Surface,test,42,Cu42,1
+615,Cu211_3x3x5_8,Cu Metal Surface,test,42,Cu42,1
+616,Cu211_3x3x5_9,Cu Metal Surface,test,43,Cu43,1
+617,Cu211_MCMC_frame_02_00,Cu Coverage,train,108,Cu104C2O2,1
+618,Cu211_MCMC_frame_02_01,Cu Coverage,train,108,Cu104C2O2,1
+619,Cu211_MCMC_frame_02_02,Cu Coverage,train,108,Cu104C2O2,1
+620,Cu211_MCMC_frame_02_03,Cu Coverage,train,108,Cu104C2O2,1
+621,Cu211_MCMC_frame_02_04,Cu Coverage,train,108,Cu104C2O2,1
+622,Cu211_MCMC_frame_02_05,Cu Coverage,train,108,Cu104C2O2,1
+623,Cu211_MCMC_frame_02_06,Cu Coverage,train,108,Cu104C2O2,1
+624,Cu211_MCMC_frame_02_07,Cu Coverage,train,108,Cu104C2O2,1
+625,Cu211_MCMC_frame_02_08,Cu Coverage,train,108,Cu104C2O2,1
+626,Cu211_MCMC_frame_02_09,Cu Coverage,train,108,Cu104C2O2,1
+627,Cu211_MCMC_frame_03_00,Cu Coverage,train,110,Cu104C3O3,1
+628,Cu211_MCMC_frame_03_01,Cu Coverage,train,110,Cu104C3O3,1
+629,Cu211_MCMC_frame_03_02,Cu Coverage,train,110,Cu104C3O3,1
+630,Cu211_MCMC_frame_03_03,Cu Coverage,train,110,Cu104C3O3,1
+631,Cu211_MCMC_frame_03_04,Cu Coverage,train,110,Cu104C3O3,1
+632,Cu211_MCMC_frame_03_05,Cu Coverage,train,110,Cu104C3O3,1
+633,Cu211_MCMC_frame_03_06,Cu Coverage,train,110,Cu104C3O3,1
+634,Cu211_MCMC_frame_03_07,Cu Coverage,train,110,Cu104C3O3,1
+635,Cu211_MCMC_frame_03_08,Cu Coverage,train,110,Cu104C3O3,1
+636,Cu211_MCMC_frame_03_09,Cu Coverage,train,110,Cu104C3O3,1
+637,Cu211_MCMC_frame_04_00,Cu Coverage,train,112,Cu104C4O4,1
+638,Cu211_MCMC_frame_04_01,Cu Coverage,train,112,Cu104C4O4,1
+639,Cu211_MCMC_frame_04_02,Cu Coverage,train,112,Cu104C4O4,1
+640,Cu211_MCMC_frame_04_03,Cu Coverage,train,112,Cu104C4O4,1
+641,Cu211_MCMC_frame_04_04,Cu Coverage,train,112,Cu104C4O4,1
+642,Cu211_MCMC_frame_04_05,Cu Coverage,train,112,Cu104C4O4,1
+643,Cu211_MCMC_frame_04_06,Cu Coverage,train,112,Cu104C4O4,1
+644,Cu211_MCMC_frame_04_07,Cu Coverage,train,112,Cu104C4O4,1
+645,Cu211_MCMC_frame_04_08,Cu Coverage,train,112,Cu104C4O4,1
+646,Cu211_MCMC_frame_04_09,Cu Coverage,train,112,Cu104C4O4,1
+647,Cu211_MCMC_frame_05_00,Cu Coverage,train,114,Cu104C5O5,1
+648,Cu211_MCMC_frame_05_01,Cu Coverage,train,114,Cu104C5O5,1
+649,Cu211_MCMC_frame_05_02,Cu Coverage,train,114,Cu104C5O5,1
+650,Cu211_MCMC_frame_05_03,Cu Coverage,train,114,Cu104C5O5,1
+651,Cu211_MCMC_frame_05_04,Cu Coverage,train,114,Cu104C5O5,1
+652,Cu211_MCMC_frame_05_05,Cu Coverage,train,114,Cu104C5O5,1
+653,Cu211_MCMC_frame_05_06,Cu Coverage,train,114,Cu104C5O5,1
+654,Cu211_MCMC_frame_05_07,Cu Coverage,train,114,Cu104C5O5,1
+655,Cu211_MCMC_frame_05_08,Cu Coverage,train,114,Cu104C5O5,1
+656,Cu211_MCMC_frame_05_09,Cu Coverage,train,114,Cu104C5O5,1
+657,Cu211_MCMC_frame_06_00,Cu Coverage,train,116,Cu104C6O6,1
+658,Cu211_MCMC_frame_06_01,Cu Coverage,train,116,Cu104C6O6,1
+659,Cu211_MCMC_frame_06_02,Cu Coverage,train,116,Cu104C6O6,1
+660,Cu211_MCMC_frame_06_03,Cu Coverage,train,116,Cu104C6O6,1
+661,Cu211_MCMC_frame_06_04,Cu Coverage,train,116,Cu104C6O6,1
+662,Cu211_MCMC_frame_06_05,Cu Coverage,train,116,Cu104C6O6,1
+663,Cu211_MCMC_frame_06_06,Cu Coverage,validation,116,Cu104C6O6,1
+664,Cu211_MCMC_frame_06_07,Cu Coverage,train,116,Cu104C6O6,1
+665,Cu211_MCMC_frame_06_08,Cu Coverage,train,116,Cu104C6O6,1
+666,Cu211_MCMC_frame_06_09,Cu Coverage,train,116,Cu104C6O6,1
+667,Cu211_MCMC_frame_07_00,Cu Coverage,train,118,Cu104C7O7,1
+668,Cu211_MCMC_frame_07_01,Cu Coverage,train,118,Cu104C7O7,1
+669,Cu211_MCMC_frame_07_02,Cu Coverage,train,118,Cu104C7O7,1
+670,Cu211_MCMC_frame_07_03,Cu Coverage,train,118,Cu104C7O7,1
+671,Cu211_MCMC_frame_07_04,Cu Coverage,train,118,Cu104C7O7,1
+672,Cu211_MCMC_frame_07_05,Cu Coverage,train,118,Cu104C7O7,1
+673,Cu211_MCMC_frame_07_06,Cu Coverage,train,118,Cu104C7O7,1
+674,Cu211_MCMC_frame_07_07,Cu Coverage,train,118,Cu104C7O7,1
+675,Cu211_MCMC_frame_07_08,Cu Coverage,train,118,Cu104C7O7,1
+676,Cu211_MCMC_frame_07_09,Cu Coverage,train,118,Cu104C7O7,1
+677,Cu211_MCMC_frame_08_00,Cu Coverage,validation,120,Cu104C8O8,1
+678,Cu211_MCMC_frame_08_01,Cu Coverage,train,120,Cu104C8O8,1
+679,Cu211_MCMC_frame_08_02,Cu Coverage,train,120,Cu104C8O8,1
+680,Cu211_MCMC_frame_08_03,Cu Coverage,train,120,Cu104C8O8,1
+681,Cu211_MCMC_frame_08_04,Cu Coverage,train,120,Cu104C8O8,1
+682,Cu211_MCMC_frame_08_05,Cu Coverage,train,120,Cu104C8O8,1
+683,Cu211_MCMC_frame_08_06,Cu Coverage,train,120,Cu104C8O8,1
+684,Cu211_MCMC_frame_08_07,Cu Coverage,train,120,Cu104C8O8,1
+685,Cu211_MCMC_frame_08_08,Cu Coverage,train,120,Cu104C8O8,1
+686,Cu211_MCMC_frame_08_09,Cu Coverage,train,120,Cu104C8O8,1
+687,Cu211_MCMC_frame_09_00,Cu Coverage,train,122,Cu104C9O9,1
+688,Cu211_MCMC_frame_09_01,Cu Coverage,validation,122,Cu104C9O9,1
+689,Cu211_MCMC_frame_09_02,Cu Coverage,train,122,Cu104C9O9,1
+690,Cu2O_+0pct_perturb_01,CuO/Cu Bulk,train,48,Cu32O16,0
+691,Cu2O_+0pct_perturb_02,CuO/Cu Bulk,test,48,Cu32O16,0
+692,Cu2O_+0pct_perturb_03,CuO/Cu Bulk,train,48,Cu32O16,0
+693,Cu2O_+0pct_perturb_04,CuO/Cu Bulk,train,48,Cu32O16,0
+694,Cu2O_+0pct_perturb_05,CuO/Cu Bulk,train,48,Cu32O16,0
+695,Cu2O_+0pct_perturb_06,CuO/Cu Bulk,test,48,Cu32O16,0
+696,Cu2O_+0pct_perturb_07,CuO/Cu Bulk,train,48,Cu32O16,0
+697,Cu2O_+0pct_perturb_08,CuO/Cu Bulk,train,48,Cu32O16,0
+698,Cu2O_+0pct_perturb_09,CuO/Cu Bulk,train,48,Cu32O16,0
+699,Cu2O_+0pct_perturb_10,CuO/Cu Bulk,train,48,Cu32O16,0
+700,Cu2O_+1pct_perturb_01,CuO/Cu Bulk,train,48,Cu32O16,0
+701,Cu2O_-1pct_perturb_01,CuO/Cu Bulk,train,48,Cu32O16,0
+702,Cu2O_+1pct_perturb_02,CuO/Cu Bulk,train,48,Cu32O16,0
+703,Cu2O_-1pct_perturb_02,CuO/Cu Bulk,train,48,Cu32O16,0
+704,Cu2O_+1pct_perturb_03,CuO/Cu Bulk,train,48,Cu32O16,0
+705,Cu2O_-1pct_perturb_03,CuO/Cu Bulk,train,48,Cu32O16,0
+706,Cu2O_+1pct_perturb_04,CuO/Cu Bulk,train,48,Cu32O16,0
+707,Cu2O_-1pct_perturb_04,CuO/Cu Bulk,train,48,Cu32O16,0
+708,Cu2O_+1pct_perturb_05,CuO/Cu Bulk,train,48,Cu32O16,0
+709,Cu2O_-1pct_perturb_05,CuO/Cu Bulk,train,48,Cu32O16,0
+710,Cu2O_+1pct_perturb_06,CuO/Cu Bulk,train,48,Cu32O16,0
+711,Cu2O_-1pct_perturb_06,CuO/Cu Bulk,train,48,Cu32O16,0
+712,Cu2O_+1pct_perturb_07,CuO/Cu Bulk,train,48,Cu32O16,0
+713,Cu2O_-1pct_perturb_07,CuO/Cu Bulk,train,48,Cu32O16,0
+714,Cu2O_+1pct_perturb_08,CuO/Cu Bulk,test,48,Cu32O16,0
+715,Cu2O_-1pct_perturb_08,CuO/Cu Bulk,train,48,Cu32O16,0
+716,Cu2O_+1pct_perturb_09,CuO/Cu Bulk,train,48,Cu32O16,0
+717,Cu2O_-1pct_perturb_09,CuO/Cu Bulk,train,48,Cu32O16,0
+718,Cu2O_+1pct_perturb_10,CuO/Cu Bulk,train,48,Cu32O16,0
+719,Cu2O_-1pct_perturb_10,CuO/Cu Bulk,train,48,Cu32O16,0
+720,Cu2O_+2pct_perturb_01,CuO/Cu Bulk,train,48,Cu32O16,0
+721,Cu2O_-2pct_perturb_01,CuO/Cu Bulk,train,48,Cu32O16,0
+722,Cu2O_+2pct_perturb_02,CuO/Cu Bulk,train,48,Cu32O16,0
+723,Cu2O_-2pct_perturb_02,CuO/Cu Bulk,train,48,Cu32O16,0
+724,Cu2O_+2pct_perturb_03,CuO/Cu Bulk,test,48,Cu32O16,0
+725,Cu2O_-2pct_perturb_03,CuO/Cu Bulk,train,48,Cu32O16,0
+726,Cu2O_+2pct_perturb_04,CuO/Cu Bulk,train,48,Cu32O16,0
+727,Cu2O_-2pct_perturb_04,CuO/Cu Bulk,validation,48,Cu32O16,0
+728,Cu2O_+2pct_perturb_05,CuO/Cu Bulk,train,48,Cu32O16,0
+729,Cu2O_-2pct_perturb_05,CuO/Cu Bulk,test,48,Cu32O16,0
+730,Cu2O_+2pct_perturb_06,CuO/Cu Bulk,train,48,Cu32O16,0
+731,Cu2O_-2pct_perturb_06,CuO/Cu Bulk,test,48,Cu32O16,0
+732,Cu2O_+2pct_perturb_07,CuO/Cu Bulk,train,48,Cu32O16,0
+733,Cu2O_-2pct_perturb_07,CuO/Cu Bulk,train,48,Cu32O16,0
+734,Cu2O_+2pct_perturb_08,CuO/Cu Bulk,train,48,Cu32O16,0
+735,Cu2O_-2pct_perturb_08,CuO/Cu Bulk,test,48,Cu32O16,0
+736,Cu2O_+2pct_perturb_09,CuO/Cu Bulk,train,48,Cu32O16,0
+737,Cu2O_-2pct_perturb_09,CuO/Cu Bulk,test,48,Cu32O16,0
+738,Cu2O_+2pct_perturb_10,CuO/Cu Bulk,train,48,Cu32O16,0
+739,Cu2O_-2pct_perturb_10,CuO/Cu Bulk,train,48,Cu32O16,0
+740,Cu_+2pct_perturb_01,CuO/Cu Bulk,train,32,Cu32,0
+741,Cu_-2pct_perturb_01,CuO/Cu Bulk,test,32,Cu32,0
+742,Cu_+2pct_perturb_02,CuO/Cu Bulk,train,32,Cu32,0
+743,Cu_-2pct_perturb_02,CuO/Cu Bulk,train,32,Cu32,0
+744,Cu_+2pct_perturb_03,CuO/Cu Bulk,train,32,Cu32,0
+745,Cu_-2pct_perturb_03,CuO/Cu Bulk,train,32,Cu32,0
+746,Cu_+2pct_perturb_04,CuO/Cu Bulk,test,32,Cu32,0
+747,Cu_-2pct_perturb_04,CuO/Cu Bulk,train,32,Cu32,0
+748,Cu_+2pct_perturb_05,CuO/Cu Bulk,train,32,Cu32,0
+749,Cu_-2pct_perturb_05,CuO/Cu Bulk,train,32,Cu32,0
+750,Cu_+2pct_perturb_06,CuO/Cu Bulk,train,32,Cu32,0
+751,Cu_-2pct_perturb_06,CuO/Cu Bulk,train,32,Cu32,0
+752,Cu_+2pct_perturb_07,CuO/Cu Bulk,train,32,Cu32,0
+753,Cu_-2pct_perturb_07,CuO/Cu Bulk,train,32,Cu32,0
+754,Cu_+2pct_perturb_08,CuO/Cu Bulk,test,32,Cu32,0
+755,Cu_-2pct_perturb_08,CuO/Cu Bulk,train,32,Cu32,0
+756,Cu_+2pct_perturb_09,CuO/Cu Bulk,train,32,Cu32,0
+757,Cu_-2pct_perturb_09,CuO/Cu Bulk,train,32,Cu32,0
+758,Cu_+2pct_perturb_10,CuO/Cu Bulk,train,32,Cu32,0
+759,Cu_-2pct_perturb_10,CuO/Cu Bulk,train,32,Cu32,0
+760,Cu331_MCMC_frame_02_00,Cu Coverage,train,92,Cu88C2O2,1
+761,Cu331_MCMC_frame_02_01,Cu Coverage,train,92,Cu88C2O2,1
+762,Cu331_MCMC_frame_02_02,Cu Coverage,train,92,Cu88C2O2,1
+763,Cu331_MCMC_frame_02_03,Cu Coverage,train,92,Cu88C2O2,1
+764,Cu331_MCMC_frame_02_04,Cu Coverage,train,92,Cu88C2O2,1
+765,Cu331_MCMC_frame_02_05,Cu Coverage,train,92,Cu88C2O2,1
+766,Cu331_MCMC_frame_02_06,Cu Coverage,train,92,Cu88C2O2,1
+767,Cu331_MCMC_frame_02_07,Cu Coverage,train,92,Cu88C2O2,1
+768,Cu331_MCMC_frame_02_08,Cu Coverage,train,92,Cu88C2O2,1
+769,Cu331_MCMC_frame_02_09,Cu Coverage,train,92,Cu88C2O2,1
+770,Cu331_MCMC_frame_03_00,Cu Coverage,train,94,Cu88C3O3,1
+771,Cu331_MCMC_frame_03_01,Cu Coverage,train,94,Cu88C3O3,1
+772,Cu331_MCMC_frame_03_02,Cu Coverage,train,94,Cu88C3O3,1
+773,Cu331_MCMC_frame_03_03,Cu Coverage,train,94,Cu88C3O3,1
+774,Cu331_MCMC_frame_03_04,Cu Coverage,train,94,Cu88C3O3,1
+775,Cu331_MCMC_frame_03_05,Cu Coverage,train,94,Cu88C3O3,1
+776,Cu331_MCMC_frame_03_06,Cu Coverage,train,94,Cu88C3O3,1
+777,Cu331_MCMC_frame_03_07,Cu Coverage,train,94,Cu88C3O3,1
+778,Cu331_MCMC_frame_03_08,Cu Coverage,train,94,Cu88C3O3,1
+779,Cu331_MCMC_frame_03_09,Cu Coverage,train,94,Cu88C3O3,1
+780,Cu331_MCMC_frame_04_00,Cu Coverage,train,96,Cu88C4O4,1
+781,Cu331_MCMC_frame_04_01,Cu Coverage,train,96,Cu88C4O4,1
+782,Cu331_MCMC_frame_04_02,Cu Coverage,train,96,Cu88C4O4,1
+783,Cu331_MCMC_frame_04_03,Cu Coverage,train,96,Cu88C4O4,1
+784,Cu331_MCMC_frame_04_04,Cu Coverage,train,96,Cu88C4O4,1
+785,Cu331_MCMC_frame_04_05,Cu Coverage,train,96,Cu88C4O4,1
+786,Cu331_MCMC_frame_04_06,Cu Coverage,train,96,Cu88C4O4,1
+787,Cu331_MCMC_frame_04_07,Cu Coverage,validation,96,Cu88C4O4,1
+788,Cu331_MCMC_frame_04_08,Cu Coverage,train,96,Cu88C4O4,1
+789,Cu331_MCMC_frame_04_09,Cu Coverage,train,96,Cu88C4O4,1
+790,Cu331_MCMC_frame_05_00,Cu Coverage,train,98,Cu88C5O5,1
+791,Cu331_MCMC_frame_05_01,Cu Coverage,train,98,Cu88C5O5,1
+792,Cu331_MCMC_frame_05_02,Cu Coverage,train,98,Cu88C5O5,1
+793,Cu331_MCMC_frame_05_03,Cu Coverage,train,98,Cu88C5O5,1
+794,Cu331_MCMC_frame_05_04,Cu Coverage,train,98,Cu88C5O5,1
+795,Cu331_MCMC_frame_05_05,Cu Coverage,train,98,Cu88C5O5,1
+796,Cu331_MCMC_frame_05_06,Cu Coverage,train,98,Cu88C5O5,1
+797,Cu331_MCMC_frame_05_07,Cu Coverage,train,98,Cu88C5O5,1
+798,Cu331_MCMC_frame_05_08,Cu Coverage,train,98,Cu88C5O5,1
+799,Cu331_MCMC_frame_05_09,Cu Coverage,train,98,Cu88C5O5,1
+800,Cu331_MCMC_frame_06_00,Cu Coverage,train,100,Cu88C6O6,1
+801,Cu331_MCMC_frame_06_01,Cu Coverage,train,100,Cu88C6O6,1
+802,Cu331_MCMC_frame_06_02,Cu Coverage,train,100,Cu88C6O6,1
+803,Cu331_MCMC_frame_06_03,Cu Coverage,train,100,Cu88C6O6,1
+804,Cu331_MCMC_frame_06_04,Cu Coverage,train,100,Cu88C6O6,1
+805,Cu331_MCMC_frame_06_05,Cu Coverage,train,100,Cu88C6O6,1
+806,Cu331_MCMC_frame_06_06,Cu Coverage,train,100,Cu88C6O6,1
+807,Cu331_MCMC_frame_06_07,Cu Coverage,train,100,Cu88C6O6,1
+808,Cu331_MCMC_frame_06_08,Cu Coverage,train,100,Cu88C6O6,1
+809,Cu331_MCMC_frame_06_09,Cu Coverage,train,100,Cu88C6O6,1
+810,Cu331_MCMC_frame_07_00,Cu Coverage,train,102,Cu88C7O7,1
+811,Cu331_MCMC_frame_07_01,Cu Coverage,train,102,Cu88C7O7,1
+812,Cu331_MCMC_frame_07_02,Cu Coverage,train,102,Cu88C7O7,1
+813,Cu331_MCMC_frame_07_03,Cu Coverage,train,102,Cu88C7O7,1
+814,Cu331_MCMC_frame_07_04,Cu Coverage,train,102,Cu88C7O7,1
+815,Cu331_MCMC_frame_07_05,Cu Coverage,train,102,Cu88C7O7,1
+816,Cu331_MCMC_frame_07_06,Cu Coverage,train,102,Cu88C7O7,1
+817,Cu331_MCMC_frame_07_07,Cu Coverage,train,102,Cu88C7O7,1
+818,Cu331_MCMC_frame_07_08,Cu Coverage,train,102,Cu88C7O7,1
+819,Cu410_MCMC_frame_02_00,Cu Coverage,test,130,Cu126C2O2,1
+820,Cu410_MCMC_frame_02_01,Cu Coverage,test,130,Cu126C2O2,1
+821,Cu410_MCMC_frame_02_02,Cu Coverage,test,130,Cu126C2O2,1
+822,Cu410_MCMC_frame_02_03,Cu Coverage,test,130,Cu126C2O2,1
+823,Cu410_MCMC_frame_02_04,Cu Coverage,test,130,Cu126C2O2,1
+824,Cu410_MCMC_frame_02_05,Cu Coverage,test,130,Cu126C2O2,1
+825,Cu410_MCMC_frame_02_06,Cu Coverage,test,130,Cu126C2O2,1
+826,Cu410_MCMC_frame_02_07,Cu Coverage,test,130,Cu126C2O2,1
+827,Cu410_MCMC_frame_02_08,Cu Coverage,test,130,Cu126C2O2,1
+828,Cu410_MCMC_frame_02_09,Cu Coverage,test,130,Cu126C2O2,1
+829,Cu410_MCMC_frame_03_00,Cu Coverage,test,132,Cu126C3O3,1
+830,Cu410_MCMC_frame_03_01,Cu Coverage,test,132,Cu126C3O3,1
+831,Cu410_MCMC_frame_03_02,Cu Coverage,test,132,Cu126C3O3,1
+832,Cu410_MCMC_frame_03_03,Cu Coverage,test,132,Cu126C3O3,1
+833,Cu410_MCMC_frame_03_04,Cu Coverage,test,132,Cu126C3O3,1
+834,Cu410_MCMC_frame_03_05,Cu Coverage,test,132,Cu126C3O3,1
+835,Cu410_MCMC_frame_03_06,Cu Coverage,test,132,Cu126C3O3,1
+836,Cu410_MCMC_frame_03_07,Cu Coverage,test,132,Cu126C3O3,1
+837,Cu410_MCMC_frame_03_08,Cu Coverage,test,132,Cu126C3O3,1
+838,Cu410_MCMC_frame_03_09,Cu Coverage,test,132,Cu126C3O3,1
+839,Cu410_MCMC_frame_04_00,Cu Coverage,test,134,Cu126C4O4,1
+840,Cu410_MCMC_frame_04_01,Cu Coverage,test,134,Cu126C4O4,1
+841,Cu410_MCMC_frame_04_02,Cu Coverage,test,134,Cu126C4O4,1
+842,Cu410_MCMC_frame_04_03,Cu Coverage,test,134,Cu126C4O4,1
+843,Cu410_MCMC_frame_04_04,Cu Coverage,test,134,Cu126C4O4,1
+844,Cu410_MCMC_frame_04_05,Cu Coverage,test,134,Cu126C4O4,1
+845,Cu410_MCMC_frame_04_06,Cu Coverage,test,134,Cu126C4O4,1
+846,Cu410_MCMC_frame_04_07,Cu Coverage,test,134,Cu126C4O4,1
+847,Cu410_MCMC_frame_04_08,Cu Coverage,test,134,Cu126C4O4,1
+848,Cu410_MCMC_frame_04_09,Cu Coverage,test,134,Cu126C4O4,1
+849,Cu410_MCMC_frame_05_00,Cu Coverage,test,136,Cu126C5O5,1
+850,Cu410_MCMC_frame_05_01,Cu Coverage,test,136,Cu126C5O5,1
+851,Cu410_MCMC_frame_05_02,Cu Coverage,test,136,Cu126C5O5,1
+852,Cu410_MCMC_frame_05_03,Cu Coverage,test,136,Cu126C5O5,1
+853,Cu410_MCMC_frame_05_04,Cu Coverage,test,136,Cu126C5O5,1
+854,Cu410_MCMC_frame_05_05,Cu Coverage,test,136,Cu126C5O5,1
+855,Cu410_MCMC_frame_05_06,Cu Coverage,test,136,Cu126C5O5,1
+856,Cu410_MCMC_frame_05_07,Cu Coverage,test,136,Cu126C5O5,1
+857,Cu410_MCMC_frame_05_08,Cu Coverage,test,136,Cu126C5O5,1
+858,Cu410_MCMC_frame_05_09,Cu Coverage,test,136,Cu126C5O5,1
+859,Cu410_MCMC_frame_06_00,Cu Coverage,test,138,Cu126C6O6,1
+860,Cu410_MCMC_frame_06_01,Cu Coverage,test,138,Cu126C6O6,1
+861,Cu410_MCMC_frame_06_02,Cu Coverage,test,138,Cu126C6O6,1
+862,Cu410_MCMC_frame_06_03,Cu Coverage,test,138,Cu126C6O6,1
+863,Cu410_MCMC_frame_06_04,Cu Coverage,test,138,Cu126C6O6,1
+864,Cu410_MCMC_frame_06_05,Cu Coverage,test,138,Cu126C6O6,1
+865,Cu410_MCMC_frame_06_06,Cu Coverage,test,138,Cu126C6O6,1
+866,Cu410_MCMC_frame_06_07,Cu Coverage,test,138,Cu126C6O6,1
+867,Cu410_MCMC_frame_06_08,Cu Coverage,test,138,Cu126C6O6,1
+868,Cu410_MCMC_frame_06_09,Cu Coverage,test,138,Cu126C6O6,1
+869,Cu410_MCMC_frame_07_00,Cu Coverage,test,140,Cu126C7O7,1
+870,Cu410_MCMC_frame_07_01,Cu Coverage,test,140,Cu126C7O7,1
+871,Cu410_MCMC_frame_07_02,Cu Coverage,test,140,Cu126C7O7,1
+872,Cu410_MCMC_frame_07_03,Cu Coverage,test,140,Cu126C7O7,1
+873,Cu410_MCMC_frame_07_04,Cu Coverage,test,140,Cu126C7O7,1
+874,Cu410_MCMC_frame_07_05,Cu Coverage,test,140,Cu126C7O7,1
+875,Cu410_MCMC_frame_07_06,Cu Coverage,test,140,Cu126C7O7,1
+876,Cu410_MCMC_frame_07_07,Cu Coverage,test,140,Cu126C7O7,1
+877,Cu410_MCMC_frame_07_08,Cu Coverage,test,140,Cu126C7O7,1
+878,Cu410_MCMC_frame_07_09,Cu Coverage,test,140,Cu126C7O7,1
+879,Cu410_MCMC_frame_08_01,Cu Coverage,test,142,Cu126C8O8,1
+880,Cu410_MCMC_frame_08_02,Cu Coverage,test,142,Cu126C8O8,1
+881,Cu410_MCMC_frame_08_03,Cu Coverage,test,142,Cu126C8O8,1
+882,Cu410_MCMC_frame_08_04,Cu Coverage,test,142,Cu126C8O8,1
+883,Cu410_MCMC_frame_08_06,Cu Coverage,test,142,Cu126C8O8,1
+884,Cu410_MCMC_frame_08_07,Cu Coverage,test,142,Cu126C8O8,1
+885,Cu410_MCMC_frame_08_08,Cu Coverage,test,142,Cu126C8O8,1
+886,Cu410_MCMC_frame_08_09,Cu Coverage,test,142,Cu126C8O8,1
+887,Cu410_MCMC_frame_09_00,Cu Coverage,test,144,Cu126C9O9,1
+888,Cu410_MCMC_frame_09_01,Cu Coverage,test,144,Cu126C9O9,1
+889,Cu410_MCMC_frame_09_02,Cu Coverage,test,144,Cu126C9O9,1
+890,Cu410_MCMC_frame_09_03,Cu Coverage,test,144,Cu126C9O9,1
+891,Cu410_MCMC_frame_09_04,Cu Coverage,test,144,Cu126C9O9,1
+892,Cu410_MCMC_frame_09_05,Cu Coverage,test,144,Cu126C9O9,1
+893,Cu410_MCMC_frame_09_06,Cu Coverage,test,144,Cu126C9O9,1
+894,Cu410_MCMC_frame_09_07,Cu Coverage,test,144,Cu126C9O9,1
+895,Cu410_MCMC_frame_09_08,Cu Coverage,test,144,Cu126C9O9,1
+896,Cu410_MCMC_frame_09_09,Cu Coverage,test,144,Cu126C9O9,1
+897,Cu410_MCMC_frame_10_00,Cu Coverage,test,146,Cu126C10O10,1
+898,Cu410_MCMC_frame_10_01,Cu Coverage,test,146,Cu126C10O10,1
+899,Cu410_MCMC_frame_10_02,Cu Coverage,test,146,Cu126C10O10,1
+900,Cu410_MCMC_frame_10_03,Cu Coverage,test,146,Cu126C10O10,1
+901,Cu410_MCMC_frame_10_04,Cu Coverage,test,146,Cu126C10O10,1
+902,Cu410_MCMC_frame_10_05,Cu Coverage,test,146,Cu126C10O10,1
+903,Cu410_MCMC_frame_10_06,Cu Coverage,test,146,Cu126C10O10,1
+904,Cu410_MCMC_frame_10_07,Cu Coverage,test,146,Cu126C10O10,1
+905,Cu410_MCMC_frame_10_08,Cu Coverage,test,146,Cu126C10O10,1
+906,Cu410_MCMC_frame_10_09,Cu Coverage,test,146,Cu126C10O10,1
+907,Cu410_MCMC_frame_11_00,Cu Coverage,test,148,Cu126C11O11,1
+908,Cu410_MCMC_frame_11_01,Cu Coverage,test,148,Cu126C11O11,1
+909,Cu410_MCMC_frame_11_02,Cu Coverage,test,148,Cu126C11O11,1
+910,Cu410_MCMC_frame_11_03,Cu Coverage,test,148,Cu126C11O11,1
+911,Cu410_MCMC_frame_11_04,Cu Coverage,test,148,Cu126C11O11,1
+912,Cu410_MCMC_frame_11_05,Cu Coverage,test,148,Cu126C11O11,1
+913,Cu410_MCMC_frame_11_06,Cu Coverage,test,148,Cu126C11O11,1
+914,Cu410_MCMC_frame_11_07,Cu Coverage,test,148,Cu126C11O11,1
+915,Cu410_MCMC_frame_11_08,Cu Coverage,test,148,Cu126C11O11,1
+916,Cu64_C2_H3_O2,Cu+Adsorbate,train,71,Cu64C2H3O2,1
+917,Cu64_C2_H3_O2_1,Cu+Adsorbate,train,71,Cu64C2H3O2,1
+918,Cu64_C2_H3_O2_10,Cu+Adsorbate,test,71,Cu64C2H3O2,1
+919,Cu64_C2_H3_O2_11,Cu+Adsorbate,test,71,Cu64C2H3O2,1
+920,Cu64_C2_H3_O2_12,Cu+Adsorbate,train,71,Cu64C2H3O2,1
+921,Cu64_C2_H3_O2_13,Cu+Adsorbate,test,71,Cu64C2H3O2,1
+922,Cu64_C2_H3_O2_14,Cu+Adsorbate,train,71,Cu64C2H3O2,1
+923,Cu64_C2_H3_O2_15,Cu+Adsorbate,train,71,Cu64C2H3O2,1
+924,Cu64_C2_H3_O2_16,Cu+Adsorbate,train,71,Cu64C2H3O2,1
+925,Cu64_C2_H3_O2_17,Cu+Adsorbate,train,71,Cu64C2H3O2,1
+926,Cu64_C2_H3_O2_18,Cu+Adsorbate,train,71,Cu64C2H3O2,1
+927,Cu64_C2_H3_O2_19,Cu+Adsorbate,train,71,Cu64C2H3O2,1
+928,Cu64_C2_H3_O2_2,Cu+Adsorbate,test,71,Cu64C2H3O2,1
+929,Cu64_C2_H3_O2_20,Cu+Adsorbate,train,71,Cu64C2H3O2,1
+930,Cu64_C2_H3_O2_21,Cu+Adsorbate,train,71,Cu64C2H3O2,1
+931,Cu64_C2_H3_O2_22,Cu+Adsorbate,validation,71,Cu64C2H3O2,1
+932,Cu64_C2_H3_O2_23,Cu+Adsorbate,test,71,Cu64C2H3O2,1
+933,Cu64_C2_H3_O2_24,Cu+Adsorbate,train,71,Cu64C2H3O2,1
+934,Cu64_C2_H3_O2_25,Cu+Adsorbate,test,71,Cu64C2H3O2,1
+935,Cu64_C2_H3_O2_26,Cu+Adsorbate,test,71,Cu64C2H3O2,1
+936,Cu64_C2_H3_O2_27,Cu+Adsorbate,train,71,Cu64C2H3O2,1
+937,Cu64_C2_H3_O2_28,Cu+Adsorbate,train,71,Cu64C2H3O2,1
+938,Cu64_C2_H3_O2_29,Cu+Adsorbate,train,71,Cu64C2H3O2,1
+939,Cu64_C2_H3_O2_3,Cu+Adsorbate,test,71,Cu64C2H3O2,1
+940,Cu64_C2_H3_O2_30,Cu+Adsorbate,test,71,Cu64C2H3O2,1
+941,Cu64_C2_H3_O2_31,Cu+Adsorbate,train,71,Cu64C2H3O2,1
+942,Cu64_C2_H3_O2_32,Cu+Adsorbate,train,71,Cu64C2H3O2,1
+943,Cu64_C2_H3_O2_33,Cu+Adsorbate,test,71,Cu64C2H3O2,1
+944,Cu64_C2_H3_O2_4,Cu+Adsorbate,validation,71,Cu64C2H3O2,1
+945,Cu64_C2_H3_O2_5,Cu+Adsorbate,train,71,Cu64C2H3O2,1
+946,Cu64_C2_H3_O2_6,Cu+Adsorbate,train,71,Cu64C2H3O2,1
+947,Cu64_C2_H3_O2_7,Cu+Adsorbate,train,71,Cu64C2H3O2,1
+948,Cu64_C2_H3_O2_8,Cu+Adsorbate,train,71,Cu64C2H3O2,1
+949,Cu64_C2_H3_O2_9,Cu+Adsorbate,train,71,Cu64C2H3O2,1
+950,Cu711_MCMC_frame_02_00,Cu Coverage,test,76,Cu72C2O2,1
+951,Cu711_MCMC_frame_02_01,Cu Coverage,test,76,Cu72C2O2,1
+952,Cu711_MCMC_frame_02_02,Cu Coverage,test,76,Cu72C2O2,1
+953,Cu711_MCMC_frame_02_03,Cu Coverage,test,76,Cu72C2O2,1
+954,Cu711_MCMC_frame_02_04,Cu Coverage,test,76,Cu72C2O2,1
+955,Cu711_MCMC_frame_02_05,Cu Coverage,test,76,Cu72C2O2,1
+956,Cu711_MCMC_frame_02_06,Cu Coverage,test,76,Cu72C2O2,1
+957,Cu711_MCMC_frame_02_07,Cu Coverage,test,76,Cu72C2O2,1
+958,Cu711_MCMC_frame_02_08,Cu Coverage,test,76,Cu72C2O2,1
+959,Cu711_MCMC_frame_02_09,Cu Coverage,test,76,Cu72C2O2,1
+960,Cu711_MCMC_frame_03_00,Cu Coverage,test,78,Cu72C3O3,1
+961,Cu711_MCMC_frame_03_01,Cu Coverage,test,78,Cu72C3O3,1
+962,Cu711_MCMC_frame_03_02,Cu Coverage,test,78,Cu72C3O3,1
+963,Cu711_MCMC_frame_03_03,Cu Coverage,test,78,Cu72C3O3,1
+964,Cu711_MCMC_frame_03_04,Cu Coverage,test,78,Cu72C3O3,1
+965,Cu711_MCMC_frame_03_05,Cu Coverage,test,78,Cu72C3O3,1
+966,Cu711_MCMC_frame_03_06,Cu Coverage,test,78,Cu72C3O3,1
+967,Cu711_MCMC_frame_03_07,Cu Coverage,test,78,Cu72C3O3,1
+968,Cu711_MCMC_frame_03_08,Cu Coverage,test,78,Cu72C3O3,1
+969,Cu711_MCMC_frame_03_09,Cu Coverage,test,78,Cu72C3O3,1
+970,Cu711_MCMC_frame_04_00,Cu Coverage,test,80,Cu72C4O4,1
+971,Cu711_MCMC_frame_04_01,Cu Coverage,test,80,Cu72C4O4,1
+972,Cu711_MCMC_frame_04_02,Cu Coverage,test,80,Cu72C4O4,1
+973,Cu711_MCMC_frame_04_03,Cu Coverage,test,80,Cu72C4O4,1
+974,Cu711_MCMC_frame_04_04,Cu Coverage,test,80,Cu72C4O4,1
+975,Cu711_MCMC_frame_04_05,Cu Coverage,test,80,Cu72C4O4,1
+976,Cu711_MCMC_frame_04_06,Cu Coverage,test,80,Cu72C4O4,1
+977,Cu711_MCMC_frame_04_07,Cu Coverage,test,80,Cu72C4O4,1
+978,Cu711_MCMC_frame_04_08,Cu Coverage,test,80,Cu72C4O4,1
+979,Cu711_MCMC_frame_04_09,Cu Coverage,test,80,Cu72C4O4,1
+980,Cu711_MCMC_frame_05_00,Cu Coverage,test,82,Cu72C5O5,1
+981,Cu711_MCMC_frame_05_01,Cu Coverage,test,82,Cu72C5O5,1
+982,Cu711_MCMC_frame_05_02,Cu Coverage,test,82,Cu72C5O5,1
+983,Cu711_MCMC_frame_05_03,Cu Coverage,test,82,Cu72C5O5,1
+984,Cu711_MCMC_frame_05_04,Cu Coverage,test,82,Cu72C5O5,1
+985,Cu711_MCMC_frame_05_05,Cu Coverage,test,82,Cu72C5O5,1
+986,Cu711_MCMC_frame_05_06,Cu Coverage,test,82,Cu72C5O5,1
+987,Cu711_MCMC_frame_05_07,Cu Coverage,test,82,Cu72C5O5,1
+988,Cu711_MCMC_frame_05_08,Cu Coverage,test,82,Cu72C5O5,1
+989,Cu711_MCMC_frame_05_09,Cu Coverage,test,82,Cu72C5O5,1
+990,Cu711_MCMC_frame_06_00,Cu Coverage,test,84,Cu72C6O6,1
+991,Cu711_MCMC_frame_06_01,Cu Coverage,test,84,Cu72C6O6,1
+992,Cu711_MCMC_frame_06_02,Cu Coverage,test,84,Cu72C6O6,1
+993,Cu711_MCMC_frame_06_03,Cu Coverage,test,84,Cu72C6O6,1
+994,Cu711_MCMC_frame_06_04,Cu Coverage,test,84,Cu72C6O6,1
+995,Cu711_MCMC_frame_06_05,Cu Coverage,test,84,Cu72C6O6,1
+996,Cu711_MCMC_frame_06_06,Cu Coverage,test,84,Cu72C6O6,1
+997,Cu711_MCMC_frame_06_07,Cu Coverage,test,84,Cu72C6O6,1
+998,Cu711_MCMC_frame_06_08,Cu Coverage,test,84,Cu72C6O6,1
+999,Cu711_MCMC_frame_06_09,Cu Coverage,test,84,Cu72C6O6,1
+1000,Cu711_MCMC_frame_07_00,Cu Coverage,test,86,Cu72C7O7,1
+1001,Cu711_MCMC_frame_07_01,Cu Coverage,test,86,Cu72C7O7,1
+1002,Cu711_MCMC_frame_07_02,Cu Coverage,test,86,Cu72C7O7,1
+1003,Cu711_MCMC_frame_07_03,Cu Coverage,test,86,Cu72C7O7,1
+1004,Cu711_MCMC_frame_07_04,Cu Coverage,test,86,Cu72C7O7,1
+1005,Cu711_MCMC_frame_07_05,Cu Coverage,test,86,Cu72C7O7,1
+1006,Cu711_MCMC_frame_07_06,Cu Coverage,test,86,Cu72C7O7,1
+1007,Cu711_MCMC_frame_07_07,Cu Coverage,test,86,Cu72C7O7,1
+1008,Cu711_MCMC_frame_07_08,Cu Coverage,test,86,Cu72C7O7,1
+1009,Cu711_MCMC_frame_07_09,Cu Coverage,test,86,Cu72C7O7,1
+1010,Cu711_MCMC_frame_08_00,Cu Coverage,test,88,Cu72C8O8,1
+1011,Cu711_MCMC_frame_08_01,Cu Coverage,test,88,Cu72C8O8,1
+1012,Cu711_MCMC_frame_08_02,Cu Coverage,test,88,Cu72C8O8,1
+1013,Cu711_MCMC_frame_08_03,Cu Coverage,test,88,Cu72C8O8,1
+1014,Cu711_MCMC_frame_08_04,Cu Coverage,test,88,Cu72C8O8,1
+1015,Cu711_MCMC_frame_08_05,Cu Coverage,test,88,Cu72C8O8,1
+1016,Cu711_MCMC_frame_08_06,Cu Coverage,test,88,Cu72C8O8,1
+1017,Cu711_MCMC_frame_08_07,Cu Coverage,test,88,Cu72C8O8,1
+1018,Cu72_C1_H1_O1,Cu+Adsorbate,test,75,Cu72C1H1O1,1
+1019,Cu72_C1_H1_O1_1,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1020,Cu72_C1_H1_O1_10,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1021,Cu72_C1_H1_O1_11,Cu+Adsorbate,test,75,Cu72C1H1O1,1
+1022,Cu72_C1_H1_O1_12,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1023,Cu72_C1_H1_O1_13,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1024,Cu72_C1_H1_O1_15,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1025,Cu72_C1_H1_O1_16,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1026,Cu72_C1_H1_O1_17,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1027,Cu72_C1_H1_O1_18,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1028,Cu72_C1_H1_O1_19,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1029,Cu72_C1_H1_O1_2,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1030,Cu72_C1_H1_O1_20,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1031,Cu72_C1_H1_O1_21,Cu+Adsorbate,test,75,Cu72C1H1O1,1
+1032,Cu72_C1_H1_O1_22,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1033,Cu72_C1_H1_O1_23,Cu+Adsorbate,test,75,Cu72C1H1O1,1
+1034,Cu72_C1_H1_O1_24,Cu+Adsorbate,test,75,Cu72C1H1O1,1
+1035,Cu72_C1_H1_O1_25,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1036,Cu72_C1_H1_O1_26,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1037,Cu72_C1_H1_O1_27,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1038,Cu72_C1_H1_O1_28,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1039,Cu72_C1_H1_O1_29,Cu+Adsorbate,validation,75,Cu72C1H1O1,1
+1040,Cu72_C1_H1_O1_3,Cu+Adsorbate,test,75,Cu72C1H1O1,1
+1041,Cu72_C1_H1_O1_30,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1042,Cu72_C1_H1_O1_31,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1043,Cu72_C1_H1_O1_32,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1044,Cu72_C1_H1_O1_33,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1045,Cu72_C1_H1_O1_34,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1046,Cu72_C1_H1_O1_35,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1047,Cu72_C1_H1_O1_36,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1048,Cu72_C1_H1_O1_37,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1049,Cu72_C1_H1_O1_38,Cu+Adsorbate,test,75,Cu72C1H1O1,1
+1050,Cu72_C1_H1_O1_39,Cu+Adsorbate,test,75,Cu72C1H1O1,1
+1051,Cu72_C1_H1_O1_4,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1052,Cu72_C1_H1_O1_40,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1053,Cu72_C1_H1_O1_41,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1054,Cu72_C1_H1_O1_42,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1055,Cu72_C1_H1_O1_43,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1056,Cu72_C1_H1_O1_44,Cu+Adsorbate,test,75,Cu72C1H1O1,1
+1057,Cu72_C1_H1_O1_45,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1058,Cu72_C1_H1_O1_46,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1059,Cu72_C1_H1_O1_47,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1060,Cu72_C1_H1_O1_48,Cu+Adsorbate,test,75,Cu72C1H1O1,1
+1061,Cu72_C1_H1_O1_49,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1062,Cu72_C1_H1_O1_5,Cu+Adsorbate,validation,75,Cu72C1H1O1,1
+1063,Cu72_C1_H1_O1_50,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1064,Cu72_C1_H1_O1_51,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1065,Cu72_C1_H1_O1_52,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1066,Cu72_C1_H1_O1_53,Cu+Adsorbate,test,75,Cu72C1H1O1,1
+1067,Cu72_C1_H1_O1_54,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1068,Cu72_C1_H1_O1_55,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1069,Cu72_C1_H1_O1_56,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1070,Cu72_C1_H1_O1_57,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1071,Cu72_C1_H1_O1_58,Cu+Adsorbate,test,75,Cu72C1H1O1,1
+1072,Cu72_C1_H1_O1_59,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1073,Cu72_C1_H1_O1_6,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1074,Cu72_C1_H1_O1_60,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1075,Cu72_C1_H1_O1_61,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1076,Cu72_C1_H1_O1_62,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1077,Cu72_C1_H1_O1_63,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1078,Cu72_C1_H1_O1_64,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1079,Cu72_C1_H1_O1_65,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1080,Cu72_C1_H1_O1_66,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1081,Cu72_C1_H1_O1_67,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1082,Cu72_C1_H1_O1_68,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1083,Cu72_C1_H1_O1_69,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1084,Cu72_C1_H1_O1_7,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1085,Cu72_C1_H1_O1_70,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1086,Cu72_C1_H1_O1_71,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1087,Cu72_C1_H1_O1_72,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1088,Cu72_C1_H1_O1_73,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1089,Cu72_C1_H1_O1_74,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1090,Cu72_C1_H1_O1_75,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1091,Cu72_C1_H1_O1_76,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1092,Cu72_C1_H1_O1_77,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1093,Cu72_C1_H1_O1_78,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1094,Cu72_C1_H1_O1_79,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1095,Cu72_C1_H1_O1_8,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1096,Cu72_C1_H1_O1_80,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1097,Cu72_C1_H1_O1_81,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1098,Cu72_C1_H1_O1_82,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1099,Cu72_C1_H1_O1_83,Cu+Adsorbate,test,75,Cu72C1H1O1,1
+1100,Cu72_C1_H1_O1_84,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1101,Cu72_C1_H1_O1_85,Cu+Adsorbate,train,75,Cu72C1H1O1,1
+1102,Cu72_C1_H1_O1_9,Cu+Adsorbate,test,75,Cu72C1H1O1,1
+1103,CuO_+0pct_perturb_01,CuO/Cu Bulk,train,64,Cu32O32,0
+1104,CuO_+0pct_perturb_02,CuO/Cu Bulk,train,64,Cu32O32,0
+1105,CuO_+0pct_perturb_03,CuO/Cu Bulk,train,64,Cu32O32,0
+1106,CuO_+0pct_perturb_04,CuO/Cu Bulk,train,64,Cu32O32,0
+1107,CuO_+0pct_perturb_05,CuO/Cu Bulk,train,64,Cu32O32,0
+1108,CuO_+0pct_perturb_06,CuO/Cu Bulk,train,64,Cu32O32,0
+1109,CuO_+0pct_perturb_07,CuO/Cu Bulk,train,64,Cu32O32,0
+1110,CuO_+0pct_perturb_08,CuO/Cu Bulk,train,64,Cu32O32,0
+1111,CuO_+0pct_perturb_09,CuO/Cu Bulk,train,64,Cu32O32,0
+1112,CuO_+0pct_perturb_10,CuO/Cu Bulk,train,64,Cu32O32,0
+1113,CuO_+1pct_perturb_01,CuO/Cu Bulk,train,64,Cu32O32,0
+1114,CuO_-1pct_perturb_01,CuO/Cu Bulk,train,64,Cu32O32,0
+1115,CuO_+1pct_perturb_02,CuO/Cu Bulk,test,64,Cu32O32,0
+1116,CuO_-1pct_perturb_02,CuO/Cu Bulk,train,64,Cu32O32,0
+1117,CuO_+1pct_perturb_03,CuO/Cu Bulk,test,64,Cu32O32,0
+1118,CuO_-1pct_perturb_03,CuO/Cu Bulk,train,64,Cu32O32,0
+1119,CuO_+1pct_perturb_04,CuO/Cu Bulk,train,64,Cu32O32,0
+1120,CuO_-1pct_perturb_04,CuO/Cu Bulk,train,64,Cu32O32,0
+1121,CuO_+1pct_perturb_05,CuO/Cu Bulk,train,64,Cu32O32,0
+1122,CuO_-1pct_perturb_05,CuO/Cu Bulk,train,64,Cu32O32,0
+1123,CuO_+1pct_perturb_06,CuO/Cu Bulk,train,64,Cu32O32,0
+1124,CuO_-1pct_perturb_06,CuO/Cu Bulk,train,64,Cu32O32,0
+1125,CuO_+1pct_perturb_07,CuO/Cu Bulk,train,64,Cu32O32,0
+1126,CuO_-1pct_perturb_07,CuO/Cu Bulk,train,64,Cu32O32,0
+1127,CuO_+1pct_perturb_08,CuO/Cu Bulk,train,64,Cu32O32,0
+1128,CuO_+1pct_perturb_09,CuO/Cu Bulk,train,64,Cu32O32,0
+1129,CuO_-1pct_perturb_09,CuO/Cu Bulk,test,64,Cu32O32,0
+1130,CuO_+1pct_perturb_10,CuO/Cu Bulk,train,64,Cu32O32,0
+1131,CuO_-1pct_perturb_10,CuO/Cu Bulk,test,64,Cu32O32,0
+1132,CuO_+2pct_perturb_01,CuO/Cu Bulk,train,64,Cu32O32,0
+1133,CuO_-2pct_perturb_01,CuO/Cu Bulk,train,64,Cu32O32,0
+1134,CuO_+2pct_perturb_02,CuO/Cu Bulk,train,64,Cu32O32,0
+1135,CuO_-2pct_perturb_02,CuO/Cu Bulk,train,64,Cu32O32,0
+1136,CuO_+2pct_perturb_03,CuO/Cu Bulk,train,64,Cu32O32,0
+1137,CuO_-2pct_perturb_03,CuO/Cu Bulk,test,64,Cu32O32,0
+1138,CuO_+2pct_perturb_04,CuO/Cu Bulk,train,64,Cu32O32,0
+1139,CuO_-2pct_perturb_04,CuO/Cu Bulk,train,64,Cu32O32,0
+1140,CuO_+2pct_perturb_05,CuO/Cu Bulk,test,64,Cu32O32,0
+1141,CuO_-2pct_perturb_05,CuO/Cu Bulk,train,64,Cu32O32,0
+1142,CuO_+2pct_perturb_06,CuO/Cu Bulk,train,64,Cu32O32,0
+1143,CuO_-2pct_perturb_06,CuO/Cu Bulk,train,64,Cu32O32,0
+1144,CuO_+2pct_perturb_07,CuO/Cu Bulk,test,64,Cu32O32,0
+1145,CuO_-2pct_perturb_07,CuO/Cu Bulk,train,64,Cu32O32,0
+1146,CuO_+2pct_perturb_08,CuO/Cu Bulk,train,64,Cu32O32,0
+1147,CuO_-2pct_perturb_08,CuO/Cu Bulk,test,64,Cu32O32,0
+1148,CuO_+2pct_perturb_09,CuO/Cu Bulk,test,64,Cu32O32,0
+1149,CuO_-2pct_perturb_09,CuO/Cu Bulk,train,64,Cu32O32,0
+1150,CuO_+2pct_perturb_10,CuO/Cu Bulk,train,64,Cu32O32,0
+1151,CuO_-2pct_perturb_10,CuO/Cu Bulk,train,64,Cu32O32,0
+1152,CuxO_Cu100_1x1xc_1,CuxO Surface,train,17,Cu12O5,1
+1153,CuxO_Cu100_1x1xc_10,CuxO Surface,train,16,Cu12O4,1
+1154,CuxO_Cu100_1x1xc_12,CuxO Surface,train,15,Cu12O3,1
+1155,CuxO_Cu100_1x1xc_13,CuxO Surface,train,15,Cu12O3,1
+1156,CuxO_Cu100_1x1xc_15,CuxO Surface,train,15,Cu12O3,1
+1157,CuxO_Cu100_1x1xc_16,CuxO Surface,train,14,Cu12O2,1
+1158,CuxO_Cu100_1x1xc_17,CuxO Surface,train,14,Cu12O2,1
+1159,CuxO_Cu100_1x1xc_18,CuxO Surface,train,14,Cu12O2,1
+1160,CuxO_Cu100_1x1xc_19,CuxO Surface,train,14,Cu12O2,1
+1161,CuxO_Cu100_1x1xc_2,CuxO Surface,train,17,Cu12O5,1
+1162,CuxO_Cu100_1x1xc_20,CuxO Surface,train,14,Cu12O2,1
+1163,CuxO_Cu100_1x1xc_21,CuxO Surface,train,13,Cu12O1,1
+1164,CuxO_Cu100_1x1xc_22,CuxO Surface,validation,13,Cu12O1,1
+1165,CuxO_Cu100_1x1xc_24,CuxO Surface,train,13,Cu12O1,1
+1166,CuxO_Cu100_1x1xc_25,CuxO Surface,train,13,Cu12O1,1
+1167,CuxO_Cu100_1x1xc_3,CuxO Surface,train,17,Cu12O5,1
+1168,CuxO_Cu100_1x1xc_4,CuxO Surface,train,17,Cu12O5,1
+1169,CuxO_Cu100_1x1xc_5,CuxO Surface,train,17,Cu12O5,1
+1170,CuxO_Cu100_1x1xc_6,CuxO Surface,train,16,Cu12O4,1
+1171,CuxO_Cu100_1x1xc_7,CuxO Surface,train,16,Cu12O4,1
+1172,CuxO_Cu100_1x1xc_8,CuxO Surface,train,16,Cu12O4,1
+1173,CuxO_Cu100_1x1xc_9,CuxO Surface,train,16,Cu12O4,1
+1174,CuxO_Cu100_2x2xc_1,CuxO Surface,train,62,Cu48O14,1
+1175,CuxO_Cu100_2x2xc_100,CuxO Surface,train,65,Cu48O17,1
+1176,CuxO_Cu100_2x2xc_101,CuxO Surface,train,65,Cu48O17,1
+1177,CuxO_Cu100_2x2xc_102,CuxO Surface,train,65,Cu48O17,1
+1178,CuxO_Cu100_2x2xc_103,CuxO Surface,train,65,Cu48O17,1
+1179,CuxO_Cu100_2x2xc_104,CuxO Surface,train,65,Cu48O17,1
+1180,CuxO_Cu100_2x2xc_105,CuxO Surface,train,64,Cu48O16,1
+1181,CuxO_Cu100_2x2xc_106,CuxO Surface,train,64,Cu48O16,1
+1182,CuxO_Cu100_2x2xc_108,CuxO Surface,train,64,Cu48O16,1
+1183,CuxO_Cu100_2x2xc_109,CuxO Surface,train,64,Cu48O16,1
+1184,CuxO_Cu100_2x2xc_11,CuxO Surface,train,60,Cu48O12,1
+1185,CuxO_Cu100_2x2xc_110,CuxO Surface,train,63,Cu48O15,1
+1186,CuxO_Cu100_2x2xc_111,CuxO Surface,train,63,Cu48O15,1
+1187,CuxO_Cu100_2x2xc_112,CuxO Surface,train,63,Cu48O15,1
+1188,CuxO_Cu100_2x2xc_113,CuxO Surface,train,63,Cu48O15,1
+1189,CuxO_Cu100_2x2xc_114,CuxO Surface,train,63,Cu48O15,1
+1190,CuxO_Cu100_2x2xc_12,CuxO Surface,train,60,Cu48O12,1
+1191,CuxO_Cu100_2x2xc_13,CuxO Surface,train,60,Cu48O12,1
+1192,CuxO_Cu100_2x2xc_14,CuxO Surface,train,60,Cu48O12,1
+1193,CuxO_Cu100_2x2xc_15,CuxO Surface,train,60,Cu48O12,1
+1194,CuxO_Cu100_2x2xc_16,CuxO Surface,train,59,Cu48O11,1
+1195,CuxO_Cu100_2x2xc_17,CuxO Surface,train,59,Cu48O11,1
+1196,CuxO_Cu100_2x2xc_18,CuxO Surface,validation,59,Cu48O11,1
+1197,CuxO_Cu100_2x2xc_19,CuxO Surface,train,59,Cu48O11,1
+1198,CuxO_Cu100_2x2xc_2,CuxO Surface,train,62,Cu48O14,1
+1199,CuxO_Cu100_2x2xc_20,CuxO Surface,train,59,Cu48O11,1
+1200,CuxO_Cu100_2x2xc_21,CuxO Surface,train,58,Cu48O10,1
+1201,CuxO_Cu100_2x2xc_22,CuxO Surface,train,58,Cu48O10,1
+1202,CuxO_Cu100_2x2xc_23,CuxO Surface,train,58,Cu48O10,1
+1203,CuxO_Cu100_2x2xc_24,CuxO Surface,train,58,Cu48O10,1
+1204,CuxO_Cu100_2x2xc_25,CuxO Surface,validation,58,Cu48O10,1
+1205,CuxO_Cu100_2x2xc_26,CuxO Surface,train,57,Cu48O9,1
+1206,CuxO_Cu100_2x2xc_27,CuxO Surface,train,57,Cu48O9,1
+1207,CuxO_Cu100_2x2xc_28,CuxO Surface,train,57,Cu48O9,1
+1208,CuxO_Cu100_2x2xc_29,CuxO Surface,train,57,Cu48O9,1
+1209,CuxO_Cu100_2x2xc_3,CuxO Surface,validation,62,Cu48O14,1
+1210,CuxO_Cu100_2x2xc_30,CuxO Surface,train,57,Cu48O9,1
+1211,CuxO_Cu100_2x2xc_31,CuxO Surface,train,56,Cu48O8,1
+1212,CuxO_Cu100_2x2xc_32,CuxO Surface,train,56,Cu48O8,1
+1213,CuxO_Cu100_2x2xc_33,CuxO Surface,train,56,Cu48O8,1
+1214,CuxO_Cu100_2x2xc_34,CuxO Surface,train,56,Cu48O8,1
+1215,CuxO_Cu100_2x2xc_35,CuxO Surface,train,56,Cu48O8,1
+1216,CuxO_Cu100_2x2xc_36,CuxO Surface,train,55,Cu48O7,1
+1217,CuxO_Cu100_2x2xc_37,CuxO Surface,train,55,Cu48O7,1
+1218,CuxO_Cu100_2x2xc_38,CuxO Surface,train,55,Cu48O7,1
+1219,CuxO_Cu100_2x2xc_39,CuxO Surface,train,55,Cu48O7,1
+1220,CuxO_Cu100_2x2xc_4,CuxO Surface,train,62,Cu48O14,1
+1221,CuxO_Cu100_2x2xc_41,CuxO Surface,train,54,Cu48O6,1
+1222,CuxO_Cu100_2x2xc_42,CuxO Surface,train,54,Cu48O6,1
+1223,CuxO_Cu100_2x2xc_43,CuxO Surface,validation,54,Cu48O6,1
+1224,CuxO_Cu100_2x2xc_44,CuxO Surface,train,54,Cu48O6,1
+1225,CuxO_Cu100_2x2xc_45,CuxO Surface,train,54,Cu48O6,1
+1226,CuxO_Cu100_2x2xc_46,CuxO Surface,train,53,Cu48O5,1
+1227,CuxO_Cu100_2x2xc_47,CuxO Surface,train,53,Cu48O5,1
+1228,CuxO_Cu100_2x2xc_48,CuxO Surface,train,53,Cu48O5,1
+1229,CuxO_Cu100_2x2xc_49,CuxO Surface,train,53,Cu48O5,1
+1230,CuxO_Cu100_2x2xc_5,CuxO Surface,train,62,Cu48O14,1
+1231,CuxO_Cu100_2x2xc_50,CuxO Surface,train,53,Cu48O5,1
+1232,CuxO_Cu100_2x2xc_51,CuxO Surface,train,71,Cu48O23,1
+1233,CuxO_Cu100_2x2xc_52,CuxO Surface,train,71,Cu48O23,1
+1234,CuxO_Cu100_2x2xc_53,CuxO Surface,train,71,Cu48O23,1
+1235,CuxO_Cu100_2x2xc_54,CuxO Surface,train,71,Cu48O23,1
+1236,CuxO_Cu100_2x2xc_55,CuxO Surface,train,71,Cu48O23,1
+1237,CuxO_Cu100_2x2xc_56,CuxO Surface,train,52,Cu48O4,1
+1238,CuxO_Cu100_2x2xc_57,CuxO Surface,train,52,Cu48O4,1
+1239,CuxO_Cu100_2x2xc_58,CuxO Surface,train,52,Cu48O4,1
+1240,CuxO_Cu100_2x2xc_59,CuxO Surface,train,52,Cu48O4,1
+1241,CuxO_Cu100_2x2xc_6,CuxO Surface,train,61,Cu48O13,1
+1242,CuxO_Cu100_2x2xc_60,CuxO Surface,train,52,Cu48O4,1
+1243,CuxO_Cu100_2x2xc_61,CuxO Surface,train,51,Cu48O3,1
+1244,CuxO_Cu100_2x2xc_62,CuxO Surface,train,51,Cu48O3,1
+1245,CuxO_Cu100_2x2xc_63,CuxO Surface,train,51,Cu48O3,1
+1246,CuxO_Cu100_2x2xc_64,CuxO Surface,train,51,Cu48O3,1
+1247,CuxO_Cu100_2x2xc_65,CuxO Surface,train,51,Cu48O3,1
+1248,CuxO_Cu100_2x2xc_66,CuxO Surface,train,50,Cu48O2,1
+1249,CuxO_Cu100_2x2xc_67,CuxO Surface,train,50,Cu48O2,1
+1250,CuxO_Cu100_2x2xc_68,CuxO Surface,train,50,Cu48O2,1
+1251,CuxO_Cu100_2x2xc_69,CuxO Surface,train,50,Cu48O2,1
+1252,CuxO_Cu100_2x2xc_7,CuxO Surface,train,61,Cu48O13,1
+1253,CuxO_Cu100_2x2xc_70,CuxO Surface,train,50,Cu48O2,1
+1254,CuxO_Cu100_2x2xc_71,CuxO Surface,train,49,Cu48O1,1
+1255,CuxO_Cu100_2x2xc_72,CuxO Surface,train,49,Cu48O1,1
+1256,CuxO_Cu100_2x2xc_73,CuxO Surface,train,49,Cu48O1,1
+1257,CuxO_Cu100_2x2xc_74,CuxO Surface,train,49,Cu48O1,1
+1258,CuxO_Cu100_2x2xc_75,CuxO Surface,train,49,Cu48O1,1
+1259,CuxO_Cu100_2x2xc_76,CuxO Surface,train,70,Cu48O22,1
+1260,CuxO_Cu100_2x2xc_77,CuxO Surface,train,70,Cu48O22,1
+1261,CuxO_Cu100_2x2xc_78,CuxO Surface,train,70,Cu48O22,1
+1262,CuxO_Cu100_2x2xc_79,CuxO Surface,train,70,Cu48O22,1
+1263,CuxO_Cu100_2x2xc_8,CuxO Surface,train,61,Cu48O13,1
+1264,CuxO_Cu100_2x2xc_80,CuxO Surface,train,69,Cu48O21,1
+1265,CuxO_Cu100_2x2xc_81,CuxO Surface,train,69,Cu48O21,1
+1266,CuxO_Cu100_2x2xc_82,CuxO Surface,validation,69,Cu48O21,1
+1267,CuxO_Cu100_2x2xc_83,CuxO Surface,train,69,Cu48O21,1
+1268,CuxO_Cu100_2x2xc_84,CuxO Surface,train,69,Cu48O21,1
+1269,CuxO_Cu100_2x2xc_85,CuxO Surface,train,68,Cu48O20,1
+1270,CuxO_Cu100_2x2xc_86,CuxO Surface,train,68,Cu48O20,1
+1271,CuxO_Cu100_2x2xc_87,CuxO Surface,train,68,Cu48O20,1
+1272,CuxO_Cu100_2x2xc_88,CuxO Surface,train,68,Cu48O20,1
+1273,CuxO_Cu100_2x2xc_89,CuxO Surface,train,68,Cu48O20,1
+1274,CuxO_Cu100_2x2xc_9,CuxO Surface,train,61,Cu48O13,1
+1275,CuxO_Cu100_2x2xc_90,CuxO Surface,train,67,Cu48O19,1
+1276,CuxO_Cu100_2x2xc_91,CuxO Surface,train,67,Cu48O19,1
+1277,CuxO_Cu100_2x2xc_92,CuxO Surface,validation,67,Cu48O19,1
+1278,CuxO_Cu100_2x2xc_93,CuxO Surface,train,67,Cu48O19,1
+1279,CuxO_Cu100_2x2xc_94,CuxO Surface,train,67,Cu48O19,1
+1280,CuxO_Cu100_2x2xc_95,CuxO Surface,train,66,Cu48O18,1
+1281,CuxO_Cu100_2x2xc_96,CuxO Surface,train,66,Cu48O18,1
+1282,CuxO_Cu100_2x2xc_97,CuxO Surface,train,66,Cu48O18,1
+1283,CuxO_Cu100_2x2xc_98,CuxO Surface,train,66,Cu48O18,1
+1284,CuxO_Cu100_2x2xc_99,CuxO Surface,train,66,Cu48O18,1
+1285,CuxO_Cu110_1x1xc_1,CuxO Surface,train,17,Cu12O5,1
+1286,CuxO_Cu110_1x1xc_10,CuxO Surface,train,16,Cu12O4,1
+1287,CuxO_Cu110_1x1xc_11,CuxO Surface,train,15,Cu12O3,1
+1288,CuxO_Cu110_1x1xc_12,CuxO Surface,train,15,Cu12O3,1
+1289,CuxO_Cu110_1x1xc_13,CuxO Surface,train,15,Cu12O3,1
+1290,CuxO_Cu110_1x1xc_14,CuxO Surface,train,15,Cu12O3,1
+1291,CuxO_Cu110_1x1xc_15,CuxO Surface,train,15,Cu12O3,1
+1292,CuxO_Cu110_1x1xc_16,CuxO Surface,validation,14,Cu12O2,1
+1293,CuxO_Cu110_1x1xc_17,CuxO Surface,train,14,Cu12O2,1
+1294,CuxO_Cu110_1x1xc_18,CuxO Surface,train,14,Cu12O2,1
+1295,CuxO_Cu110_1x1xc_19,CuxO Surface,train,14,Cu12O2,1
+1296,CuxO_Cu110_1x1xc_2,CuxO Surface,train,17,Cu12O5,1
+1297,CuxO_Cu110_1x1xc_20,CuxO Surface,train,14,Cu12O2,1
+1298,CuxO_Cu110_1x1xc_21,CuxO Surface,train,13,Cu12O1,1
+1299,CuxO_Cu110_1x1xc_22,CuxO Surface,train,13,Cu12O1,1
+1300,CuxO_Cu110_1x1xc_23,CuxO Surface,train,13,Cu12O1,1
+1301,CuxO_Cu110_1x1xc_24,CuxO Surface,train,13,Cu12O1,1
+1302,CuxO_Cu110_1x1xc_25,CuxO Surface,train,13,Cu12O1,1
+1303,CuxO_Cu110_1x1xc_3,CuxO Surface,train,17,Cu12O5,1
+1304,CuxO_Cu110_1x1xc_4,CuxO Surface,train,17,Cu12O5,1
+1305,CuxO_Cu110_1x1xc_5,CuxO Surface,train,17,Cu12O5,1
+1306,CuxO_Cu110_1x1xc_6,CuxO Surface,train,16,Cu12O4,1
+1307,CuxO_Cu110_1x1xc_7,CuxO Surface,train,16,Cu12O4,1
+1308,CuxO_Cu110_1x1xc_8,CuxO Surface,train,16,Cu12O4,1
+1309,CuxO_Cu110_1x1xc_9,CuxO Surface,train,16,Cu12O4,1
+1310,CuxO_Cu110_2x2xc_1,CuxO Surface,train,62,Cu48O14,1
+1311,CuxO_Cu110_2x2xc_10,CuxO Surface,train,61,Cu48O13,1
+1312,CuxO_Cu110_2x2xc_100,CuxO Surface,train,66,Cu48O18,1
+1313,CuxO_Cu110_2x2xc_101,CuxO Surface,train,65,Cu48O17,1
+1314,CuxO_Cu110_2x2xc_102,CuxO Surface,train,65,Cu48O17,1
+1315,CuxO_Cu110_2x2xc_103,CuxO Surface,train,65,Cu48O17,1
+1316,CuxO_Cu110_2x2xc_104,CuxO Surface,train,65,Cu48O17,1
+1317,CuxO_Cu110_2x2xc_105,CuxO Surface,train,65,Cu48O17,1
+1318,CuxO_Cu110_2x2xc_106,CuxO Surface,train,64,Cu48O16,1
+1319,CuxO_Cu110_2x2xc_107,CuxO Surface,train,64,Cu48O16,1
+1320,CuxO_Cu110_2x2xc_108,CuxO Surface,train,64,Cu48O16,1
+1321,CuxO_Cu110_2x2xc_109,CuxO Surface,train,64,Cu48O16,1
+1322,CuxO_Cu110_2x2xc_11,CuxO Surface,train,60,Cu48O12,1
+1323,CuxO_Cu110_2x2xc_110,CuxO Surface,train,64,Cu48O16,1
+1324,CuxO_Cu110_2x2xc_111,CuxO Surface,train,63,Cu48O15,1
+1325,CuxO_Cu110_2x2xc_112,CuxO Surface,train,63,Cu48O15,1
+1326,CuxO_Cu110_2x2xc_113,CuxO Surface,train,63,Cu48O15,1
+1327,CuxO_Cu110_2x2xc_114,CuxO Surface,train,63,Cu48O15,1
+1328,CuxO_Cu110_2x2xc_115,CuxO Surface,train,63,Cu48O15,1
+1329,CuxO_Cu110_2x2xc_12,CuxO Surface,train,60,Cu48O12,1
+1330,CuxO_Cu110_2x2xc_13,CuxO Surface,train,60,Cu48O12,1
+1331,CuxO_Cu110_2x2xc_14,CuxO Surface,train,60,Cu48O12,1
+1332,CuxO_Cu110_2x2xc_15,CuxO Surface,train,60,Cu48O12,1
+1333,CuxO_Cu110_2x2xc_16,CuxO Surface,train,59,Cu48O11,1
+1334,CuxO_Cu110_2x2xc_17,CuxO Surface,train,59,Cu48O11,1
+1335,CuxO_Cu110_2x2xc_18,CuxO Surface,train,59,Cu48O11,1
+1336,CuxO_Cu110_2x2xc_19,CuxO Surface,train,59,Cu48O11,1
+1337,CuxO_Cu110_2x2xc_2,CuxO Surface,train,62,Cu48O14,1
+1338,CuxO_Cu110_2x2xc_20,CuxO Surface,train,59,Cu48O11,1
+1339,CuxO_Cu110_2x2xc_21,CuxO Surface,train,58,Cu48O10,1
+1340,CuxO_Cu110_2x2xc_22,CuxO Surface,train,58,Cu48O10,1
+1341,CuxO_Cu110_2x2xc_23,CuxO Surface,train,58,Cu48O10,1
+1342,CuxO_Cu110_2x2xc_24,CuxO Surface,train,58,Cu48O10,1
+1343,CuxO_Cu110_2x2xc_25,CuxO Surface,train,58,Cu48O10,1
+1344,CuxO_Cu110_2x2xc_26,CuxO Surface,train,57,Cu48O9,1
+1345,CuxO_Cu110_2x2xc_27,CuxO Surface,train,57,Cu48O9,1
+1346,CuxO_Cu110_2x2xc_28,CuxO Surface,train,57,Cu48O9,1
+1347,CuxO_Cu110_2x2xc_29,CuxO Surface,train,57,Cu48O9,1
+1348,CuxO_Cu110_2x2xc_3,CuxO Surface,train,62,Cu48O14,1
+1349,CuxO_Cu110_2x2xc_30,CuxO Surface,train,57,Cu48O9,1
+1350,CuxO_Cu110_2x2xc_31,CuxO Surface,train,56,Cu48O8,1
+1351,CuxO_Cu110_2x2xc_32,CuxO Surface,train,56,Cu48O8,1
+1352,CuxO_Cu110_2x2xc_33,CuxO Surface,train,56,Cu48O8,1
+1353,CuxO_Cu110_2x2xc_34,CuxO Surface,train,56,Cu48O8,1
+1354,CuxO_Cu110_2x2xc_35,CuxO Surface,train,56,Cu48O8,1
+1355,CuxO_Cu110_2x2xc_36,CuxO Surface,train,55,Cu48O7,1
+1356,CuxO_Cu110_2x2xc_37,CuxO Surface,train,55,Cu48O7,1
+1357,CuxO_Cu110_2x2xc_38,CuxO Surface,train,55,Cu48O7,1
+1358,CuxO_Cu110_2x2xc_39,CuxO Surface,train,55,Cu48O7,1
+1359,CuxO_Cu110_2x2xc_4,CuxO Surface,train,62,Cu48O14,1
+1360,CuxO_Cu110_2x2xc_40,CuxO Surface,train,55,Cu48O7,1
+1361,CuxO_Cu110_2x2xc_41,CuxO Surface,train,54,Cu48O6,1
+1362,CuxO_Cu110_2x2xc_42,CuxO Surface,train,54,Cu48O6,1
+1363,CuxO_Cu110_2x2xc_43,CuxO Surface,train,54,Cu48O6,1
+1364,CuxO_Cu110_2x2xc_44,CuxO Surface,train,54,Cu48O6,1
+1365,CuxO_Cu110_2x2xc_45,CuxO Surface,train,54,Cu48O6,1
+1366,CuxO_Cu110_2x2xc_46,CuxO Surface,train,53,Cu48O5,1
+1367,CuxO_Cu110_2x2xc_47,CuxO Surface,train,53,Cu48O5,1
+1368,CuxO_Cu110_2x2xc_48,CuxO Surface,train,53,Cu48O5,1
+1369,CuxO_Cu110_2x2xc_49,CuxO Surface,train,53,Cu48O5,1
+1370,CuxO_Cu110_2x2xc_5,CuxO Surface,train,62,Cu48O14,1
+1371,CuxO_Cu110_2x2xc_50,CuxO Surface,train,53,Cu48O5,1
+1372,CuxO_Cu110_2x2xc_51,CuxO Surface,train,71,Cu48O23,1
+1373,CuxO_Cu110_2x2xc_52,CuxO Surface,train,71,Cu48O23,1
+1374,CuxO_Cu110_2x2xc_53,CuxO Surface,train,71,Cu48O23,1
+1375,CuxO_Cu110_2x2xc_54,CuxO Surface,train,71,Cu48O23,1
+1376,CuxO_Cu110_2x2xc_55,CuxO Surface,train,71,Cu48O23,1
+1377,CuxO_Cu110_2x2xc_56,CuxO Surface,train,52,Cu48O4,1
+1378,CuxO_Cu110_2x2xc_57,CuxO Surface,train,52,Cu48O4,1
+1379,CuxO_Cu110_2x2xc_58,CuxO Surface,train,52,Cu48O4,1
+1380,CuxO_Cu110_2x2xc_59,CuxO Surface,train,52,Cu48O4,1
+1381,CuxO_Cu110_2x2xc_6,CuxO Surface,train,61,Cu48O13,1
+1382,CuxO_Cu110_2x2xc_60,CuxO Surface,train,52,Cu48O4,1
+1383,CuxO_Cu110_2x2xc_61,CuxO Surface,train,51,Cu48O3,1
+1384,CuxO_Cu110_2x2xc_62,CuxO Surface,train,51,Cu48O3,1
+1385,CuxO_Cu110_2x2xc_63,CuxO Surface,train,51,Cu48O3,1
+1386,CuxO_Cu110_2x2xc_64,CuxO Surface,train,51,Cu48O3,1
+1387,CuxO_Cu110_2x2xc_65,CuxO Surface,train,51,Cu48O3,1
+1388,CuxO_Cu110_2x2xc_66,CuxO Surface,train,50,Cu48O2,1
+1389,CuxO_Cu110_2x2xc_67,CuxO Surface,train,50,Cu48O2,1
+1390,CuxO_Cu110_2x2xc_68,CuxO Surface,train,50,Cu48O2,1
+1391,CuxO_Cu110_2x2xc_69,CuxO Surface,train,50,Cu48O2,1
+1392,CuxO_Cu110_2x2xc_7,CuxO Surface,train,61,Cu48O13,1
+1393,CuxO_Cu110_2x2xc_70,CuxO Surface,train,50,Cu48O2,1
+1394,CuxO_Cu110_2x2xc_71,CuxO Surface,train,49,Cu48O1,1
+1395,CuxO_Cu110_2x2xc_72,CuxO Surface,train,49,Cu48O1,1
+1396,CuxO_Cu110_2x2xc_73,CuxO Surface,train,49,Cu48O1,1
+1397,CuxO_Cu110_2x2xc_74,CuxO Surface,train,49,Cu48O1,1
+1398,CuxO_Cu110_2x2xc_75,CuxO Surface,train,49,Cu48O1,1
+1399,CuxO_Cu110_2x2xc_76,CuxO Surface,train,70,Cu48O22,1
+1400,CuxO_Cu110_2x2xc_77,CuxO Surface,train,70,Cu48O22,1
+1401,CuxO_Cu110_2x2xc_78,CuxO Surface,train,70,Cu48O22,1
+1402,CuxO_Cu110_2x2xc_79,CuxO Surface,train,70,Cu48O22,1
+1403,CuxO_Cu110_2x2xc_8,CuxO Surface,train,61,Cu48O13,1
+1404,CuxO_Cu110_2x2xc_80,CuxO Surface,train,70,Cu48O22,1
+1405,CuxO_Cu110_2x2xc_81,CuxO Surface,train,69,Cu48O21,1
+1406,CuxO_Cu110_2x2xc_82,CuxO Surface,train,69,Cu48O21,1
+1407,CuxO_Cu110_2x2xc_83,CuxO Surface,train,69,Cu48O21,1
+1408,CuxO_Cu110_2x2xc_84,CuxO Surface,train,69,Cu48O21,1
+1409,CuxO_Cu110_2x2xc_85,CuxO Surface,train,69,Cu48O21,1
+1410,CuxO_Cu110_2x2xc_86,CuxO Surface,train,68,Cu48O20,1
+1411,CuxO_Cu110_2x2xc_87,CuxO Surface,train,68,Cu48O20,1
+1412,CuxO_Cu110_2x2xc_88,CuxO Surface,train,68,Cu48O20,1
+1413,CuxO_Cu110_2x2xc_9,CuxO Surface,train,61,Cu48O13,1
+1414,CuxO_Cu110_2x2xc_90,CuxO Surface,train,68,Cu48O20,1
+1415,CuxO_Cu110_2x2xc_91,CuxO Surface,train,67,Cu48O19,1
+1416,CuxO_Cu110_2x2xc_92,CuxO Surface,train,67,Cu48O19,1
+1417,CuxO_Cu110_2x2xc_93,CuxO Surface,train,67,Cu48O19,1
+1418,CuxO_Cu110_2x2xc_94,CuxO Surface,train,67,Cu48O19,1
+1419,CuxO_Cu110_2x2xc_95,CuxO Surface,train,67,Cu48O19,1
+1420,CuxO_Cu110_2x2xc_96,CuxO Surface,train,66,Cu48O18,1
+1421,CuxO_Cu110_2x2xc_97,CuxO Surface,train,66,Cu48O18,1
+1422,CuxO_Cu110_2x2xc_98,CuxO Surface,train,66,Cu48O18,1
+1423,CuxO_Cu110_2x2xc_99,CuxO Surface,train,66,Cu48O18,1
+1424,CuxO_Cu111_1x1xc_1,CuxO Surface,train,29,Cu20O9,1
+1425,CuxO_Cu111_1x1xc_10,CuxO Surface,train,28,Cu20O8,1
+1426,CuxO_Cu111_1x1xc_16,CuxO Surface,train,26,Cu20O6,1
+1427,CuxO_Cu111_1x1xc_17,CuxO Surface,train,26,Cu20O6,1
+1428,CuxO_Cu111_1x1xc_19,CuxO Surface,train,26,Cu20O6,1
+1429,CuxO_Cu111_1x1xc_2,CuxO Surface,train,29,Cu20O9,1
+1430,CuxO_Cu111_1x1xc_20,CuxO Surface,train,26,Cu20O6,1
+1431,CuxO_Cu111_1x1xc_21,CuxO Surface,validation,25,Cu20O5,1
+1432,CuxO_Cu111_1x1xc_22,CuxO Surface,train,25,Cu20O5,1
+1433,CuxO_Cu111_1x1xc_24,CuxO Surface,train,25,Cu20O5,1
+1434,CuxO_Cu111_1x1xc_25,CuxO Surface,train,25,Cu20O5,1
+1435,CuxO_Cu111_1x1xc_27,CuxO Surface,train,24,Cu20O4,1
+1436,CuxO_Cu111_1x1xc_28,CuxO Surface,train,24,Cu20O4,1
+1437,CuxO_Cu111_1x1xc_29,CuxO Surface,train,24,Cu20O4,1
+1438,CuxO_Cu111_1x1xc_3,CuxO Surface,train,29,Cu20O9,1
+1439,CuxO_Cu111_1x1xc_30,CuxO Surface,train,24,Cu20O4,1
+1440,CuxO_Cu111_1x1xc_31,CuxO Surface,train,23,Cu20O3,1
+1441,CuxO_Cu111_1x1xc_32,CuxO Surface,train,23,Cu20O3,1
+1442,CuxO_Cu111_1x1xc_33,CuxO Surface,train,23,Cu20O3,1
+1443,CuxO_Cu111_1x1xc_35,CuxO Surface,train,23,Cu20O3,1
+1444,CuxO_Cu111_1x1xc_37,CuxO Surface,train,22,Cu20O2,1
+1445,CuxO_Cu111_1x1xc_38,CuxO Surface,train,22,Cu20O2,1
+1446,CuxO_Cu111_1x1xc_39,CuxO Surface,train,22,Cu20O2,1
+1447,CuxO_Cu111_1x1xc_4,CuxO Surface,train,29,Cu20O9,1
+1448,CuxO_Cu111_1x1xc_40,CuxO Surface,train,22,Cu20O2,1
+1449,CuxO_Cu111_1x1xc_41,CuxO Surface,train,21,Cu20O1,1
+1450,CuxO_Cu111_1x1xc_43,CuxO Surface,train,21,Cu20O1,1
+1451,CuxO_Cu111_1x1xc_44,CuxO Surface,train,21,Cu20O1,1
+1452,CuxO_Cu111_1x1xc_5,CuxO Surface,train,29,Cu20O9,1
+1453,CuxO_Cu111_1x1xc_6,CuxO Surface,train,28,Cu20O8,1
+1454,CuxO_Cu111_1x1xc_7,CuxO Surface,validation,28,Cu20O8,1
+1455,CuxO_Cu111_1x1xc_8,CuxO Surface,train,28,Cu20O8,1
+1456,CuxO_Cu111_1x1xc_9,CuxO Surface,train,28,Cu20O8,1
+1457,CuxO_Cu111_2x2xc_1,CuxO Surface,train,50,Cu40O10,1
+1458,CuxO_Cu111_2x2xc_10,CuxO Surface,train,49,Cu40O9,1
+1459,CuxO_Cu111_2x2xc_11,CuxO Surface,train,48,Cu40O8,1
+1460,CuxO_Cu111_2x2xc_12,CuxO Surface,train,48,Cu40O8,1
+1461,CuxO_Cu111_2x2xc_14,CuxO Surface,train,48,Cu40O8,1
+1462,CuxO_Cu111_2x2xc_15,CuxO Surface,train,48,Cu40O8,1
+1463,CuxO_Cu111_2x2xc_16,CuxO Surface,train,47,Cu40O7,1
+1464,CuxO_Cu111_2x2xc_17,CuxO Surface,train,47,Cu40O7,1
+1465,CuxO_Cu111_2x2xc_18,CuxO Surface,train,47,Cu40O7,1
+1466,CuxO_Cu111_2x2xc_19,CuxO Surface,train,47,Cu40O7,1
+1467,CuxO_Cu111_2x2xc_2,CuxO Surface,train,50,Cu40O10,1
+1468,CuxO_Cu111_2x2xc_20,CuxO Surface,train,47,Cu40O7,1
+1469,CuxO_Cu111_2x2xc_21,CuxO Surface,train,46,Cu40O6,1
+1470,CuxO_Cu111_2x2xc_22,CuxO Surface,train,46,Cu40O6,1
+1471,CuxO_Cu111_2x2xc_24,CuxO Surface,train,46,Cu40O6,1
+1472,CuxO_Cu111_2x2xc_26,CuxO Surface,train,45,Cu40O5,1
+1473,CuxO_Cu111_2x2xc_27,CuxO Surface,train,45,Cu40O5,1
+1474,CuxO_Cu111_2x2xc_28,CuxO Surface,train,45,Cu40O5,1
+1475,CuxO_Cu111_2x2xc_29,CuxO Surface,train,45,Cu40O5,1
+1476,CuxO_Cu111_2x2xc_30,CuxO Surface,train,45,Cu40O5,1
+1477,CuxO_Cu111_2x2xc_31,CuxO Surface,train,44,Cu40O4,1
+1478,CuxO_Cu111_2x2xc_32,CuxO Surface,train,44,Cu40O4,1
+1479,CuxO_Cu111_2x2xc_33,CuxO Surface,validation,44,Cu40O4,1
+1480,CuxO_Cu111_2x2xc_34,CuxO Surface,train,44,Cu40O4,1
+1481,CuxO_Cu111_2x2xc_35,CuxO Surface,train,44,Cu40O4,1
+1482,CuxO_Cu111_2x2xc_36,CuxO Surface,train,43,Cu40O3,1
+1483,CuxO_Cu111_2x2xc_37,CuxO Surface,train,43,Cu40O3,1
+1484,CuxO_Cu111_2x2xc_38,CuxO Surface,train,43,Cu40O3,1
+1485,CuxO_Cu111_2x2xc_39,CuxO Surface,train,43,Cu40O3,1
+1486,CuxO_Cu111_2x2xc_40,CuxO Surface,train,43,Cu40O3,1
+1487,CuxO_Cu111_2x2xc_41,CuxO Surface,train,42,Cu40O2,1
+1488,CuxO_Cu111_2x2xc_42,CuxO Surface,train,42,Cu40O2,1
+1489,CuxO_Cu111_2x2xc_43,CuxO Surface,train,42,Cu40O2,1
+1490,CuxO_Cu111_2x2xc_44,CuxO Surface,train,42,Cu40O2,1
+1491,CuxO_Cu111_2x2xc_45,CuxO Surface,train,42,Cu40O2,1
+1492,CuxO_Cu111_2x2xc_46,CuxO Surface,train,41,Cu40O1,1
+1493,CuxO_Cu111_2x2xc_47,CuxO Surface,train,41,Cu40O1,1
+1494,CuxO_Cu111_2x2xc_48,CuxO Surface,train,41,Cu40O1,1
+1495,CuxO_Cu111_2x2xc_49,CuxO Surface,train,41,Cu40O1,1
+1496,CuxO_Cu111_2x2xc_5,CuxO Surface,train,50,Cu40O10,1
+1497,CuxO_Cu111_2x2xc_50,CuxO Surface,train,41,Cu40O1,1
+1498,CuxO_Cu111_2x2xc_51,CuxO Surface,validation,59,Cu40O19,1
+1499,CuxO_Cu111_2x2xc_52,CuxO Surface,train,59,Cu40O19,1
+1500,CuxO_Cu111_2x2xc_53,CuxO Surface,train,59,Cu40O19,1
+1501,CuxO_Cu111_2x2xc_54,CuxO Surface,train,59,Cu40O19,1
+1502,CuxO_Cu111_2x2xc_55,CuxO Surface,train,59,Cu40O19,1
+1503,CuxO_Cu111_2x2xc_56,CuxO Surface,train,58,Cu40O18,1
+1504,CuxO_Cu111_2x2xc_57,CuxO Surface,train,58,Cu40O18,1
+1505,CuxO_Cu111_2x2xc_58,CuxO Surface,train,58,Cu40O18,1
+1506,CuxO_Cu111_2x2xc_59,CuxO Surface,train,58,Cu40O18,1
+1507,CuxO_Cu111_2x2xc_60,CuxO Surface,train,58,Cu40O18,1
+1508,CuxO_Cu111_2x2xc_61,CuxO Surface,train,57,Cu40O17,1
+1509,CuxO_Cu111_2x2xc_62,CuxO Surface,train,57,Cu40O17,1
+1510,CuxO_Cu111_2x2xc_63,CuxO Surface,train,57,Cu40O17,1
+1511,CuxO_Cu111_2x2xc_64,CuxO Surface,train,57,Cu40O17,1
+1512,CuxO_Cu111_2x2xc_65,CuxO Surface,train,57,Cu40O17,1
+1513,CuxO_Cu111_2x2xc_66,CuxO Surface,train,56,Cu40O16,1
+1514,CuxO_Cu111_2x2xc_67,CuxO Surface,train,56,Cu40O16,1
+1515,CuxO_Cu111_2x2xc_68,CuxO Surface,train,56,Cu40O16,1
+1516,CuxO_Cu111_2x2xc_69,CuxO Surface,train,56,Cu40O16,1
+1517,CuxO_Cu111_2x2xc_7,CuxO Surface,train,49,Cu40O9,1
+1518,CuxO_Cu111_2x2xc_70,CuxO Surface,train,56,Cu40O16,1
+1519,CuxO_Cu111_2x2xc_71,CuxO Surface,train,55,Cu40O15,1
+1520,CuxO_Cu111_2x2xc_72,CuxO Surface,train,55,Cu40O15,1
+1521,CuxO_Cu111_2x2xc_73,CuxO Surface,train,55,Cu40O15,1
+1522,CuxO_Cu111_2x2xc_75,CuxO Surface,train,55,Cu40O15,1
+1523,CuxO_Cu111_2x2xc_76,CuxO Surface,train,54,Cu40O14,1
+1524,CuxO_Cu111_2x2xc_77,CuxO Surface,train,54,Cu40O14,1
+1525,CuxO_Cu111_2x2xc_78,CuxO Surface,train,54,Cu40O14,1
+1526,CuxO_Cu111_2x2xc_79,CuxO Surface,train,54,Cu40O14,1
+1527,CuxO_Cu111_2x2xc_80,CuxO Surface,train,54,Cu40O14,1
+1528,CuxO_Cu111_2x2xc_81,CuxO Surface,train,53,Cu40O13,1
+1529,CuxO_Cu111_2x2xc_82,CuxO Surface,validation,53,Cu40O13,1
+1530,CuxO_Cu111_2x2xc_83,CuxO Surface,train,53,Cu40O13,1
+1531,CuxO_Cu111_2x2xc_84,CuxO Surface,validation,53,Cu40O13,1
+1532,CuxO_Cu111_2x2xc_85,CuxO Surface,train,53,Cu40O13,1
+1533,CuxO_Cu111_2x2xc_86,CuxO Surface,train,52,Cu40O12,1
+1534,CuxO_Cu111_2x2xc_87,CuxO Surface,train,52,Cu40O12,1
+1535,CuxO_Cu111_2x2xc_88,CuxO Surface,train,52,Cu40O12,1
+1536,CuxO_Cu111_2x2xc_89,CuxO Surface,train,52,Cu40O12,1
+1537,CuxO_Cu111_2x2xc_90,CuxO Surface,train,52,Cu40O12,1
+1538,CuxO_Cu111_2x2xc_91,CuxO Surface,train,51,Cu40O11,1
+1539,CuxO_Cu111_2x2xc_92,CuxO Surface,train,51,Cu40O11,1
+1540,CuxO_Cu111_2x2xc_94,CuxO Surface,train,51,Cu40O11,1
+1541,CuxO_Cu111_2x2xc_95,CuxO Surface,train,51,Cu40O11,1
+1542,CuxO_Cu211_1x1xc_1,CuxO Surface,test,36,Cu30O6,1
+1543,CuxO_Cu211_1x1xc_10,CuxO Surface,test,35,Cu30O5,1
+1544,CuxO_Cu211_1x1xc_11,CuxO Surface,test,34,Cu30O4,1
+1545,CuxO_Cu211_1x1xc_12,CuxO Surface,test,34,Cu30O4,1
+1546,CuxO_Cu211_1x1xc_13,CuxO Surface,test,34,Cu30O4,1
+1547,CuxO_Cu211_1x1xc_14,CuxO Surface,test,34,Cu30O4,1
+1548,CuxO_Cu211_1x1xc_15,CuxO Surface,test,34,Cu30O4,1
+1549,CuxO_Cu211_1x1xc_16,CuxO Surface,test,33,Cu30O3,1
+1550,CuxO_Cu211_1x1xc_17,CuxO Surface,test,33,Cu30O3,1
+1551,CuxO_Cu211_1x1xc_18,CuxO Surface,test,33,Cu30O3,1
+1552,CuxO_Cu211_1x1xc_19,CuxO Surface,test,33,Cu30O3,1
+1553,CuxO_Cu211_1x1xc_2,CuxO Surface,test,36,Cu30O6,1
+1554,CuxO_Cu211_1x1xc_20,CuxO Surface,test,33,Cu30O3,1
+1555,CuxO_Cu211_1x1xc_21,CuxO Surface,test,32,Cu30O2,1
+1556,CuxO_Cu211_1x1xc_22,CuxO Surface,test,32,Cu30O2,1
+1557,CuxO_Cu211_1x1xc_23,CuxO Surface,test,32,Cu30O2,1
+1558,CuxO_Cu211_1x1xc_24,CuxO Surface,test,32,Cu30O2,1
+1559,CuxO_Cu211_1x1xc_25,CuxO Surface,test,32,Cu30O2,1
+1560,CuxO_Cu211_1x1xc_26,CuxO Surface,test,31,Cu30O1,1
+1561,CuxO_Cu211_1x1xc_27,CuxO Surface,test,31,Cu30O1,1
+1562,CuxO_Cu211_1x1xc_28,CuxO Surface,test,31,Cu30O1,1
+1563,CuxO_Cu211_1x1xc_29,CuxO Surface,test,31,Cu30O1,1
+1564,CuxO_Cu211_1x1xc_3,CuxO Surface,test,36,Cu30O6,1
+1565,CuxO_Cu211_1x1xc_30,CuxO Surface,test,31,Cu30O1,1
+1566,CuxO_Cu211_1x1xc_31,CuxO Surface,test,45,Cu30O15,1
+1567,CuxO_Cu211_1x1xc_32,CuxO Surface,test,45,Cu30O15,1
+1568,CuxO_Cu211_1x1xc_33,CuxO Surface,test,45,Cu30O15,1
+1569,CuxO_Cu211_1x1xc_34,CuxO Surface,test,45,Cu30O15,1
+1570,CuxO_Cu211_1x1xc_35,CuxO Surface,test,44,Cu30O14,1
+1571,CuxO_Cu211_1x1xc_36,CuxO Surface,test,44,Cu30O14,1
+1572,CuxO_Cu211_1x1xc_37,CuxO Surface,test,44,Cu30O14,1
+1573,CuxO_Cu211_1x1xc_38,CuxO Surface,test,44,Cu30O14,1
+1574,CuxO_Cu211_1x1xc_39,CuxO Surface,test,44,Cu30O14,1
+1575,CuxO_Cu211_1x1xc_4,CuxO Surface,test,36,Cu30O6,1
+1576,CuxO_Cu211_1x1xc_40,CuxO Surface,test,43,Cu30O13,1
+1577,CuxO_Cu211_1x1xc_41,CuxO Surface,test,43,Cu30O13,1
+1578,CuxO_Cu211_1x1xc_42,CuxO Surface,test,43,Cu30O13,1
+1579,CuxO_Cu211_1x1xc_43,CuxO Surface,test,43,Cu30O13,1
+1580,CuxO_Cu211_1x1xc_44,CuxO Surface,test,42,Cu30O12,1
+1581,CuxO_Cu211_1x1xc_45,CuxO Surface,test,42,Cu30O12,1
+1582,CuxO_Cu211_1x1xc_46,CuxO Surface,test,42,Cu30O12,1
+1583,CuxO_Cu211_1x1xc_47,CuxO Surface,test,42,Cu30O12,1
+1584,CuxO_Cu211_1x1xc_48,CuxO Surface,test,42,Cu30O12,1
+1585,CuxO_Cu211_1x1xc_49,CuxO Surface,test,41,Cu30O11,1
+1586,CuxO_Cu211_1x1xc_5,CuxO Surface,test,36,Cu30O6,1
+1587,CuxO_Cu211_1x1xc_50,CuxO Surface,test,41,Cu30O11,1
+1588,CuxO_Cu211_1x1xc_51,CuxO Surface,test,41,Cu30O11,1
+1589,CuxO_Cu211_1x1xc_52,CuxO Surface,test,41,Cu30O11,1
+1590,CuxO_Cu211_1x1xc_53,CuxO Surface,test,41,Cu30O11,1
+1591,CuxO_Cu211_1x1xc_54,CuxO Surface,test,40,Cu30O10,1
+1592,CuxO_Cu211_1x1xc_55,CuxO Surface,test,40,Cu30O10,1
+1593,CuxO_Cu211_1x1xc_56,CuxO Surface,test,40,Cu30O10,1
+1594,CuxO_Cu211_1x1xc_57,CuxO Surface,test,40,Cu30O10,1
+1595,CuxO_Cu211_1x1xc_58,CuxO Surface,test,40,Cu30O10,1
+1596,CuxO_Cu211_1x1xc_59,CuxO Surface,test,39,Cu30O9,1
+1597,CuxO_Cu211_1x1xc_6,CuxO Surface,test,35,Cu30O5,1
+1598,CuxO_Cu211_1x1xc_60,CuxO Surface,test,39,Cu30O9,1
+1599,CuxO_Cu211_1x1xc_61,CuxO Surface,test,39,Cu30O9,1
+1600,CuxO_Cu211_1x1xc_62,CuxO Surface,test,39,Cu30O9,1
+1601,CuxO_Cu211_1x1xc_63,CuxO Surface,test,39,Cu30O9,1
+1602,CuxO_Cu211_1x1xc_64,CuxO Surface,test,38,Cu30O8,1
+1603,CuxO_Cu211_1x1xc_65,CuxO Surface,test,38,Cu30O8,1
+1604,CuxO_Cu211_1x1xc_66,CuxO Surface,test,38,Cu30O8,1
+1605,CuxO_Cu211_1x1xc_67,CuxO Surface,test,38,Cu30O8,1
+1606,CuxO_Cu211_1x1xc_68,CuxO Surface,test,38,Cu30O8,1
+1607,CuxO_Cu211_1x1xc_69,CuxO Surface,test,37,Cu30O7,1
+1608,CuxO_Cu211_1x1xc_7,CuxO Surface,test,35,Cu30O5,1
+1609,CuxO_Cu211_1x1xc_71,CuxO Surface,test,37,Cu30O7,1
+1610,CuxO_Cu211_1x1xc_72,CuxO Surface,test,37,Cu30O7,1
+1611,CuxO_Cu211_1x1xc_73,CuxO Surface,test,37,Cu30O7,1
+1612,CuxO_Cu211_1x1xc_8,CuxO Surface,test,35,Cu30O5,1
+1613,CuxO_Cu211_1x1xc_9,CuxO Surface,test,35,Cu30O5,1
+1614,CuxO_Cu211_2x2xc_1,CuxO Surface,test,82,Cu60O22,1
+1615,CuxO_Cu211_2x2xc_100,CuxO Surface,test,63,Cu60O3,1
+1616,CuxO_Cu211_2x2xc_101,CuxO Surface,test,63,Cu60O3,1
+1617,CuxO_Cu211_2x2xc_102,CuxO Surface,test,63,Cu60O3,1
+1618,CuxO_Cu211_2x2xc_103,CuxO Surface,test,63,Cu60O3,1
+1619,CuxO_Cu211_2x2xc_104,CuxO Surface,test,63,Cu60O3,1
+1620,CuxO_Cu211_2x2xc_105,CuxO Surface,test,90,Cu60O30,1
+1621,CuxO_Cu211_2x2xc_106,CuxO Surface,test,90,Cu60O30,1
+1622,CuxO_Cu211_2x2xc_107,CuxO Surface,test,90,Cu60O30,1
+1623,CuxO_Cu211_2x2xc_108,CuxO Surface,test,90,Cu60O30,1
+1624,CuxO_Cu211_2x2xc_109,CuxO Surface,test,90,Cu60O30,1
+1625,CuxO_Cu211_2x2xc_11,CuxO Surface,test,80,Cu60O20,1
+1626,CuxO_Cu211_2x2xc_110,CuxO Surface,test,62,Cu60O2,1
+1627,CuxO_Cu211_2x2xc_111,CuxO Surface,test,62,Cu60O2,1
+1628,CuxO_Cu211_2x2xc_112,CuxO Surface,test,62,Cu60O2,1
+1629,CuxO_Cu211_2x2xc_113,CuxO Surface,test,62,Cu60O2,1
+1630,CuxO_Cu211_2x2xc_114,CuxO Surface,test,62,Cu60O2,1
+1631,CuxO_Cu211_2x2xc_115,CuxO Surface,test,61,Cu60O1,1
+1632,CuxO_Cu211_2x2xc_116,CuxO Surface,test,61,Cu60O1,1
+1633,CuxO_Cu211_2x2xc_117,CuxO Surface,test,61,Cu60O1,1
+1634,CuxO_Cu211_2x2xc_118,CuxO Surface,test,61,Cu60O1,1
+1635,CuxO_Cu211_2x2xc_119,CuxO Surface,test,61,Cu60O1,1
+1636,CuxO_Cu211_2x2xc_12,CuxO Surface,test,80,Cu60O20,1
+1637,CuxO_Cu211_2x2xc_120,CuxO Surface,test,89,Cu60O29,1
+1638,CuxO_Cu211_2x2xc_121,CuxO Surface,test,89,Cu60O29,1
+1639,CuxO_Cu211_2x2xc_122,CuxO Surface,test,89,Cu60O29,1
+1640,CuxO_Cu211_2x2xc_123,CuxO Surface,test,89,Cu60O29,1
+1641,CuxO_Cu211_2x2xc_124,CuxO Surface,test,89,Cu60O29,1
+1642,CuxO_Cu211_2x2xc_125,CuxO Surface,test,88,Cu60O28,1
+1643,CuxO_Cu211_2x2xc_126,CuxO Surface,test,88,Cu60O28,1
+1644,CuxO_Cu211_2x2xc_127,CuxO Surface,test,88,Cu60O28,1
+1645,CuxO_Cu211_2x2xc_128,CuxO Surface,test,88,Cu60O28,1
+1646,CuxO_Cu211_2x2xc_129,CuxO Surface,test,88,Cu60O28,1
+1647,CuxO_Cu211_2x2xc_13,CuxO Surface,test,80,Cu60O20,1
+1648,CuxO_Cu211_2x2xc_130,CuxO Surface,test,87,Cu60O27,1
+1649,CuxO_Cu211_2x2xc_131,CuxO Surface,test,87,Cu60O27,1
+1650,CuxO_Cu211_2x2xc_132,CuxO Surface,test,87,Cu60O27,1
+1651,CuxO_Cu211_2x2xc_133,CuxO Surface,test,87,Cu60O27,1
+1652,CuxO_Cu211_2x2xc_134,CuxO Surface,test,87,Cu60O27,1
+1653,CuxO_Cu211_2x2xc_135,CuxO Surface,test,86,Cu60O26,1
+1654,CuxO_Cu211_2x2xc_136,CuxO Surface,test,86,Cu60O26,1
+1655,CuxO_Cu211_2x2xc_137,CuxO Surface,test,86,Cu60O26,1
+1656,CuxO_Cu211_2x2xc_138,CuxO Surface,test,86,Cu60O26,1
+1657,CuxO_Cu211_2x2xc_139,CuxO Surface,test,86,Cu60O26,1
+1658,CuxO_Cu211_2x2xc_14,CuxO Surface,test,80,Cu60O20,1
+1659,CuxO_Cu211_2x2xc_140,CuxO Surface,test,85,Cu60O25,1
+1660,CuxO_Cu211_2x2xc_141,CuxO Surface,test,85,Cu60O25,1
+1661,CuxO_Cu211_2x2xc_142,CuxO Surface,test,85,Cu60O25,1
+1662,CuxO_Cu211_2x2xc_143,CuxO Surface,test,85,Cu60O25,1
+1663,CuxO_Cu211_2x2xc_144,CuxO Surface,test,85,Cu60O25,1
+1664,CuxO_Cu211_2x2xc_145,CuxO Surface,test,84,Cu60O24,1
+1665,CuxO_Cu211_2x2xc_146,CuxO Surface,test,84,Cu60O24,1
+1666,CuxO_Cu211_2x2xc_147,CuxO Surface,test,84,Cu60O24,1
+1667,CuxO_Cu211_2x2xc_148,CuxO Surface,test,84,Cu60O24,1
+1668,CuxO_Cu211_2x2xc_149,CuxO Surface,test,84,Cu60O24,1
+1669,CuxO_Cu211_2x2xc_15,CuxO Surface,test,80,Cu60O20,1
+1670,CuxO_Cu211_2x2xc_150,CuxO Surface,test,83,Cu60O23,1
+1671,CuxO_Cu211_2x2xc_151,CuxO Surface,test,83,Cu60O23,1
+1672,CuxO_Cu211_2x2xc_152,CuxO Surface,test,83,Cu60O23,1
+1673,CuxO_Cu211_2x2xc_153,CuxO Surface,test,83,Cu60O23,1
+1674,CuxO_Cu211_2x2xc_154,CuxO Surface,test,83,Cu60O23,1
+1675,CuxO_Cu211_2x2xc_16,CuxO Surface,test,79,Cu60O19,1
+1676,CuxO_Cu211_2x2xc_18,CuxO Surface,test,79,Cu60O19,1
+1677,CuxO_Cu211_2x2xc_19,CuxO Surface,test,79,Cu60O19,1
+1678,CuxO_Cu211_2x2xc_2,CuxO Surface,test,82,Cu60O22,1
+1679,CuxO_Cu211_2x2xc_20,CuxO Surface,test,79,Cu60O19,1
+1680,CuxO_Cu211_2x2xc_21,CuxO Surface,test,78,Cu60O18,1
+1681,CuxO_Cu211_2x2xc_22,CuxO Surface,test,78,Cu60O18,1
+1682,CuxO_Cu211_2x2xc_23,CuxO Surface,test,78,Cu60O18,1
+1683,CuxO_Cu211_2x2xc_24,CuxO Surface,test,78,Cu60O18,1
+1684,CuxO_Cu211_2x2xc_25,CuxO Surface,test,78,Cu60O18,1
+1685,CuxO_Cu211_2x2xc_26,CuxO Surface,test,77,Cu60O17,1
+1686,CuxO_Cu211_2x2xc_27,CuxO Surface,test,77,Cu60O17,1
+1687,CuxO_Cu211_2x2xc_28,CuxO Surface,test,77,Cu60O17,1
+1688,CuxO_Cu211_2x2xc_29,CuxO Surface,test,77,Cu60O17,1
+1689,CuxO_Cu211_2x2xc_3,CuxO Surface,test,82,Cu60O22,1
+1690,CuxO_Cu211_2x2xc_30,CuxO Surface,test,77,Cu60O17,1
+1691,CuxO_Cu211_2x2xc_31,CuxO Surface,test,76,Cu60O16,1
+1692,CuxO_Cu211_2x2xc_32,CuxO Surface,test,76,Cu60O16,1
+1693,CuxO_Cu211_2x2xc_33,CuxO Surface,test,76,Cu60O16,1
+1694,CuxO_Cu211_2x2xc_35,CuxO Surface,test,76,Cu60O16,1
+1695,CuxO_Cu211_2x2xc_36,CuxO Surface,test,75,Cu60O15,1
+1696,CuxO_Cu211_2x2xc_37,CuxO Surface,test,75,Cu60O15,1
+1697,CuxO_Cu211_2x2xc_38,CuxO Surface,test,75,Cu60O15,1
+1698,CuxO_Cu211_2x2xc_39,CuxO Surface,test,75,Cu60O15,1
+1699,CuxO_Cu211_2x2xc_4,CuxO Surface,test,82,Cu60O22,1
+1700,CuxO_Cu211_2x2xc_40,CuxO Surface,test,75,Cu60O15,1
+1701,CuxO_Cu211_2x2xc_41,CuxO Surface,test,74,Cu60O14,1
+1702,CuxO_Cu211_2x2xc_42,CuxO Surface,test,74,Cu60O14,1
+1703,CuxO_Cu211_2x2xc_43,CuxO Surface,test,74,Cu60O14,1
+1704,CuxO_Cu211_2x2xc_44,CuxO Surface,test,74,Cu60O14,1
+1705,CuxO_Cu211_2x2xc_45,CuxO Surface,test,74,Cu60O14,1
+1706,CuxO_Cu211_2x2xc_46,CuxO Surface,test,73,Cu60O13,1
+1707,CuxO_Cu211_2x2xc_47,CuxO Surface,test,73,Cu60O13,1
+1708,CuxO_Cu211_2x2xc_48,CuxO Surface,test,73,Cu60O13,1
+1709,CuxO_Cu211_2x2xc_49,CuxO Surface,test,73,Cu60O13,1
+1710,CuxO_Cu211_2x2xc_5,CuxO Surface,test,82,Cu60O22,1
+1711,CuxO_Cu211_2x2xc_50,CuxO Surface,test,73,Cu60O13,1
+1712,CuxO_Cu211_2x2xc_51,CuxO Surface,test,91,Cu60O31,1
+1713,CuxO_Cu211_2x2xc_52,CuxO Surface,test,91,Cu60O31,1
+1714,CuxO_Cu211_2x2xc_53,CuxO Surface,test,91,Cu60O31,1
+1715,CuxO_Cu211_2x2xc_54,CuxO Surface,test,91,Cu60O31,1
+1716,CuxO_Cu211_2x2xc_55,CuxO Surface,test,91,Cu60O31,1
+1717,CuxO_Cu211_2x2xc_56,CuxO Surface,test,72,Cu60O12,1
+1718,CuxO_Cu211_2x2xc_57,CuxO Surface,test,72,Cu60O12,1
+1719,CuxO_Cu211_2x2xc_58,CuxO Surface,test,72,Cu60O12,1
+1720,CuxO_Cu211_2x2xc_59,CuxO Surface,test,72,Cu60O12,1
+1721,CuxO_Cu211_2x2xc_6,CuxO Surface,test,81,Cu60O21,1
+1722,CuxO_Cu211_2x2xc_60,CuxO Surface,test,72,Cu60O12,1
+1723,CuxO_Cu211_2x2xc_61,CuxO Surface,test,71,Cu60O11,1
+1724,CuxO_Cu211_2x2xc_62,CuxO Surface,test,71,Cu60O11,1
+1725,CuxO_Cu211_2x2xc_63,CuxO Surface,test,71,Cu60O11,1
+1726,CuxO_Cu211_2x2xc_64,CuxO Surface,test,71,Cu60O11,1
+1727,CuxO_Cu211_2x2xc_65,CuxO Surface,test,71,Cu60O11,1
+1728,CuxO_Cu211_2x2xc_66,CuxO Surface,test,70,Cu60O10,1
+1729,CuxO_Cu211_2x2xc_67,CuxO Surface,test,70,Cu60O10,1
+1730,CuxO_Cu211_2x2xc_68,CuxO Surface,test,70,Cu60O10,1
+1731,CuxO_Cu211_2x2xc_69,CuxO Surface,test,70,Cu60O10,1
+1732,CuxO_Cu211_2x2xc_7,CuxO Surface,test,81,Cu60O21,1
+1733,CuxO_Cu211_2x2xc_70,CuxO Surface,test,70,Cu60O10,1
+1734,CuxO_Cu211_2x2xc_71,CuxO Surface,test,69,Cu60O9,1
+1735,CuxO_Cu211_2x2xc_72,CuxO Surface,test,69,Cu60O9,1
+1736,CuxO_Cu211_2x2xc_73,CuxO Surface,test,69,Cu60O9,1
+1737,CuxO_Cu211_2x2xc_74,CuxO Surface,test,69,Cu60O9,1
+1738,CuxO_Cu211_2x2xc_75,CuxO Surface,test,68,Cu60O8,1
+1739,CuxO_Cu211_2x2xc_76,CuxO Surface,test,68,Cu60O8,1
+1740,CuxO_Cu211_2x2xc_77,CuxO Surface,test,68,Cu60O8,1
+1741,CuxO_Cu211_2x2xc_78,CuxO Surface,test,68,Cu60O8,1
+1742,CuxO_Cu211_2x2xc_79,CuxO Surface,test,68,Cu60O8,1
+1743,CuxO_Cu211_2x2xc_8,CuxO Surface,test,81,Cu60O21,1
+1744,CuxO_Cu211_2x2xc_80,CuxO Surface,test,67,Cu60O7,1
+1745,CuxO_Cu211_2x2xc_81,CuxO Surface,test,67,Cu60O7,1
+1746,CuxO_Cu211_2x2xc_82,CuxO Surface,test,67,Cu60O7,1
+1747,CuxO_Cu211_2x2xc_83,CuxO Surface,test,67,Cu60O7,1
+1748,CuxO_Cu211_2x2xc_84,CuxO Surface,test,67,Cu60O7,1
+1749,CuxO_Cu211_2x2xc_85,CuxO Surface,test,66,Cu60O6,1
+1750,CuxO_Cu211_2x2xc_86,CuxO Surface,test,66,Cu60O6,1
+1751,CuxO_Cu211_2x2xc_87,CuxO Surface,test,66,Cu60O6,1
+1752,CuxO_Cu211_2x2xc_88,CuxO Surface,test,66,Cu60O6,1
+1753,CuxO_Cu211_2x2xc_89,CuxO Surface,test,66,Cu60O6,1
+1754,CuxO_Cu211_2x2xc_9,CuxO Surface,test,81,Cu60O21,1
+1755,CuxO_Cu211_2x2xc_90,CuxO Surface,test,65,Cu60O5,1
+1756,CuxO_Cu211_2x2xc_91,CuxO Surface,test,65,Cu60O5,1
+1757,CuxO_Cu211_2x2xc_92,CuxO Surface,test,65,Cu60O5,1
+1758,CuxO_Cu211_2x2xc_93,CuxO Surface,test,65,Cu60O5,1
+1759,CuxO_Cu211_2x2xc_94,CuxO Surface,test,65,Cu60O5,1
+1760,CuxO_Cu211_2x2xc_95,CuxO Surface,test,64,Cu60O4,1
+1761,CuxO_Cu211_2x2xc_96,CuxO Surface,test,64,Cu60O4,1
+1762,CuxO_Cu211_2x2xc_97,CuxO Surface,test,64,Cu60O4,1
+1763,CuxO_Cu211_2x2xc_98,CuxO Surface,test,64,Cu60O4,1
+1764,CuxO_Cu211_2x2xc_99,CuxO Surface,test,64,Cu60O4,1
+1765,Reaction_01_FS,Reaction,train,43,Cu36C1O3H3,1
+1766,Reaction_01_IS,Reaction,train,43,Cu36C1O3H3,1
+1767,Reaction_01_TS,Reaction,train,43,Cu36C1O3H3,1
+1768,Reaction_02_FS,Reaction,train,44,Cu36C1O3H4,1
+1769,Reaction_02_IS,Reaction,train,44,Cu36C1O3H4,1
+1770,Reaction_02_TS,Reaction,train,44,Cu36C1O3H4,1
+1771,Reaction_03_FS,Reaction,train,44,Cu36C2O3H3,1
+1772,Reaction_03_IS,Reaction,train,44,Cu36C2O3H3,1
+1773,Reaction_03_TS,Reaction,train,44,Cu36C2O3H3,1
+1774,Reaction_04_FS,Reaction,train,58,Cu48C2O4H4,1
+1775,Reaction_04_IS,Reaction,train,58,Cu48C2O4H4,1
+1776,Reaction_04_TS,Reaction,train,58,Cu48C2O4H4,1
+1777,Reaction_05_FS,Reaction,train,42,Cu36C1O2H3,1
+1778,Reaction_05_IS,Reaction,train,42,Cu36C1O2H3,1
+1779,Reaction_05_TS,Reaction,train,42,Cu36C1O2H3,1
+1780,Reaction_06_FS,Reaction,train,60,Cu48C2O4H6,1
+1781,Reaction_06_IS,Reaction,train,60,Cu48C2O4H6,1
+1782,Reaction_06_TS,Reaction,train,60,Cu48C2O4H6,1
+1783,Reaction_07_FS,Reaction,train,43,Cu36C1O2H4,1
+1784,Reaction_07_IS,Reaction,train,43,Cu36C1O2H4,1
+1785,Reaction_07_TS,Reaction,train,43,Cu36C1O2H4,1
+1786,Reaction_08_FS,Reaction,train,38,Cu36C1H1,1
+1787,Reaction_08_IS,Reaction,train,38,Cu36C1H1,1
+1788,Reaction_08_TS,Reaction,train,38,Cu36C1H1,1
+1789,Reaction_09_FS,Reaction,train,39,Cu36C1H2,1
+1790,Reaction_09_IS,Reaction,train,39,Cu36C1H2,1
+1791,Reaction_09_TS,Reaction,train,39,Cu36C1H2,1
+1792,Reaction_10_FS,Reaction,train,42,Cu36C2H4,1
+1793,Reaction_10_IS,Reaction,train,42,Cu36C2H4,1
+1794,Reaction_10_TS,Reaction,train,42,Cu36C2H4,1
+1795,Reaction_11_FS,Reaction,train,40,Cu36C1H3,1
+1796,Reaction_11_IS,Reaction,train,40,Cu36C1H3,1
+1797,Reaction_11_TS,Reaction,train,40,Cu36C1H3,1
+1798,Reaction_12_FS,Reaction,train,41,Cu36C1H4,1
+1799,Reaction_12_IS,Reaction,train,41,Cu36C1H4,1
+1800,Reaction_12_TS,Reaction,train,41,Cu36C1H4,1
+1801,Reaction_13_FS,Reaction,train,42,Cu36C1O2H3,1
+1802,Reaction_13_IS,Reaction,train,42,Cu36C1O2H3,1
+1803,Reaction_13_TS,Reaction,train,42,Cu36C1O2H3,1
+1804,Reaction_14_FS,Reaction,train,41,Cu36C2O2H1,1
+1805,Reaction_14_IS,Reaction,train,41,Cu36C2O2H1,1
+1806,Reaction_14_TS,Reaction,train,41,Cu36C2O2H1,1
+1807,Reaction_15_FS,Reaction,train,43,Cu36C1O2H4,1
+1808,Reaction_15_IS,Reaction,train,43,Cu36C1O2H4,1
+1809,Reaction_15_TS,Reaction,train,43,Cu36C1O2H4,1
+1810,Reaction_16_FS,Reaction,train,43,Cu36C1O2H4,1
+1811,Reaction_16_IS,Reaction,train,43,Cu36C1O2H4,1
+1812,Reaction_16_TS,Reaction,train,43,Cu36C1O2H4,1
+1813,Reaction_17_FS,Reaction,train,44,Cu36C1O2H5,1
+1814,Reaction_17_IS,Reaction,train,44,Cu36C1O2H5,1
+1815,Reaction_17_TS,Reaction,train,44,Cu36C1O2H5,1
+1816,Reaction_18_FS,Reaction,train,44,Cu36H5C1O2,1
+1817,Reaction_18_IS,Reaction,train,44,Cu36H5C1O2,1
+1818,Reaction_18_TS,Reaction,validation,44,Cu36H5C1O2,1
+1819,Reaction_20_FS,Reaction,train,45,Cu36C1O2H6,1
+1820,Reaction_20_IS,Reaction,train,45,Cu36C1O2H6,1
+1821,Reaction_20_TS,Reaction,train,45,Cu36C1O2H6,1
+1822,Reaction_21_FS,Reaction,train,44,Cu36C2O2H4,1
+1823,Reaction_21_IS,Reaction,train,44,Cu36H4C2O2,1
+1824,Reaction_21_TS,Reaction,train,44,Cu36C2O2H4,1
+1825,Reaction_22_FS,Reaction,train,44,Cu32C2H7O3,1
+1826,Reaction_22_IS,Reaction,train,44,Cu32C2H7O3,1
+1827,Reaction_22_TS,Reaction,train,44,Cu32C2H7O3,1
+1828,Reaction_23_FS,Reaction,train,46,Cu36C2H6O2,1
+1829,Reaction_23_IS,Reaction,train,46,Cu36C2H6O2,1
+1830,Reaction_23_TS,Reaction,train,46,Cu36C2H6O2,1
+1831,Reaction_24_FS,Reaction,train,49,Cu36C2H8O3,1
+1832,Reaction_24_IS,Reaction,train,49,Cu36C2H8O3,1
+1833,Reaction_24_TS,Reaction,train,49,Cu36C2H8O3,1
+1834,Reaction_25_FS,Reaction,validation,50,Cu36C2H9O3,1
+1835,Reaction_25_IS,Reaction,train,50,Cu36C2H9O3,1
+1836,Reaction_25_TS,Reaction,train,50,Cu36C2H9O3,1
+1837,Reaction_26_FS,Reaction,train,42,Cu36C2O2H2,1
+1838,Reaction_26_IS,Reaction,train,42,Cu36C2O2H2,1
+1839,Reaction_26_TS,Reaction,train,42,Cu36C2O2H2,1
+1840,Reaction_27_FS,Reaction,train,49,Cu36C2O4H7,1
+1841,Reaction_27_IS,Reaction,train,49,Cu36C2O4H7,1
+1842,Reaction_27_TS,Reaction,train,49,Cu36C2O4H7,1
+1843,Reaction_28_FS,Reaction,train,47,Cu36C2O3H6,1
+1844,Reaction_28_IS,Reaction,train,47,Cu36C2O3H6,1
+1845,Reaction_28_TS,Reaction,train,47,Cu36C2O3H6,1
+1846,Reaction_30_FS,Reaction,train,47,Cu36C2O3H6,1
+1847,Reaction_30_IS,Reaction,train,47,Cu36C2O3H6,1
+1848,Reaction_30_TS,Reaction,validation,47,Cu36C2O3H6,1
+1849,Reaction_35_FS,Reaction,train,43,Cu36C2O1H4,1
+1850,Reaction_35_IS,Reaction,train,43,Cu36C2O1H4,1
+1851,Reaction_35_TS,Reaction,train,43,Cu36C2O1H4,1
+1852,Reaction_36_FS,Reaction,train,47,Cu36C2O2H7,1
+1853,Reaction_36_IS,Reaction,train,47,Cu36C2O2H7,1
+1854,Reaction_36_TS,Reaction,validation,47,Cu36C2O2H7,1
+1855,Reaction_37_FS,Reaction,train,44,Cu32H8C2O2,1
+1856,Reaction_37_IS,Reaction,train,44,Cu32H8C2O2,1
+1857,Reaction_37_TS,Reaction,train,44,Cu32H8C2O2,1
+1858,Reaction_38_FS,Reaction,train,47,Cu36C2O2H7,1
+1859,Reaction_38_IS,Reaction,train,47,Cu36C2O2H7,1
+1860,Reaction_38_TS,Reaction,train,47,Cu36C2O2H7,1
+1861,Reaction_39_FS,Reaction,test,47,Cu36C2O2H7,1
+1862,Reaction_39_IS,Reaction,test,47,Cu36C2O2H7,1
+1863,Reaction_39_TS,Reaction,test,47,Cu36C2O2H7,1
+1864,Reaction_40_FS,Reaction,test,48,Cu36C2O2H8,1
+1865,Reaction_40_IS,Reaction,test,48,Cu36C2O2H8,1
+1866,Reaction_40_TS,Reaction,test,48,Cu36C2O2H8,1
+1867,Reaction_41_FS,Reaction,test,43,Cu36C2O1H4,1
+1868,Reaction_41_IS,Reaction,test,43,Cu36C2O1H4,1
+1869,Reaction_41_TS,Reaction,test,43,Cu36C2O1H4,1
+1870,Reaction_42_FS,Reaction,test,44,Cu36C2O3H3,1
+1871,Reaction_42_IS,Reaction,test,44,Cu36C2O3H3,1
+1872,Reaction_42_TS,Reaction,test,44,Cu36C2O3H3,1
+1873,Reaction_43_FS,Reaction,test,44,Cu36C2O3H3,1
+1874,Reaction_43_IS,Reaction,test,44,Cu36C2O3H3,1
+1875,Reaction_43_TS,Reaction,test,44,Cu36C2O3H3,1
+1876,Reaction_44_FS,Reaction,test,45,Cu36C2O3H4,1
+1877,Reaction_44_IS,Reaction,test,45,Cu36C2O3H4,1
+1878,Reaction_44_TS,Reaction,test,45,Cu36C2O3H4,1
+1879,Reaction_45_FS,Reaction,test,36,Cu32C2O1H1,1
+1880,Reaction_45_IS,Reaction,test,36,Cu32C2O1H1,1
+1881,Reaction_45_TS,Reaction,test,36,Cu32C2O1H1,1
+1882,Reaction_46_FS,Reaction,test,37,Cu32C2O1H2,1
+1883,Reaction_46_IS,Reaction,test,37,Cu32C2O1H2,1
+1884,Reaction_46_TS,Reaction,test,37,Cu32C2O1H2,1
+1885,Reaction_47_FS,Reaction,test,42,Cu36C2O1H3,1
+1886,Reaction_47_IS,Reaction,test,42,Cu36C2O1H3,1
+1887,Reaction_47_TS,Reaction,test,42,Cu36C2O1H3,1
