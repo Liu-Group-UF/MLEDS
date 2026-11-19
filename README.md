@@ -155,7 +155,7 @@ The atomic-structure renderings placed inside Figs. 3b and 4d are exported by ha
 
 ## Data availability
 
-The checkpoint and all manifests are in this repository. The densities of the 1,888 structures, the ML-predicted densities of the 511 test structures, and the updated POSCAR/INCAR/KPOINTS files are archived on Zenodo, <https://doi.org/10.5281/zenodo.22793769> (concept DOI; **version 2** is the one that matches this repository, and it supersedes version 1, which held only the checkpoint and manifests of an earlier model and dataset). The description of that record lists the differences from version 1. Without the archive, the densities can be regenerated with stages 00-02 from `data/dft_inputs` (requires a VASP licence).
+The checkpoint and all manifests are in this repository. The densities of the 1,888 structures, the ML-predicted densities of the 511 test structures, and the updated POSCAR/INCAR/KPOINTS files are archived on Zenodo, <https://doi.org/10.5281/zenodo.24350424> (**version 2**, the one that matches this repository; the concept DOI 10.5281/zenodo.22793769 always resolves to the latest version). Version 2 supersedes version 1, which held only the checkpoint and manifests of an earlier model and dataset. The description of that record lists the differences from version 1. Without the archive, the densities can be regenerated with stages 00-02 from `data/dft_inputs` (requires a VASP licence).
 
 ## License
 
