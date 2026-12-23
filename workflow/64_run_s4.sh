@@ -8,5 +8,5 @@
 #SBATCH --account=YOUR_ACCOUNT
 #SBATCH --qos=YOUR_QOS
 module load conda; conda activate charge3net
-cd $REPO/workflow
+cd "${MLEDS_ROOT:?export MLEDS_ROOT=<repository root>}/workflow"
 python 64_s4_density_error.py

@@ -9,7 +9,7 @@
 #SBATCH --qos=YOUR_QOS
 #SBATCH --time=01:00:00
 set -eo pipefail
-cd $REPO/workflow
+cd "${MLEDS_ROOT:?export MLEDS_ROOT=<repository root>}/workflow"
 module purge; module load conda; conda activate charge3net
 python 23_nscf_eval.py
 python 43_descriptors_nscf.py

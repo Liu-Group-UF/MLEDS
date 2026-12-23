@@ -9,5 +9,5 @@
 #SBATCH --account=YOUR_ACCOUNT
 #SBATCH --qos=YOUR_QOS
 module load conda; conda activate charge3net
-cd $REPO/workflow
+cd "${MLEDS_ROOT:?export MLEDS_ROOT=<repository root>}/workflow"
 python 62_sacd_nmae.py --task $SLURM_ARRAY_TASK_ID --ntasks 10

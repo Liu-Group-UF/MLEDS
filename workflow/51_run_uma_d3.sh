@@ -10,6 +10,6 @@
 #SBATCH --account=YOUR_ACCOUNT
 #SBATCH --qos=YOUR_QOS
 set -eo pipefail
-cd $REPO/workflow
+cd "${MLEDS_ROOT:?export MLEDS_ROOT=<repository root>}/workflow"
 module purge; module load conda; conda activate fairchem
 python 51_uma_add_d3.py
