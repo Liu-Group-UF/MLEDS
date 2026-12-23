@@ -1,4 +1,5 @@
-# Ground-truth SCF of the strained / perturbed bulk Cu, Cu2O and CuO cells (no vacuum: no dipole correction). PBE + DFT-D3.
+# Ground-truth SCF of the strained / perturbed bulk cells (no vacuum: no dipole correction). PBE + DFT-D3.
+# Smearing as written here is for bulk Cu. The bulk Cu2O and CuO cells use ISMEAR = 0 and SIGMA = 0.05; their other settings are the same.
 SYSTEM  = SP
 ISTART  = 0
 ICHARG  = 2
@@ -6,7 +7,7 @@ ENCUT   = 450
 PREC    = Normal
 NELM    = 100
 EDIFF   = 1E-6
-ISMEAR  = 1            # first-order Methfessel-Paxton
+ISMEAR  = 1            # first-order Methfessel-Paxton (bulk Cu)
 SIGMA   = 0.1
 GGA     = PE           # PBE
 IBRION  = -1

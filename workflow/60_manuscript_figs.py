@@ -3,9 +3,10 @@
 
   fig2  NMAE by category | readout-latent UMAP + 50 largest-error probes | top / cross-section views of that structure
   fig3  dipole error | planar dq(z) of the worst slab | Bader charge error | Bader basin boundary of the worst structure
-  fig4  non-SCF energy | force | work function errors | V(z) - E_F, SCF density vs ML density (needs 26_run_locpot_ml.sh)
+  fig4  non-SCF energy | force | work function errors | V(z) - E_F, DFT density vs ML density (needs 24_run_wf_lvhar.sh)
   fig5  SCF iterations, ML start (+ GT PAW occupancies) vs cold start (superposition of atomic densities)
   fig6  error vs density descriptor (Spearman annotated)
+fig5 and fig6 are names of this script only: fig5 is Figure 6 of the manuscript, and fig6 is Figure 5.
 
 Categories, order, colours and display names are those of the manuscript.  Panels b/c of fig2 and d of fig3 are the
 rendered PNGs of py-scripts/project_structure_umap.py / plot_config_grid_errors.py / 33_bader_boundary.py (vector
@@ -346,7 +347,7 @@ def fig4(df):
         ax.set_xlabel(r"Relative $z$ position (Å)", fontsize=sz("label")); ax.set_ylabel(r"$V(z) - E_F$ (eV)", fontsize=sz("label"))
         ax.legend(fontsize=sz("note"), loc="lower center", ncol=2, frameon=True, framealpha=0.9, bbox_to_anchor=(0.5, 0.0)); ax.tick_params(labelsize=sz("tick"))
     else:
-        ax.text(0.5, 0.5, "V(z): pending 26_run_locpot_ml.sh", transform=ax.transAxes, ha="center")
+        ax.text(0.5, 0.5, "V(z): pending 24_run_wf_lvhar.sh", transform=ax.transAxes, ha="center")
     out = savefig(fig, FIG / "ms_fig4.png", dpi=300, bbox_inches="tight"); save_panels(fig, G, "fig4"); plt.close(fig)
     t = df.groupby("category")[["abs_dE", "force_mae_meV_A", "wf_err"]].median().reindex(ORDER)
     print("fig4", out); print(t.round(2).to_string())

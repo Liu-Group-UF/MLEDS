@@ -1,5 +1,5 @@
 #!/bin/bash
-# SCF iterations from the GROUND-TRUTH starting density (floor of any density-initialised SCF), on the LATEST structures/labels (mleds):
+# SCF iterations from the GROUND-TRUTH starting density (reference for density initialisation, not a strict bound), on the LATEST structures/labels (mleds):
 # ICHARG=1 from the converged GT CHGCAR (dft_gt/NAME for the 249 centred slabs, also for the untouched ones),
 # INCAR = the ML-start SCF INCAR of the same structure (21_run_ml_vasp.sh MODE=scf --aug); output goes to its own folder runs/gt_scf_init/ (nothing else is touched).
 # Reference: loops_cold = cold-start SCF of the same GT run.  511 test structures (all_test_names.txt = relabel_test_names + nonrel_test_names).

@@ -1,6 +1,6 @@
 #!/bin/bash
-# GT reference for Fig. 4d: planar-averaged electrostatic potential (LVHAR) of the SELF-CONSISTENT ground-truth density of one slab
-# (same reference as Fig. 4c: the SCF GT work function), obtained by re-converging the SCF from the relabel CHGCAR (ICHARG=1, same INCAR as the
+# SCF check of the work-function reference for one slab (the slab of Fig. 4d; read by 24_wf_scf_check_aggregate.py): planar-averaged electrostatic
+# potential (LVHAR) of the SELF-CONSISTENT ground-truth density. Fig. 4c-d use the non-SCF reference of 24_run_wf_lvhar.sh. Re-converges the SCF from the relabel CHGCAR (ICHARG=1, same INCAR as the
 # relabel SCF otherwise, + LVHAR). ML side stays runs/locpot_s43/NAME_ml (non-SCF on the ML density).
 # Submit: NAME=CuxO_Cu211_2x2xc_43 sbatch 26_run_locpot_gt_scf.sh
 #SBATCH --job-name=mleds_locpot_gtscf

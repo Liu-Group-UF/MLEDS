@@ -1,6 +1,6 @@
 #!/bin/bash
 # Planar-averaged electrostatic potential (LVHAR) of one slab from the GT density and from the trained model's density, both ICHARG=11
-# (non-SCF, same INCAR as the GT SCF except ICHARG/LVHAR) -> Fig. 4d. Task 0 = GT, task 1 = ML (s43, GT PAW occupancies).
+# (non-SCF, same INCAR as the GT SCF except ICHARG/LVHAR) -> SI Fig. S7. Task 0 = GT, task 1 = ML (s43, GT PAW occupancies).
 # Submit: NAME=CuxO_Cu211_2x2xc_43 sbatch --array=0-1 26_run_locpot_ml.sh
 #SBATCH --job-name=mleds_locpot
 #SBATCH --output=slurm/%x.%A_%a.out

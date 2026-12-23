@@ -44,14 +44,15 @@ frames of the n-CO@Cu category (`Cu211_MCMC_frame_06_06`, `08_00`, `09_01`), who
 (`LDIPOL`, `IDIPOL = 3`, `DIPOL = 0.5 0.5 0.5`), unshifted Monkhorst-Pack meshes (4x4x1 for slabs; 5x5x5 / 4x4x3 for Cu / Cu_xO bulk).
 Slabs are centred in the cell along the surface normal before the calculation (`workflow/01_prepare_slab.py`) so that the dipole
 reference is the centre of charge. The exact `POSCAR`/`INCAR`/`KPOINTS` of every structure are in `data/dft_inputs/NAME/`;
-representative templates with explanatory comments are in `configs/dft/`. POTCAR files are licensed with VASP and are not distributed.
+representative templates with explanatory comments are in `configs/dft/`, with a table of the settings that differ
+between groups of structures (smearing, precision, `LMAXMIX`, `NELM`). POTCAR files are licensed with VASP and are not distributed.
 
 For the CuO/Cu bulk structures the stored densities are the original ones; the energy/force references and the SCF-start counts reported in the paper were recomputed with `LMAXMIX = 4`, because truncated PAW on-site occupancies at the default `LMAXMIX` otherwise set a 9-12 meV/atom floor for the bulk oxides (stages 35, `workflow/35_*`).
 
 **Model.** ChargE3Net (`E3DensityModel`, lmax 4, 3 interaction layers, 500 channels per irrep, 4 A cutoff, 20 Gaussian radial
 functions), probe-based: the density is predicted at arbitrary grid points. `checkpoints/mleds_s43.pt` is the model used for every
-number in the paper (seed 43). The run was configured for 1e6 steps and stopped at the 4-day wall-clock limit after ~3.2e5 steps;
-the checkpoint is the one with the lowest validation NMAE (0.100 %, step 315,714).
+number in the paper. Three runs (seeds 42, 43 and 44) were configured for 1e6 steps and stopped at the 4-day wall-clock limit after ~3.2e5 steps;
+their lowest validation NMAEs were 0.1006 %, 0.1005 % and 0.1022 %. The released checkpoint is the one with the lowest value (seed 43, step 315,714).
 
 **Evaluation.** NMAE (`100 sum|rho_ML - rho_GT| / sum rho_GT`) is evaluated on **every grid point** of every test structure
 (`configs/test_fullgrid.yaml`, `workflow/15_evaluate_density.py`). The 1000-probe evaluation of `configs/test_probes.yaml` is only a
@@ -103,14 +104,14 @@ Run from `workflow/` with `MLEDS_ROOT` exported. Each stage lists what it needs 
 | 15-16 | `15_evaluate_density.py`, `16_run_evaluate_density.sh` | full-grid NMAE (raw / normalised), electron-count deviation, surface-normal dipole error (Fig. 2, 3a) | `results/eval/TAG` |
 | 20 | `20_build_ml_chgcar.py` | CHGCAR from a predicted density (+ ground-truth PAW occupancies with `--aug`) | CHGCAR |
 | 21 | `21_run_ml_vasp.sh` (`MODE=nscf`/`scf`) | non-SCF (ICHARG=11) and ML-start SCF VASP runs on the predicted density | `runs/ml_*` |
-| 22 | `22_run_gt_start_scf.sh` | SCF started from the converged DFT density (lower bound of any initialisation, Fig. 5) | `runs/gt_scf_init` |
+| 22 | `22_run_gt_start_scf.sh` | SCF started from the converged DFT density (reference for density initialisation, not a strict bound; Fig. 6) | `runs/gt_scf_init` |
 | 23 | `23_nscf_eval.py`, `23_run_nscf_eval.sh` | non-SCF energy / force errors, reaction energies and barriers (Fig. 4a-b) | `results/nscf` |
 | 24-26 | `24_run_wf_lvhar.sh`, `25_planar_potential.py`, `26_run_locpot_*.sh` | work functions with `LVHAR` (Hartree + ionic vacuum level) on both sides, planar potentials (Fig. 4c-d) | `runs/wf_lvhar_*` |
 | 27 | `27_build_oracle.py`, `27_run_oracle.sh` | oracle test: remove the dipole error with one scalar and recompute the work function | `runs/oracleD_*` |
 | 28-29 | `28_aggregate_wf.py`, `29_oracle_nmae.py`, `29_run_oracle_nmae.sh`, `29_oracle_summary.py` | work-function tables from the LVHAR runs and the oracle runs; NMAE and dipole of the oracle densities; summary by category | `results/wf_s43`, `results/oracleD_s43` |
 | 35 | `35_run_bulk_lmx4_scfinit.sh`, `35_bulk_lmx4_nscf.py` | bulk CuO/Cu: SCF starts and non-SCF energy/force errors with `LMAXMIX = 4` (patches `results/nscf/per_structure.csv`, keeping the default-`LMAXMIX` table as `per_structure_lmaxmix2.csv`) | `runs/bulk_lmx4_scfinit`, `results/nscf` |
 | 30-33 | `30_aeccar0.sh`, `31_bader.py`, `31_run_bader.sh`, `32_aggregate_bader.py`, `33_bader_boundary.py` | Bader charges with a matched frozen-core reference (AECCAR0 + valence on both sides); adsorbate-resolved errors; C-C basin boundary (Fig. 3c-d) | `results/bader` |
-| 40-43 | `40_density_descriptors.py` (library), `41_descriptors.py`, `42_correlations.py`, `43_descriptors_nscf.py` | second-order Hartree + exchange error descriptor, planar error, reduced gradient; correlations with property errors (Fig. 6) | `results/descriptors` |
+| 40-43 | `40_density_descriptors.py` (library), `41_descriptors.py`, `42_correlations.py`, `43_descriptors_nscf.py` | second-order Hartree + exchange error descriptor, planar error, reduced gradient; correlations with property errors (Fig. 5) | `results/descriptors` |
 | 24 (check) | `24_run_wf_scf_check.sh`, `26_run_locpot_gt_scf.sh`, `24_wf_scf_check_aggregate.py` | SCF re-convergence of 17 slabs (16 smallest of their categories + the largest-error Cu_xO slab) with the Hartree-plus-ionic vacuum level, to check that the non-SCF work-function reference is equivalent to an SCF one | `runs/wf_scf_check`, `results/wf_scf_vs_nonscf_check.csv` |
 | 45 | `45_descriptor_robustness.py`, `45_run_descriptor_robustness.sh`, `45_aggregate_robustness.py`, `45_descriptor_bootstrap.py`, `45_fixed_density_baseline.py` | density-floor sensitivity of the exchange term; bootstrap intervals of the Spearman correlations; energy/force of the exact DFT density against the SCF values | `results/descriptors`, `results/descriptor_spearman_bootstrap.csv`, `results/fixed_density_*_baseline_slabs.csv` |
 | 44 | `44_probe_region_fractions.py`, `44_run_probe_region.sh` | share of high-error training probes within 2 Å of a slab face | `results/probe_region_fractions.csv` |
@@ -132,15 +133,15 @@ All figures are written as PNG, PDF and SVG to `workflow/figures/`. Inputs are t
 | Fig. 1 overview | hand-drawn schematic (not generated); `68_schematic_aeccar.py` draws a separate toy model of the AECCAR argument | – |
 | Fig. 2 NMAE by category; UMAP of readout features with the 50 largest-error probes; structure views | `60_manuscript_figs.py 2`; panels b/c from `py-scripts/project_structure_umap.py`, `py-scripts/plot_config_grid_errors.py` (stages 65-67) | `results/eval/s43`, readout features and UMAP reducer |
 | Fig. 3 dipole error; planar charge error of the worst slab; Bader charge error; Bader basin boundary | `60_manuscript_figs.py 3`, `63_dipole_profile.py`, `33_bader_boundary.py` | `results/eval/s43`, `results/bader` |
-| Fig. 4 non-SCF energy, force and work-function errors; potential profile of the worst slab | `60_manuscript_figs.py 4` | `results/nscf`, `results/wf_s43`, `runs/locpot_s43` (`26_run_locpot_*.sh`) |
-| Fig. 5 SCF iterations | `60_manuscript_figs.py 5` | `runs/ml_scf_s43_aug`, `runs/gt_scf_init`, `results/bulk_lmx4_scfinit.csv` |
-| Fig. 6 error vs density-error descriptor | `60_manuscript_figs.py 6` | `results/descriptors` (`41_descriptors.py`, `43_descriptors_nscf.py`) |
+| Fig. 4 non-SCF energy, force and work-function errors; potential profile of the worst slab | `60_manuscript_figs.py 4` | `results/nscf`, `results/wf_s43`, `runs/wf_lvhar_s43` (`24_run_wf_lvhar.sh`) |
+| Fig. 5 error vs density-error descriptor | `60_manuscript_figs.py 6` (writes `ms_fig6.*`) | `results/descriptors` (`41_descriptors.py`, `43_descriptors_nscf.py`) |
+| Fig. 6 SCF iterations | `60_manuscript_figs.py 5` (writes `ms_fig5.*`) | `runs/ml_scf_s43_aug`, `runs/gt_scf_init`, `results/bulk_lmx4_scfinit.csv` |
 | SI Figs. S1, S2 data distribution | `61_si_figs.py` (`s1_s2`) | `data/mleds/split_v2.json`, `structures.csv` |
 | SI Fig. S3 SACD error | `61_si_figs.py` (`s3`); `62_sacd_nmae.py` | `results/sacd` |
 | SI Fig. S4 density vs error (UMAP) | `64_s4_uniform.py`, `64_replot_s4.py` | readout features and reducer (stages 65-66) |
 | SI Fig. S5 descriptor correlation grid | `61_si_figs.py` (`s5`) | `results/descriptors` |
 | SI Fig. S6 Bader basin difference of the worst structure | `61_si_figs.py` (`s6`) | `results/bader`, `33_bader_boundary.py` |
-| SI Fig. S7 work-function mechanism (planar density error) | `61_si_figs.py` (`s7`) | `63_dipole_profile.py` output |
+| SI Fig. S7 work-function mechanism (planar density error) | `61_si_figs.py` (`s7`) | `63_dipole_profile.py` output, `runs/locpot_s43` (`26_run_locpot_ml.sh`) |
 | SI Fig. S8 wall-clock of non-SCF vs SCF | `61_si_figs.py` (`s8`) | `runs/ml_nscf_s43`, `runs/ml_scf_s43_aug` |
 
 The atomic-structure renderings placed inside Figs. 3b and 4d are exported by hand from the corresponding `POSCAR` (`data/dft_inputs/CuxO_Cu211_2x2xc_43/POSCAR`); the figure scripts skip them when the image files are absent.

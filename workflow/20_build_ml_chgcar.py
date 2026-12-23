@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """CHGCAR from the ML-predicted density, in the frame of the GT run (dft_gt/NAME).
-  --aug : copy the PAW augmentation occupancies (l<=4, LMAXMIX=4) of the GT SCF CHGCAR  (non-SCF protocol of the paper)
+  --aug : copy the PAW augmentation occupancies of the GT SCF CHGCAR, up to the l set by LMAXMIX in that run  (non-SCF protocol of the paper)
   no --aug : density only (SCF start: nothing from the ground truth except the electron count)
 The ML pseudo-density is rescaled to the GT electron count (as in the paper's non-SCF input).
 Usage: python 20_build_ml_chgcar.py --name NAME --ml-npy CUBES/NAME.npy --gt-chgcar dft_gt/NAME/CHGCAR --out CHGCAR [--aug]"""

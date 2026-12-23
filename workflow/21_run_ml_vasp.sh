@@ -6,7 +6,7 @@
 # (reference = dft_gt/NAME: cold-start SCF, step count, energy and forces in its OUTCAR).
 # Output: runs/ml_${MODE}_${TAG}/NAME. Used in the paper (CUBES=../evaluation_results/fullgrid_s43/cubes, names: test_names.txt):
 #   non-SCF energies/forces    MODE=nscf TAG=s43      -> runs/ml_nscf_s43       (read by 23, 24, 27, 61)
-#   ML-start SCF (Fig. 5)      MODE=scf AUGSCF=1 TAG=s43_aug -> runs/ml_scf_s43_aug  (read by 22, 60, 61)
+#   ML-start SCF (Fig. 6)      MODE=scf AUGSCF=1 TAG=s43_aug -> runs/ml_scf_s43_aug  (read by 22, 60, 61)
 # Submit: CUBES=<dir> TAG=s43 MODE=nscf sbatch --array=0-510%60 21_run_ml_vasp.sh
 #SBATCH --job-name=mleds_mlvasp
 #SBATCH --output=slurm/%x.%A_%a.out

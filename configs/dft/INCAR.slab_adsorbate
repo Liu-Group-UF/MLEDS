@@ -1,4 +1,5 @@
-# Ground-truth SCF of Cu slabs with adsorbates / co-adsorbed water and of the reaction-path structures. PBE + DFT-D3.
+# Ground-truth SCF of the C_xH_yO_z@Cu slabs and the reaction structures (C_xH_yO_z with co-adsorbed water). PBE + DFT-D3.
+# LMAXMIX and NELM as written here are for the 99 re-centred reaction structures. The other structures use the default LMAXMIX and NELM = 100.
 ENCUT   = 450
 GGA     = PE           # PBE
 ALGO    = Normal
@@ -18,7 +19,7 @@ ISTART  = 0
 ICHARG  = 2
 LCHARG  = .TRUE.
 LWAVE   = .FALSE.
-LMAXMIX = 4            # set for the reaction-path structures; the other adsorbate slabs use the VASP default
+LMAXMIX = 4            # PAW on-site occupancies mixed up to l = 4 (re-centred structures)
 NCORE   = 4
 KPAR    = 2
 NELM    = 200

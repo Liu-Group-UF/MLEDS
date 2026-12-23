@@ -3,7 +3,7 @@
 # training format (data/mleds/NAME.npy + NAME_atoms.pkl). Slabs must have been centred beforehand (01_prepare_slab.py;
 # the released data/dft_inputs POSCARs already are), so that DIPOL = 0.5 0.5 0.5 is the centre of charge.
 # Settings come from dft_gt/NAME/INCAR: PBE, ENCUT 450 eV, DFT-D3 (IVDW = 11), EDIFF 1e-6, dipole correction along z for slabs,
-# LMAXMIX = 4 (see configs/dft/INCAR.slab).
+# LMAXMIX = 4 for the 712 re-centred slabs. Settings that differ between groups of structures are listed in configs/dft/README.md.
 # Submit: NAMES=$MLEDS_ROOT/data/mleds/names.txt sbatch --array=0-1887%40 02_run_gt_scf.sh
 #SBATCH --job-name=mleds_gt_scf
 #SBATCH --output=slurm/%x.%A_%a.out
