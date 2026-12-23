@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Summarize the per-structure NMAE of test_set_nmape.csv (columns: filename, nmape [percent]) by structure category.
-Usage: python 17_report_nmae.py evaluation_results/<tag>/test_set_nmape.csv"""
+Usage: python 17_report_nmae.py evaluation_results/<tag>/<job id>/test_set_nmape.csv"""
 import sys
 from pathlib import Path
 
